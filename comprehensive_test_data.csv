@@ -1,0 +1,1081 @@
+Employee_ID,First_Name,Last_Name,Email,Department,Job_Title,Hire_Date,Salary,Performance_Rating,Years_of_Experience,Location,Manager_ID,Project_Count,Sales_Revenue,Customer_Satisfaction_Score,Training_Hours,Sick_Days,Bonus_Percentage,Remote_Work_Days,Status
+EMP0245,Alice,Davis,,IT,Software Engineer,2019-02-10,131863,4,8,,EMP0073,10,0,2,99,0,,1,
+EMP0402,Diana,,diana.williams_at_example.com,Marketing,SEO Expert,2015-05-28,138725,1,1,"Paris, France",EMP0043,8,0,8,6,19,17.15,5,Terminated
+EMP1030,Charlie,Rodriguez,charlie.rodriguez@example.com,Finance,Accountant,,-5000,4,1,"Paris, France",EMP0017,11,,5,63,,7.3,0,On Leave
+EMP0022,John,Smith,john.smith@example.com,Finance,Audit Manager,2024-06-19,44094,2,16,,EMP0044,2,0,4,23,8,19.06,0,On Leave
+EMP1047,,Jones,alice.jones@example.com,Finance,Audit Manager,2021-12-31,65963,1,5,"Dublin, Ireland",EMP0062,8,0,2,78,25,,2,Terminated
+EMP0275,John,Miller,john.miller@example.com,IT,IT Support,2021-03-11,147071,3,18,"Sydney, Australia",,12,0,7,10,18,17.64,1,Active
+EMP0850,George,Williams,george.williams@example.com,Marketing,SEO Expert,2021-02-28,74268,5,6,"New York, NY, USA",EMP0087,5,0,5,100,30,15.2,0,On Leave
+,Alice,Williams,alice.williams_at_example.com,Finance,Audit Manager,2016-10-14,592172,5,19,"Toronto, Canada",EMP0044,13,0,4,9,10,15.41,2,On Leave
+EMP0180,Hannah,Jones,hannah.jones@example.com,Finance,Accountant,2019-06-04,114286,,8,"Singapore, Singapore",EMP0083,5,0,3,77,3,15.95,0,On Leave
+EMP0753,Edward,Rodriguez,edward.rodriguez_at_example.com,Finance,Accountant,2016-12-29,,2,19,"Sydney, Australia",EMP0090,0,0,10,57,22,13.27,0,On Leave
+EMP0666,Bob,Miller,bob.miller@example.com,HR,Recruiter,2023-06-02,118671,5,3,"New York, NY, USA",EMP0019,11,0,9,97,21,4.3,1,Terminated
+EMP0787,Charlie,Jones,charlie.jones@example.com,Operations,Logistics Coordinator,2016-09-13,34676,1,2,"Paris, France",EMP0016,10,0,5,60,11,7.62,5,On Leave
+EMP0928,Ian,Davis,ian.davis@example.com,HR,HR Generalist,2023-12-06,98027,2,13,"Toronto, Canada",EMP0053,3,0,8,32,8,12.08,5,Terminated
+EMP1025,Edward,Johnson,edward.johnson@example.com,Operations,Logistics Coordinator,2017-03-14,143171,3,14,"Dublin, Ireland",EMP0041,5,0,6,33,19,7.74,4,
+EMP0667,Bob,Garcia,bob.garcia@example.com,HR,Recruiter,2016-05-08,97984,5,14,"London, UK",EMP0061,1,0,6,3,30,5.04,3,On Leave
+EMP0841,Bob,Davis,bob.davis@example.com,Sales,,2019-03-08,79372,2,3,"Sydney, Australia",EMP0021,6,336856,7,44,9,,5,
+EMP0129,Bob,Johnson,bob.johnson@example.com,Operations,Logistics Coordinator,2018-03-29,104122,1,16,"Dublin, Ireland",,1,0,6,73,28,11.3,2,On Leave
+EMP0722,Jane,Williams,jane.williams@example.com,HR,HR Generalist,2015-03-24,50198,2,8,"Toronto, Canada",EMP0073,9,0,7,41,13,14.3,0,On Leave
+EMP0345,Jane,Rodriguez,jane.rodriguez@example.com,HR,Recruiter,2023-04-08,31308,,7,"London, UK",EMP0074,,0,9,97,,10.62,2,Active
+EMP0717,George,Brown,george.brown_at_example.com,Marketing,SEO Expert,2020-05-16,70917,5,14,"New York, NY, USA",,0,0,,43,0,17.52,1,Terminated
+EMP0229,Charlie,Miller,charlie.miller@example.com,Operations,Supply Chain Analyst,2020-02-03,93128,2,0,"Paris, France",EMP0044,12,0,6,75,20,4.33,3,
+EMP0437,Ian,Miller,ian.miller@example.com,Sales,Sales Representative,2015-03-29,52615,1,10,"Toronto, Canada",EMP0022,,-6841,8,14,0,0.61,0,Terminated
+EMP0711,Ian,,ian.rodriguez@example.com,,SEO Expert,2017-11-03,39038,3,9,"San Francisco, CA, USA",EMP0044,5,0,,42,14,,4,Active
+,Charlie,Martinez,,Finance,Financial Analyst,2017-03-12,105445,5,20,"Dublin, Ireland",EMP0068,13,0,7,54,3,10.73,0,Terminated
+,Edward,Jones,edward.jones@example.com,Sales,Sales Representative,2021-12-23,123591,3,,"San Francisco, CA, USA",EMP0001,14,82614,9,4,2,17.98,1,Active
+EMP0329,George,Jones,george.jones@example.com,HR,Recruiter,2021-06-16,,5,13,"Sydney, Australia",,4,0,8,86,20,5.05,1,On Leave
+,Diana,Rodriguez,diana.rodriguez@example.com,Operations,Supply Chain Analyst,2023-03-29,37289,5,12,"New York, NY, USA",EMP0050,11,0,1,85,11,1.63,2,Active
+EMP1009,George,Rodriguez,,Marketing,SEO Expert,2018-02-07,142527,4,16,"Tokyo, Japan",EMP0054,12,0,1,20,7,9.73,0,On Leave
+EMP0682,Alice,Smith,alice.smith@example.com,,Audit Manager,2020-09-24,143896,3,,"Paris, France",EMP0045,7,0,,57,28,10.79,0,
+EMP0444,Edward,Garcia,edward.garcia@example.com,HR,Recruiter,,89787,2,6,"Paris, France",EMP0095,15,0,7,13,30,13.02,5,Active
+EMP0026,,Johnson,fiona.johnson@example.com,IT,IT Support,2017-10-31,94261,,,"San Francisco, CA, USA",EMP0029,4,0,,20,9,0.75,1,Terminated
+EMP0255,Ian,Martinez,ian.martinez@example.com,Operations,Supply Chain Analyst,2020-09-29,92175,,7,"Berlin, Germany",EMP0010,11,0,1,83,18,7.77,,Terminated
+EMP0504,Ian,Davis,ian.davis@example.com,IT,,2020-07-31,52827,,20,"New York, NY, USA",EMP0099,4,0,5,16,,14.58,4,On Leave
+EMP0793,Alice,,alice.johnson@example.com,Sales,Sales Representative,,93492,2,17,"New York, NY, USA",EMP0049,13,143489,1,52,,18.67,,Terminated
+EMP0557,George,Rodriguez,george.rodriguez@example.com,,SEO Expert,2024-10-04,146193,4,12,"San Francisco, CA, USA",EMP0033,0,,7,60,19,4.71,5,On Leave
+EMP0201,HANNAH,Williams,hannah.williams@example.com,Sales,Regional Sales Lead,2018-01-12,124430,3,20,"Berlin, Germany",EMP0037,12,440279,6,,3,18.26,5,On Leave
+EMP0354,Julia,Garcia,julia.garcia@example.com,,Regional Sales Lead,2024-02-11,1194,2,8,"Singapore, Singapore",EMP0025,2,259115,4,17,16,15.03,2,On Leave
+EMP0487,Fiona,Williams,fiona.williams@example.com,Marketing,Content Creator,2022-09-15,47584,1,4,"Singapore, Singapore",EMP0040,4,0,,32,18,4.56,1,Terminated
+,Charlie,Garcia,charlie.garcia@example.com,Marketing,,2019-12-18,84110,2,1,"Toronto, Canada",EMP0087,2,0,5,49,1,13.48,2,Terminated
+EMP1011,,Smith,john.smith@example.com,IT,Systems Architect,2024-01-23,131356,5,13,"Paris, France",EMP0054,8,0,,35,24,3.14,1,Terminated
+EMP0741,Diana,Jones,diana.jones@example.com,IT,IT Support,2015-05-18,3006,2,8,"San Francisco, CA, USA",EMP0059,6,0,2,35,12,15.36,4,
+EMP0087,Hannah,Johnson,hannah.johnson@example.com,Operations,Supply Chain Analyst,2021-09-03,142317,1,10,"Tokyo, Japan",EMP0007,3,,9,52,12,,1,Terminated
+EMP0419,Charlie,brown,charlie.brown@example.com,Operations,Logistics Coordinator,2024-07-15,139499,2,,"Tokyo, Japan",EMP0045,2,0,8,53,10,4.7,5,Active
+EMP0556,Alice,Garcia,alice.garcia@example.com,,Logistics Coordinator,2017-12-27,115159,5,0,"Tokyo, Japan",EMP0052,10,0,9,4,2,5.19,3,On Leave
+,Jane,Williams,jane.williams@example.com,Operations,Supply Chain Analyst,2021-03-30,36788,,20,"Singapore, Singapore",EMP0010,9,0,6,50,5,17.68,,On Leave
+EMP0196,Ian,Brown,ian.brown@example.com,Marketing,Marketing specialist,2021-06-02,3458,1,2,"Toronto, Canada",EMP0064,12,0,8,45,2,12.09,3,On Leave
+EMP0821,Julia,Martinez,julia.martinez@example.com,Operations,Logistics Coordinator,2021-05-11,143818,3,19,"Singapore, Singapore",EMP0004,1,0,10,22,20,9.81,0,Active
+EMP1026,Alice,Williams,,HR,HR Manager,,48999,1,16,"Singapore, Singapore",EMP0076,12,0,9,40,11,3.48,4,
+EMP0810,,Martinez,,Sales,Account Manager,2019-01-20,59192,4,19,"San Francisco, CA, USA",EMP0062,3,335191,2,15,,17.33,1,
+EMP0882,Bob,Johnson,bob.johnson@example.com,HR,HR Manager,2018-09-28,37723,3,6,"Toronto, Canada",EMP0068,4,0,,70,,6.93,2,On Leave
+EMP0638,Fiona,Brown,fiona.brown@example.com,IT,IT Support,,32083,,8,"Dublin, Ireland",EMP0040,13,0,1,81,2,11.61,4,On Leave
+EMP0320,Julia,Davis,julia.davis@example.com,Finance,Financial Analyst,,45102,3,7,"London, UK",EMP0091,8,0,3,73,25,18.54,0,Terminated
+EMP0916,Edward,Smith,edward.smith@example.com,IT,Systems Architect,2017-07-02,42318,4,16,,EMP0084,14,0,6,82,29,18.62,4,On Leave
+EMP0060,John,Williams,john.williams@example.com,IT,IT Support,2016-10-13,63549,1,11,"Dublin, Ireland",EMP0022,11,0,8,96,7,4.55,1,
+EMP0854,Jane,Davis,jane.davis@example.com,,,2024-12-25,74456,1,17,"New York, NY, USA",,15,0,4,6,12,15.02,3,Active
+EMP0315,Jane,Martinez,jane.martinez@example.com,Sales,Account Manager,2019-01-11,96870,5,1,"Berlin, Germany",EMP0051,4,9033,7,67,2,3.38,4,Terminated
+EMP0524,Charlie,Miller,charlie.miller@example.com,Operations,Operations Manager,,124259,3,16,"Dublin, Ireland",EMP0100,2,0,6,,30,3.22,3,Terminated
+EMP0964,John,Smith,john.smith@example.com,Marketing,SEO Expert,2018-06-02,80416,1,11,"Sydney, Australia",EMP0032,2,0,7,54,4,15.27,2,On Leave
+EMP0156,Diana,Smith,diana.smith@example.com,Finance,Financial Analyst,2016-08-23,60262,,10,"New York, NY, USA",EMP0035,10,0,7,15,,13.32,1,Terminated
+EMP0869,Hannah,Jones,hannah.jones@example.com,Operations,Operations Manager,2015-08-11,130728,3,12,"Tokyo, Japan",EMP0057,,0,5,18,18,9.07,0,Terminated
+EMP0967,Charlie,Garcia,charlie.garcia_at_example.com,IT,Systems Architect,2018-07-22,,5,14,"Paris, France",EMP0025,7,0,8,17,30,16.01,0,Active
+EMP0697,Fiona,Martinez,,Operations,Operations Manager,,134544,,,"Berlin, Germany",EMP0018,3,0,10,81,27,13.08,,Active
+EMP0634,Julia,Smith,julia.smith@example.com,HR,HR Generalist,2016-04-07,52231,3,17,"Sydney, Australia",EMP0077,5,0,5,4,21,4.88,1,Terminated
+EMP0749,Jane,Garcia,jane.garcia@example.com,,HR Manager,2017-05-07,134833,1,8,,EMP0033,14,0,3,36,2,13.63,5,Active
+EMP0373,Bob,Miller,bob.miller@example.com,HR,Recruiter,2018-11-03,68101,2,,"Berlin, Germany",EMP0098,9,0,5,27,10,7.45,2,Terminated
+EMP0887,George,Jones,george.jones@example.com,Sales,Sales Representative,2018-04-17,81173,3,19,"Sydney, Australia",EMP0066,7,,8,45,8,,5,
+EMP0401,Alice,Williams,alice.williams@example.com,Sales,Sales Representative,2016-10-11,112616,,13,"Tokyo, Japan",EMP0005,,,8,90,8,2.17,1,Active
+EMP0751,John,Miller,john.miller@example.com,HR,Recruiter,2018-09-20,108998,5,0,"San Francisco, CA, USA",,2,0,10,14,24,15.13,0,Terminated
+EMP0218,John,Miller,john.miller@example.com,Operations,Supply Chain Analyst,,80171,4,13,"Toronto, Canada",EMP0095,11,0,1,70,21,4.05,4,Terminated
+EMP0379,Bob,Martinez,bob.martinez@example.com,IT,Software Engineer,2017-02-06,111594,1,2,,EMP0094,13,0,5,77,21,1.91,5,On Leave
+EMP0162,Jane,Rodriguez,jane.rodriguez@example.com,Operations,Supply Chain Analyst,2017-05-20,107873,4,1,"Paris, France",EMP0090,4,0,6,15,18,5.24,5,Active
+EMP0152,Jane,Johnson,jane.johnson@example.com,Operations,Operations Manager,2016-04-17,137844,5,5,"Paris, France",EMP0072,5,0,8,,26,10.15,2,On Leave
+EMP0347,Julia,Rodriguez,julia.rodriguez@example.com,Marketing,Marketing specialist,2024-07-08,887,2,19,"New York, NY, USA",EMP0090,11,0,10,45,15,11.77,5,On Leave
+EMP0762,Diana,Martinez,diana.martinez_at_example.com,Finance,Accountant,2018-12-08,149408,3,2,"Paris, France",EMP0005,12,0,5,86,,15.79,5,On Leave
+EMP0811,,garcia,julia.garcia_at_example.com,Marketing,SEO Expert,2019-08-29,77668,3,19,"Sydney, Australia",EMP0031,2,0,8,42,26,0.03,1,On Leave
+EMP0170,Julia,Smith,julia.smith_at_example.com,HR,,2023-05-07,43899,4,7,,EMP0098,1,0,6,,10,2.93,0,On Leave
+EMP0208,Jane,Brown,jane.brown@example.com,IT,Software Engineer,2023-08-27,138734,5,6,,EMP0070,,0,9,,1,16.93,1,Terminated
+EMP0823,Fiona,Brown,fiona.brown@example.com,Marketing,Content Creator,2015-11-05,144392,1,14,"Berlin, Germany",EMP0046,,0,4,9,19,,2,Active
+EMP0406,John,Johnson,john.johnson@example.com,Operations,Operations Manager,2017-08-04,58675,3,10,"San Francisco, CA, USA",EMP0087,3,0,7,67,29,18.52,0,Terminated
+EMP0794,Charlie,Martinez,charlie.martinez@example.com,Marketing,SEO Expert,2018-06-02,100594,5,1,"Dublin, Ireland",EMP0062,10,,9,99,20,2.82,2,Terminated
+EMP0622,Diana,Davis,diana.davis@example.com,Sales,Sales Representative,2015-09-02,101140,1,14,"Sydney, Australia",EMP0042,7,-9960,6,38,28,14.33,5,Active
+EMP0831,Jane,Martinez,jane.martinez@example.com,Operations,Supply Chain Analyst,2021-07-24,104037,,9,"New York, NY, USA",EMP0019,9,0,,95,25,,2,On Leave
+EMP0190,John,Davis,john.davis@example.com,HR,Recruiter,2022-07-01,88565,4,19,"Singapore, Singapore",EMP0023,10,,,62,14,13.66,3,
+EMP0703,,,diana.johnson@example.com,IT,IT Support,2020-01-02,58973,5,15,,EMP0021,12,0,7,78,20,19.3,2,On Leave
+EMP0334,Ian!,Rodriguez,ian!.rodriguez@example.com,Sales,Regional Sales Lead,2023-06-22,54016,5,5,"Toronto, Canada",EMP0057,5,43444,8,28,20,8.99,4,Terminated
+EMP0307,Ian,Smith,ian.smith_at_example.com,IT,IT Support,23/05/2017,33811,,6,"Dublin, Ireland",EMP0073,9,0,4,89,,3.63,4,On Leave
+EMP0065,Bob,Miller,bob.miller@example.com,Operations,Operations Manager,2020-08-29,106183,,3,"New York, NY, USA",EMP0001,4,0,4,0,7,,5,Terminated
+EMP0141,Bob,Garcia,bob.garcia@example.com,Marketing,SEO Expert,2017-11-03,92744,3,9,"London, UK",EMP0005,11,0,8,78,14,11.32,0,Active
+EMP0149,Ian,Garcia,ian.garcia@example.com,Operations,Supply Chain Analyst,2021-08-01,53989,4,15,"New York, NY, USA",EMP0019,9,0,7,22,,0.84,1,Active
+EMP0142,Julia,Davis,julia.davis@example.com,Operations,Logistics Coordinator,2019-04-19,91630,4,9,"Sydney, Australia",EMP0055,2,0,3,79,20,6.26,3,Terminated
+EMP0575,Fiona,Miller,fiona.miller@example.com,IT,Software Engineer,2020-06-21,107709,2,16,"London, UK",,,0,7,95,0,10.42,4,Active
+,Jane,Davis,jane.davis@example.com,Sales,,2023-04-11,86720,3,10,"London, UK",EMP0010,8,287503,6,81,8,11.09,0,On Leave
+EMP0950,Charlie,Davis,charlie.davis@example.com,IT,IT Support,2023-11-12,98147,3,2,"San Francisco, CA, USA",EMP0078,12,0,8,11,8,,1,On Leave
+EMP0181,Hannah,Brown,hannah.brown_at_example.com,IT,Systems Architect,2022-01-07,141802,2,,"Dublin, Ireland",EMP0059,6,0,7,39,13,19.02,0,On Leave
+EMP0860,John,Brown,john.brown@example.com,Operations,Supply Chain Analyst,2015-10-10,133389,3,7,,EMP0046,6,0,4,77,17,5.06,2,On Leave
+EMP0614,Diana,Smith,diana.smith@example.com,Operations,Operations Manager,2022-08-10,106934,2,,"Dublin, Ireland",EMP0089,1,0,10,35,13,17.21,5,On Leave
+EMP0364,Charlie,Johnson,charlie.johnson@example.com,Finance,Audit Manager,2021-08-14,,5,19,"Dublin, Ireland",EMP0053,10,0,8,31,,2.0,1,Terminated
+,Jane,williams,,Operations,Logistics Coordinator,2015-05-22,148974,5,10,"San Francisco, CA, USA",EMP0086,12,0,9,52,,13.22,1,Active
+EMP0011,Hannah,brown,hannah.brown@example.com,Marketing,SEO Expert,2020-06-19,71653,3,9,"San Francisco, CA, USA",EMP0027,7,0,3,82,13,4.1,3,Active
+EMP0834,Charlie,Garcia,charlie.garcia@example.com,Operations,Logistics Coordinator,2016-06-20,46214,5,15,"Toronto, Canada",EMP0040,14,,4,74,8,10.99,2,Terminated
+EMP0563,Hannah,,hannah.garcia@example.com,Marketing,,2018-12-01,54847,3,10,"New York, NY, USA",EMP0058,10,0,2,61,25,16.69,1,Terminated
+EMP0117,John,Miller,john.miller@example.com,Operations,Supply Chain Analyst,2015-04-23,87978,3,18,"Toronto, Canada",EMP0080,12,0,7,98,6,5.57,4,Active
+EMP0260,Hannah,Williams,hannah.williams@example.com,Operations,Supply Chain Analyst,2017-08-04,119648,2,3,"Singapore, Singapore",EMP0023,9,0,9,15,1,17.27,4,Terminated
+,Bob,,bob.jones@example.com,,Supply Chain Analyst,2024-11-12,131578,5,1,"Paris, France",EMP0086,7,0,7,56,12,,0,Terminated
+EMP0350,Diana,Smith,,Operations,Logistics Coordinator,2024-07-22,45895,5,10,"New York, NY, USA",EMP0005,13,0,4,84,10,18.46,5,On Leave
+,Bob,Smith,bob.smith@example.com,Sales,,2015-06-07,557108,2,13,"Singapore, Singapore",EMP0051,8,403149,3,87,,7.82,1,
+EMP0445,Jane,Jones,jane.jones@example.com,IT,Systems Architect,2021-02-18,114405,1,11,"Paris, France",EMP0058,2,0,10,95,19,14.98,2,Terminated
+EMP0359,John,Smith,john.smith@example.com,HR,HR Generalist,2023-04-24,34165,2,14,"Toronto, Canada",EMP0007,13,0,1,37,0,13.23,5,Active
+EMP0446,Diana,Davis,diana.davis_at_example.com,HR,HR Generalist,,123040,2,14,"San Francisco, CA, USA",EMP0079,7,0,3,88,12,5.88,3,Terminated
+EMP0728,John,,john.johnson@example.com,Finance,Audit Manager,2020-09-07,38454,5,13,"Sydney, Australia",EMP0029,0,0,4,4,15,2.79,4,Terminated
+EMP0002,Diana,Williams,diana.williams@example.com,Finance,Financial Analyst,09/05/2020,118575,3,7,"Sydney, Australia",EMP0012,7,0,5,89,3,9.59,1,Terminated
+,FIONA,Johnson,,HR,HR Generalist,2017-08-14,137455,4,20,"London, UK",EMP0100,15,0,10,2,14,18.48,5,On Leave
+EMP0601,Bob,Smith,bob.smith@example.com,Marketing,Content Creator,2019-05-29,131107,3,15,"Dublin, Ireland",EMP0091,15,0,10,72,0,6.47,1,
+,,Davis,bob.davis@example.com,,Operations Manager,2023-06-14,56311,2,10,"San Francisco, CA, USA",EMP0087,10,0,5,,23,3.55,5,Active
+EMP0583,Julia,Johnson,julia.johnson@example.com,IT,Systems Architect,2022-05-17,98115,,7,"Dublin, Ireland",EMP0098,15,0,6,43,23,17.02,2,Active
+EMP0606,Ian,Miller,ian.miller@example.com,Sales,Regional Sales Lead,2016-12-03,1055,5,16,"Singapore, Singapore",EMP0056,13,,10,64,21,18.53,5,
+EMP0118,Fiona,Jones,fiona.jones@example.com,Finance,Audit Manager,2018-03-05,137059,1,,"Dublin, Ireland",EMP0084,6,0,4,50,24,15.03,3,Terminated
+EMP0861,Alice,Rodriguez,alice.rodriguez@example.com,Operations,Supply Chain Analyst,2016-03-08,95700,5,13,"Dublin, Ireland",EMP0047,,0,9,5,7,12.88,,On Leave
+EMP0072,Ian,Jones,ian.jones@example.com,Finance,Accountant,,,2,18,"Sydney, Australia",EMP0081,14,0,6,58,,15.98,5,On Leave
+EMP0147,Julia,Williams,julia.williams@example.com,Sales,Regional Sales Lead,2020-05-27,54739,4,,"Berlin, Germany",,2,72976,3,86,16,6.68,,Terminated
+EMP0979,Hannah,Jones,hannah.jones@example.com,Marketing,Content Creator,2015-11-13,37857,2,10,"Sydney, Australia",EMP0071,2,0,7,81,28,5.73,2,Terminated
+EMP0133,Alice,Martinez,alice.martinez@example.com,Sales,Regional Sales Lead,,87695,1,,"Toronto, Canada",EMP0015,15,271614,4,47,8,10.81,3,Terminated
+EMP0366,Bob,Martinez,bob.martinez@example.com,Sales,Regional Sales Lead,2017-06-20,98036,3,20,"London, UK",EMP0079,4,151214,5,,7,13.91,3,Active
+EMP0541,Fiona,Martinez,fiona.martinez@example.com,HR,,2016-08-20,32844,5,7,"San Francisco, CA, USA",EMP0093,10,0,6,53,30,13.12,,On Leave
+EMP0023,Charlie,Garcia,charlie.garcia@example.com,Finance,Audit Manager,2019-05-06,135115,4,15,"Tokyo, Japan",EMP0052,5,0,8,70,27,2.5,2,On Leave
+EMP0897,Bob,Davis,bob.davis@example.com,Operations,Supply Chain Analyst,2018-12-14,87522,4,11,"San Francisco, CA, USA",EMP0047,8,0,8,28,4,16.89,3,On Leave
+EMP0371,George,Brown,,Sales,Regional Sales Lead,2019-10-02,123862,2,15,"Toronto, Canada",,13,-7470,9,92,30,15.9,2,On Leave
+EMP0987,Fiona,Smith,fiona.smith@example.com,HR,HR Generalist,2017-11-25,112036,1,17,"Dublin, Ireland",,,0,4,31,17,10.1,5,Active
+EMP0686,Charlie,Garcia,charlie.garcia@example.com,HR,HR Generalist,2015-11-01,52463,5,11,"Dublin, Ireland",EMP0056,10,0,8,72,,13.84,0,Terminated
+EMP0296,Alice,Williams,alice.williams@example.com,Sales,Account Manager,2019-06-24,48737,5,12,"Dublin, Ireland",EMP0049,1,-5296,5,42,4,7.72,1,Terminated
+EMP0969,Diana,Jones,,,Account Manager,2020-06-02,149956,2,13,"Singapore, Singapore",EMP0003,11,458964,1,73,,17.31,,
+EMP1019,DIANA,Miller,diana.miller@example.com,Sales,Account Manager,,139871,2,12,"San Francisco, CA, USA",EMP0080,14,332696,7,72,10,,0,Terminated
+EMP0518,Fiona,Williams,fiona.williams@example.com,HR,HR Manager,2024-10-16,94172,2,12,"Tokyo, Japan",EMP0004,4,0,3,72,12,16.56,0,Terminated
+EMP0898,Julia,Martinez,julia.martinez@example.com,HR,Recruiter,2016-02-06,143073,,10,"Tokyo, Japan",EMP0031,1,0,4,55,2,19.63,,Terminated
+,Bob,Smith,bob.smith@example.com,Sales,,2015-06-07,557108,2,13,"Singapore, Singapore",EMP0051,8,403149,3,87,,7.82,1,
+EMP0555,Diana,Rodriguez,diana.rodriguez@example.com,HR,HR Manager,2022-07-20,143330,3,8,"Paris, France",EMP0067,7,0,10,,0,2.71,4,On Leave
+EMP0171,Alice,Johnson,alice.johnson@example.com,Operations,Supply Chain Analyst,2023-04-24,46999,1,12,"Tokyo, Japan",EMP0093,4,0,8,78,30,,4,On Leave
+EMP0621,Fiona,Johnson,fiona.johnson@example.com,HR,,2023-12-12,555,,20,"Singapore, Singapore",EMP0093,4,0,4,,20,11.05,1,Active
+EMP0134,Fiona,Williams,fiona.williams@example.com,Marketing,SEO Expert,2016-01-27,110812,1,11,"London, UK",EMP0021,10,0,8,94,,,4,Terminated
+EMP0221,Hannah,Rodriguez,hannah.rodriguez@example.com,IT,IT Support,2015-11-12,76029,2,2,,EMP0056,6,0,10,40,18,1.56,2,
+EMP0754,Edward,Miller,edward.miller@example.com,Operations,Supply Chain Analyst,2020-01-09,,3,0,"Sydney, Australia",EMP0004,8,0,6,79,2,12.68,1,On Leave
+EMP0044,Ian,Jones,,HR,HR Manager,2021-01-11,95131,1,20,"New York, NY, USA",EMP0029,11,0,6,55,1,17.64,3,Terminated
+,Ian!,Miller,ian!.miller@example.com,Sales,Account Manager,2021-05-14,55328,3,12,"San Francisco, CA, USA",EMP0072,,383897,6,72,18,16.36,1,Terminated
+EMP0360,Hannah,Martinez,hannah.martinez@example.com,Finance,Financial Analyst,2022-03-31,147041,3,11,"Singapore, Singapore",EMP0010,5,0,1,15,6,12.98,3,On Leave
+EMP0136,Edward,Williams,edward.williams@example.com,IT,,2016-07-10,149546,2,2,"Tokyo, Japan",EMP0099,15,0,5,,18,12.52,3,On Leave
+EMP0895,Fiona,Brown,fiona.brown@example.com,Operations,Operations Manager,2023-03-25,43237,2,14,"Paris, France",EMP0059,9,0,6,,5,9.5,,Terminated
+EMP0479,Diana,Davis,diana.davis@example.com,HR,HR Manager,2018-12-28,64273,5,,"San Francisco, CA, USA",EMP0088,3,0,8,14,18,5.0,2,Active
+EMP0901,,Brown,,Operations,Logistics Coordinator,2015-05-29,61277,4,13,"Berlin, Germany",EMP0083,14,0,9,73,26,6.2,4,Terminated
+EMP0471,,Smith,john.smith@example.com,IT,,2019-12-09,101226,2,1,"Berlin, Germany",EMP0069,11,0,5,89,26,3.0,2,On Leave
+EMP0759,Alice,Williams,alice.williams_at_example.com,IT,,2021-07-28,84346,4,1,"Singapore, Singapore",EMP0017,3,0,,65,21,6.8,5,On Leave
+EMP0232,Fiona,Brown,fiona.brown@example.com,Operations,Logistics Coordinator,2023-11-05,88773,1,15,"Dublin, Ireland",EMP0088,9,0,7,63,7,14.14,3,Active
+EMP0395,Diana,Brown,diana.brown@example.com,IT,Software Engineer,2019-07-25,48059,3,12,"San Francisco, CA, USA",EMP0082,8,0,7,27,15,2.37,4,Active
+EMP0327,Hannah,Garcia,hannah.garcia@example.com,Sales,Regional Sales Lead,2022-10-29,118517,2,20,"Berlin, Germany",EMP0088,12,324061,7,,,11.53,4,Terminated
+EMP0824,Alice,williams,alice.williams@example.com,Finance,Accountant,2017-04-07,91819,5,5,"New York, NY, USA",EMP0008,10,0,2,68,28,8.4,2,Terminated
+EMP0094,George,Davis,george.davis@example.com,Operations,Operations Manager,2019-12-19,141948,2,6,"Sydney, Australia",EMP0030,15,0,4,51,11,6.21,2,Terminated
+EMP0779,Bob,Rodriguez,bob.rodriguez@example.com,HR,HR Manager,2015-02-28,50903,5,6,"Paris, France",EMP0093,0,0,4,54,2,19.69,4,On Leave
+EMP0949,George,miller,george.miller@example.com,Marketing,Content Creator,04/07/2015,100714,3,15,"San Francisco, CA, USA",EMP0054,,0,10,45,27,,3,Active
+EMP0660,Edward,Jones,edward.jones@example.com,HR,Recruiter,2015-03-12,36275,5,14,"Berlin, Germany",EMP0060,12,0,,,21,6.78,4,Terminated
+,Jane,Jones,jane.jones@example.com,HR,Recruiter,2024-04-01,64168,4,11,"San Francisco, CA, USA",EMP0069,11,,9,41,27,6.85,1,Active
+,John,Garcia,john.garcia@example.com,Operations,Operations Manager,2017-07-27,109853,2,4,"New York, NY, USA",EMP0069,14,0,3,51,11,3.05,2,On Leave
+EMP0786,Bob,Williams,bob.williams@example.com,Finance,Accountant,2015-07-11,79666,2,7,"Paris, France",,5,0,5,92,28,16.91,0,Active
+EMP0258,Charlie,Brown,charlie.brown_at_example.com,Sales,,2020-07-21,,1,,,EMP0023,8,445663,7,34,27,11.15,2,
+EMP0691,Fiona,Williams,fiona.williams@example.com,Operations,Supply Chain Analyst,2019-11-07,63267,1,2,,EMP0100,4,0,3,74,26,19.39,4,On Leave
+EMP0805,Jane,Smith,jane.smith@example.com,Operations,Logistics Coordinator,2018-09-05,99547,5,1,"London, UK",EMP0067,1,0,3,82,10,2.67,4,Terminated
+EMP0684,Diana,Smith,diana.smith@example.com,IT,IT Support,2019-04-07,85424,4,1,"Dublin, Ireland",EMP0070,,0,5,67,13,6.44,,Terminated
+EMP0997,Diana,Martinez,diana.martinez@example.com,Sales,Account Manager,2022-07-30,37318,,,"London, UK",EMP0074,1,14382,6,100,6,19.59,1,Terminated
+EMP0532,Diana,Jones,diana.jones@example.com,IT,IT Support,2021-04-30,93722,1,19,"Dublin, Ireland",EMP0032,,0,4,38,29,7.05,2,Terminated
+EMP0167,John,Garcia,john.garcia@example.com,,HR Manager,2021-09-08,125830,2,9,"Singapore, Singapore",EMP0006,7,0,5,23,17,11.95,4,Terminated
+EMP0365,Jane,Davis,jane.davis@example.com,Sales,Account Manager,2019-07-30,139206,5,18,"Dublin, Ireland",EMP0044,7,-8219,1,31,10,14.37,0,Active
+EMP0911,Charlie,Martinez,charlie.martinez@example.com,Marketing,SEO Expert,2015-07-08,79450,4,8,"Toronto, Canada",EMP0013,3,0,7,95,29,16.75,4,Terminated
+EMP0184,,smith,edward.smith@example.com,Operations,Supply Chain Analyst,2019-04-07,93033,4,15,"Paris, France",EMP0061,3,0,3,55,1,11.57,5,Terminated
+EMP0760,Charlie,miller,charlie.miller@example.com,Operations,,2021-08-12,,5,0,"Tokyo, Japan",EMP0053,9,0,6,47,25,,0,On Leave
+EMP0885,Ian,Rodriguez,ian.rodriguez@example.com,,IT Support,2022-03-13,34502,1,9,"Toronto, Canada",EMP0064,,0,4,12,27,2.92,3,On Leave
+EMP1017,John,Jones,john.jones@example.com,HR,Recruiter,2018-06-07,48452,3,7,"Sydney, Australia",,15,0,,56,4,13.89,2,Terminated
+EMP0655,Edward,Martinez,edward.martinez@example.com,Marketing,Content Creator,2015-10-07,131707,4,6,"Dublin, Ireland",EMP0039,2,0,1,27,4,17.59,0,
+,John,,,Operations,Supply Chain Analyst,2017-07-06,65420,,17,"Berlin, Germany",EMP0040,,0,1,98,11,12.38,5,On Leave
+EMP0626,Hannah,Williams,hannah.williams@example.com,Marketing,Content Creator,2017-03-26,88014,5,17,,EMP0002,,0,7,29,23,,1,Active
+EMP0613,Alice,Garcia,alice.garcia@example.com,Operations,Logistics Coordinator,2017-07-29,,1,,"Dublin, Ireland",EMP0068,14,0,7,42,25,18.71,5,Active
+EMP0930,George,Smith,george.smith@example.com,Marketing,Content Creator,2020-04-16,38106,3,15,"Dublin, Ireland",EMP0041,15,0,10,19,14,13.57,4,On Leave
+EMP0673,Bob,Garcia,bob.garcia@example.com,Sales,Account Manager,,58420,5,5,"Sydney, Australia",EMP0009,13,384475,6,96,27,7.62,2,Active
+EMP0240,Fiona,Rodriguez,fiona.rodriguez@example.com,Operations,,2016-03-10,86351,4,4,"Berlin, Germany",EMP0023,,0,6,63,7,8.26,4,On Leave
+EMP0615,ALICE,Martinez,alice.martinez@example.com,Operations,,2021-02-21,76367,1,13,,EMP0054,15,0,8,9,7,2.82,5,On Leave
+,Jane,Johnson,jane.johnson@example.com,Marketing,SEO Expert,2020-05-09,70377,2,1,"Toronto, Canada",EMP0081,1,0,10,48,26,11.66,3,Terminated
+EMP1049,Jane,,jane.williams@example.com,Marketing,Content Creator,2019-12-26,128558,4,10,"New York, NY, USA",EMP0054,5,0,1,53,1,16.56,5,
+EMP0983,Alice,,alice.jones@example.com,Sales,Account Manager,2016-07-23,95614,3,4,"Berlin, Germany",EMP0018,7,254651,2,95,11,2.56,2,Active
+EMP0416,,Garcia,ian.garcia@example.com,HR,HR Manager,2018-12-11,132110,3,19,"Toronto, Canada",EMP0055,13,0,1,59,9,13.78,0,Active
+EMP0317,John,Garcia,john.garcia@example.com,Finance,Financial Analyst,2016-06-07,80978,3,1,"New York, NY, USA",EMP0011,8,,1,66,5,,0,On Leave
+EMP0512,Charlie,Brown,charlie.brown@example.com,Sales,Regional Sales Lead,2024-06-18,95724,4,12,"Toronto, Canada",EMP0011,3,-7526,7,9,25,19.31,,Terminated
+EMP0544,Hannah,Jones,hannah.jones@example.com,Marketing,Marketing specialist,2016-09-11,74070,5,19,"Berlin, Germany",EMP0030,,0,3,69,24,15.4,,On Leave
+EMP0469,John,Williams,john.williams@example.com,HR,,2022-12-20,148091,2,5,"Singapore, Singapore",EMP0042,2,0,6,59,20,0.93,0,Terminated
+EMP0542,Hannah,Garcia,hannah.garcia@example.com,Marketing,Marketing specialist,2019-01-17,105692,1,6,"Tokyo, Japan",,3,,2,12,9,17.28,0,Terminated
+EMP0335,Julia!,Jones,julia!.jones@example.com,HR,Recruiter,2019-03-13,53630,3,6,"San Francisco, CA, USA",EMP0002,3,0,6,73,23,8.45,1,On Leave
+EMP0341,Hannah,Rodriguez,hannah.rodriguez@example.com,HR,HR Generalist,2020-10-10,125446,,20,"San Francisco, CA, USA",EMP0053,10,0,3,78,28,13.77,,
+EMP0215,Edward,Jones,edward.jones@example.com,HR,Recruiter,2015-04-17,78867,5,13,"Sydney, Australia",EMP0072,2,0,6,21,20,7.57,,Active
+EMP0853,Edward,Martinez,edward.martinez@example.com,IT,Software Engineer,2019-01-30,116259,2,20,"Toronto, Canada",EMP0004,6,0,1,8,30,18.98,0,Active
+EMP0252,,Rodriguez,diana.rodriguez@example.com,IT,Software Engineer,2020-06-25,79227,3,17,"Toronto, Canada",EMP0095,1,0,7,10,0,15.34,3,Active
+EMP0707,Fiona,Davis,fiona.davis@example.com,Marketing,SEO Expert,2022-06-13,82181,2,2,"Singapore, Singapore",EMP0070,13,0,2,65,30,4.95,3,Active
+EMP0292,Edward,Jones,edward.jones@example.com,Sales,Account Manager,2021-12-16,93827,2,0,"London, UK",EMP0065,,258571,6,63,28,5.76,0,Terminated
+EMP0442,George,Smith,george.smith@example.com,Marketing,Content Creator,2020-01-30,77217,4,19,"San Francisco, CA, USA",EMP0002,,0,7,64,30,18.4,2,Terminated
+EMP0037,Alice,Brown,alice.brown@example.com,Finance,Audit Manager,2024-09-27,36288,4,18,"Dublin, Ireland",EMP0038,13,0,8,63,10,,5,Active
+EMP0906,Charlie,garcia,charlie.garcia@example.com,HR,HR Generalist,2017-05-25,100214,1,10,"New York, NY, USA",EMP0014,10,0,4,85,14,16.63,5,
+EMP0856,George,Martinez,george.martinez@example.com,IT,Systems Architect,2015-01-25,126388,2,4,"Berlin, Germany",EMP0067,12,0,10,83,17,3.79,5,Active
+EMP0392,Bob,Rodriguez,bob.rodriguez@example.com,Marketing,Marketing specialist,2020-01-17,143300,1,16,"New York, NY, USA",EMP0023,2,0,3,,5,0.23,5,On Leave
+EMP0110,Edward,,edward.jones@example.com,Finance,Accountant,23/12/2019,75433,4,1,"San Francisco, CA, USA",EMP0099,0,0,4,98,25,10.43,2,
+EMP0034,Charlie,Davis,charlie.davis@example.com,Finance,Financial Analyst,2020-09-04,137769,2,5,"Singapore, Singapore",EMP0073,12,0,7,86,1,0.59,1,Terminated
+EMP0719,John,Smith,john.smith@example.com,Finance,Audit Manager,2017-01-02,,4,1,"Dublin, Ireland",EMP0066,15,0,,47,11,12.07,4,Active
+EMP0128,Charlie,Smith,,Operations,Logistics Coordinator,2019-06-05,74288,1,1,"London, UK",EMP0012,0,0,2,3,3,10.55,1,
+EMP0098,GEORGE,Martinez,george.martinez@example.com,Marketing,Marketing specialist,2018-09-16,91553,3,10,"New York, NY, USA",EMP0040,10,0,5,40,20,5.64,3,Terminated
+EMP0893,George,Brown,george.brown@example.com,Operations,Supply Chain Analyst,,138620,,16,"Tokyo, Japan",EMP0065,10,0,7,6,25,3.87,1,
+EMP0736,Alice,Williams,alice.williams@example.com,HR,HR Manager,2016-07-30,86978,3,16,"Toronto, Canada",EMP0049,7,0,4,57,20,16.05,4,Terminated
+EMP0270,Fiona,Garcia,fiona.garcia@example.com,HR,Recruiter,11/01/2018,46698,4,,"London, UK",EMP0028,4,0,3,8,1,12.75,4,Terminated
+EMP0433,John,Williams,john.williams@example.com,Marketing,Content Creator,2023-11-03,144854,5,3,"Tokyo, Japan",EMP0074,13,0,3,91,9,16.69,5,Active
+EMP0618,George,Jones,george.jones@example.com,Marketing,Content Creator,2024-06-13,129763,,,"New York, NY, USA",EMP0052,0,0,9,85,5,9.14,,Active
+EMP0570,Alice,garcia,alice.garcia@example.com,HR,,2024-01-12,101706,4,19,"Tokyo, Japan",EMP0042,11,0,2,35,13,3.76,5,
+EMP0121,John,Williams,john.williams_at_example.com,Operations,Operations Manager,2023-12-06,102148,1,9,"Sydney, Australia",EMP0011,12,0,9,88,2,3.87,5,Active
+EMP0385,Bob,Martinez,bob.martinez@example.com,HR,Recruiter,2015-10-06,135466,5,18,"Dublin, Ireland",EMP0048,14,0,2,64,0,6.13,,Active
+EMP0650,Charlie,Williams,charlie.williams@example.com,Sales,Account Manager,2018-08-28,113426,1,10,"San Francisco, CA, USA",EMP0085,9,218490,5,80,,14.2,2,On Leave
+EMP0519,Bob,Jones,bob.jones@example.com,Sales,Regional Sales Lead,2017-07-09,33242,5,15,"London, UK",EMP0049,11,171294,,7,4,1.26,3,On Leave
+EMP0161,Fiona,Garcia,fiona.garcia@example.com,Sales,Sales Representative,,81894,4,15,"Tokyo, Japan",EMP0042,11,98603,8,73,11,10.89,5,Terminated
+EMP0006,John,Miller,john.miller@example.com,Operations,Logistics Coordinator,2018-04-21,146506,1,0,"Tokyo, Japan",EMP0098,5,,,99,29,1.89,4,Active
+EMP0478,Julia,Johnson,julia.johnson@example.com,Operations,Supply Chain Analyst,,66354,2,17,"San Francisco, CA, USA",,12,0,1,42,7,14.81,1,Active
+EMP0459,Jane,Rodriguez,jane.rodriguez@example.com,Finance,Financial Analyst,,,5,8,"Tokyo, Japan",EMP0058,0,0,10,30,,10.62,2,Active
+EMP0993,Bob,Smith,bob.smith_at_example.com,Marketing,Content Creator,2023-11-13,63780,1,5,"New York, NY, USA",EMP0019,,0,7,31,7,2.84,5,Terminated
+EMP0625,GEORGE,Smith,george.smith@example.com,HR,HR Manager,2021-08-20,54979,1,19,"Tokyo, Japan",EMP0045,9,0,8,0,18,,0,On Leave
+EMP0799,Julia,Brown,julia.brown@example.com,Operations,Supply Chain Analyst,2021-10-02,79300,2,3,"London, UK",EMP0093,15,0,7,57,3,4.0,2,Active
+EMP0186,Jane,Garcia,jane.garcia@example.com,Sales,,2023-09-14,62929,3,,"Singapore, Singapore",EMP0052,7,405713,3,,13,8.93,,Active
+EMP0463,Ian,,ian.garcia@example.com,Finance,Accountant,2022-08-08,114173,5,,"Berlin, Germany",EMP0084,4,0,7,41,,,3,Active
+EMP0813,Alice,Davis,alice.davis@example.com,Operations,Operations Manager,2021-12-03,123533,2,18,"Dublin, Ireland",EMP0007,3,0,2,78,26,5.02,1,Active
+EMP0924,Edward,Brown,edward.brown@example.com,Operations,Operations Manager,2018-03-04,146027,3,0,"Sydney, Australia",EMP0019,7,0,7,58,28,3.57,1,Terminated
+EMP0035,Julia,Williams,julia.williams_at_example.com,Finance,Financial Analyst,2020-10-10,983082,5,20,"Berlin, Germany",EMP0040,10,0,1,30,23,14.22,4,Active
+,Bob,Davis,bob.davis@example.com,Sales,Regional Sales Lead,2022-05-18,74201,5,7,"Dublin, Ireland",EMP0008,12,62093,5,59,12,13.8,5,Active
+EMP0122,Diana,Miller,diana.miller@example.com,IT,IT Support,2019-04-14,95390,4,14,"Tokyo, Japan",EMP0094,8,0,4,5,10,4.38,4,
+EMP0234,Jane,williams,jane.williams_at_example.com,HR,HR Generalist,,61167,3,12,"Dublin, Ireland",EMP0054,13,,6,50,16,18.61,4,On Leave
+EMP0187,Bob,Garcia,bob.garcia@example.com,IT,IT Support,2022-10-15,46493,5,6,,EMP0032,10,0,6,,14,7.46,1,On Leave
+,Ian,Johnson,ian.johnson@example.com,,HR Manager,2015-06-29,123965,1,10,,EMP0038,10,0,3,83,25,14.38,4,Terminated
+EMP1040,George,Johnson,george.johnson@example.com,,Software Engineer,2021-01-08,95628,4,20,"Paris, France",EMP0011,,0,,12,8,,0,On Leave
+EMP0238,Jane,Davis,jane.davis@example.com,Finance,Audit Manager,2016-02-28,75669,1,12,"Paris, France",EMP0045,5,0,4,1,0,0.62,4,
+EMP0605,Diana,Garcia,diana.garcia@example.com,Finance,Financial Analyst,2020-03-28,107431,3,,"New York, NY, USA",EMP0047,,0,2,24,20,10.14,1,Active
+EMP0410,Alice!,Miller,alice!.miller@example.com,Finance,Financial Analyst,2016-08-21,114149,2,20,"Singapore, Singapore",,11,0,2,78,15,15.84,5,On Leave
+EMP0617,,Brown,hannah.brown@example.com,Sales,Account Manager,2017-10-22,144579,4,15,"Toronto, Canada",EMP0011,13,349332,4,64,25,18.23,2,Active
+EMP0903,Jane,Smith,jane.smith@example.com,Finance,Financial Analyst,2019-03-01,59663,3,13,,EMP0031,6,0,5,6,16,11.32,1,Terminated
+EMP0770,Fiona,Garcia,fiona.garcia@example.com,IT,Software Engineer,2016-12-15,50055,3,20,"Toronto, Canada",EMP0046,7,0,2,22,,19.16,,Terminated
+EMP0510,Edward,Williams,edward.williams@example.com,Operations,Supply Chain Analyst,2018-01-21,137623,3,12,"New York, NY, USA",EMP0034,11,0,6,5,14,13.93,0,On Leave
+EMP0265,Jane,Davis,jane.davis@example.com,IT,Software Engineer,2024-03-01,,1,13,"Sydney, Australia",EMP0079,11,0,,94,8,12.6,1,
+EMP0547,John,Johnson,john.johnson_at_example.com,Marketing,SEO Expert,2024-12-04,38585,1,1,,EMP0084,11,0,10,7,25,1.73,5,On Leave
+EMP0349,George,Johnson,george.johnson@example.com,Finance,Accountant,2015-09-27,88470,1,11,"Dublin, Ireland",EMP0050,11,0,7,26,,10.05,3,Active
+EMP0534,Alice,,alice.brown@example.com,Marketing,Marketing specialist,2022-11-12,107612,3,15,"Sydney, Australia",EMP0076,6,0,6,11,29,10.77,2,Terminated
+EMP0870,Diana,Martinez,diana.martinez@example.com,,Financial Analyst,2023-12-25,54102,1,6,"Berlin, Germany",EMP0003,10,0,6,81,4,5.64,2,On Leave
+EMP0249,Ian,Garcia,ian.garcia@example.com,HR,HR Generalist,2021-09-30,3046,4,1,"New York, NY, USA",EMP0079,4,0,8,20,,7.88,0,Terminated
+EMP0130,Charlie,Miller,charlie.miller_at_example.com,Sales,Sales Representative,2016-11-28,149730,2,10,"Sydney, Australia",EMP0008,12,136183,1,39,2,0.3,0,Active
+EMP0451,George,,george.brown@example.com,Marketing,SEO Expert,2019-08-20,107586,3,5,"Singapore, Singapore",EMP0089,14,0,3,46,18,7.45,4,Terminated
+EMP0459,Jane,Rodriguez,jane.rodriguez@example.com,Finance,Financial Analyst,,,5,8,"Tokyo, Japan",EMP0058,0,0,10,30,,10.62,2,Active
+EMP0300,George,,george.williams@example.com,Marketing,Marketing specialist,2017-05-04,747506,3,10,"Paris, France",EMP0022,8,0,10,81,5,,3,
+EMP0475,Julia,Smith,julia.smith@example.com,Finance,Audit Manager,2024-02-03,131864,,2,"London, UK",EMP0025,15,0,6,83,13,14.3,2,On Leave
+EMP0456,Edward,Davis,edward.davis_at_example.com,Marketing,Content Creator,2022-07-27,146716,2,14,,EMP0035,9,0,8,12,24,18.85,5,Active
+EMP0058,Charlie,Davis,charlie.davis@example.com,IT,Systems Architect,2024-03-09,3403,1,3,"Toronto, Canada",EMP0047,1,0,2,69,22,1.83,,Active
+EMP0151,Charlie,Miller,charlie.miller@example.com,Marketing,Marketing specialist,2017-04-11,39008,2,16,"Sydney, Australia",,4,0,6,23,22,9.42,2,On Leave
+EMP0947,Edward,Miller,edward.miller@example.com,Marketing,SEO Expert,2022-04-20,75030,2,17,"Tokyo, Japan",EMP0044,5,0,1,21,23,19.27,3,On Leave
+EMP0836,Alice,Smith,alice.smith@example.com,Finance,Accountant,,86398,2,8,"Toronto, Canada",,14,0,10,73,20,0.74,1,On Leave
+EMP0295,Charlie,Johnson,charlie.johnson@example.com,Finance,Audit Manager,2017-04-10,78718,4,1,"London, UK",EMP0095,14,0,1,21,18,8.7,5,On Leave
+EMP0247,Diana,Rodriguez,diana.rodriguez@example.com,Operations,Supply Chain Analyst,2018-02-28,135606,3,17,"Singapore, Singapore",EMP0043,12,0,6,43,20,,0,Active
+EMP0523,Diana,Davis,diana.davis@example.com,Finance,Accountant,,86721,,5,"San Francisco, CA, USA",EMP0089,1,0,8,88,5,4.03,3,Terminated
+EMP0624,George,Davis,george.davis_at_example.com,IT,IT Support,,86685,,1,"Berlin, Germany",EMP0006,3,0,6,8,8,0.85,3,Terminated
+,,Brown,fiona.brown@example.com,HR,HR Manager,2015-09-13,73966,2,1,"New York, NY, USA",EMP0019,15,0,7,93,27,14.54,0,
+EMP0414,Edward,Johnson,edward.johnson@example.com,Marketing,Marketing specialist,2022-08-15,72100,4,11,"Sydney, Australia",EMP0044,13,0,5,69,9,10.74,4,
+EMP0797,Edward,Johnson,edward.johnson@example.com,Operations,,2022-01-13,,5,10,"Dublin, Ireland",EMP0041,1,0,3,86,26,5.43,,Active
+EMP0790,Hannah!,Davis,hannah!.davis@example.com,,Audit Manager,,36759,4,11,"Sydney, Australia",EMP0041,4,0,8,72,,15.43,2,Terminated
+EMP0809,Alice,Garcia,alice.garcia@example.com,Sales,Sales Representative,2023-05-03,92204,2,10,"London, UK",EMP0023,,497584,8,55,27,2.52,5,On Leave
+EMP0627,Alice,Smith,alice.smith@example.com,Finance,Accountant,2020-01-05,86757,1,11,"San Francisco, CA, USA",,15,0,3,25,21,15.62,,On Leave
+EMP0510,Edward,Williams,edward.williams@example.com,Operations,Supply Chain Analyst,2018-01-21,137623,3,12,"New York, NY, USA",EMP0034,11,0,6,5,14,13.93,0,On Leave
+,,Smith,diana.smith@example.com,IT,Software Engineer,2016-10-14,95590,5,0,"Berlin, Germany",EMP0097,13,0,6,82,18,10.21,4,On Leave
+EMP0210,Jane,Smith,jane.smith@example.com,Operations,Operations Manager,24/07/2020,77541,3,7,"Singapore, Singapore",EMP0079,14,0,8,60,16,,,Terminated
+EMP0306,Ian,miller,ian.miller@example.com,Operations,Logistics Coordinator,,97717,4,14,,EMP0017,13,0,9,,7,7.41,2,On Leave
+EMP0280,Ian,brown,ian.brown@example.com,IT,Software Engineer,,90646,2,9,"Singapore, Singapore",EMP0062,2,0,2,100,4,16.66,5,Active
+EMP0124,Charlie,Williams,charlie.williams@example.com,Marketing,Marketing specialist,2022-01-15,66375,4,6,"Paris, France",EMP0091,15,0,4,,5,8.01,0,Active
+EMP0943,Edward,,edward.davis@example.com,Operations,Operations Manager,2018-12-13,108578,2,14,"London, UK",EMP0004,1,0,7,38,18,6.58,,On Leave
+EMP0945,Edward,Martinez,edward.martinez@example.com,IT,,2016-03-12,91258,3,7,"Paris, France",EMP0057,8,0,3,30,27,,0,On Leave
+EMP0959,Ian,Davis,ian.davis@example.com,HR,HR Manager,2021-03-28,87125,3,20,"Tokyo, Japan",EMP0061,3,0,10,93,21,18.05,4,On Leave
+EMP0637,Ian,,,Marketing,SEO Expert,2023-10-21,67168,2,19,"Dublin, Ireland",EMP0060,,0,8,1,15,5.43,1,
+EMP0146,FIONA,Johnson,fiona.johnson@example.com,Sales,Account Manager,25/08/2024,47711,,1,,EMP0030,1,409103,2,39,26,2.58,0,On Leave
+EMP0679,Hannah,Miller,hannah.miller@example.com,Sales,Account Manager,24/08/2017,144161,3,13,,EMP0024,9,-5626,3,19,0,11.46,3,On Leave
+EMP0931,Bob,Rodriguez,bob.rodriguez@example.com,HR,Recruiter,2016-12-18,71325,3,8,"Singapore, Singapore",EMP0093,6,0,4,40,19,14.35,5,Terminated
+EMP0769,JOHN,Martinez,john.martinez@example.com,IT,IT Support,2021-02-17,52091,3,19,"Berlin, Germany",EMP0037,,0,3,79,10,11.64,,Active
+EMP1027,Charlie,Jones,charlie.jones@example.com,Sales,Regional Sales Lead,2023-04-07,73367,4,8,"London, UK",EMP0079,2,88928,2,42,12,19.91,4,Terminated
+EMP0344,Ian,Martinez,ian.martinez@example.com,HR,HR Manager,2022-09-02,35764,5,19,"Singapore, Singapore",EMP0100,11,0,1,95,29,6.81,1,Active
+EMP0024,Jane,Martinez,jane.martinez@example.com,Marketing,SEO Expert,2020-01-14,125716,4,,"Paris, France",EMP0036,2,,4,44,,11.96,2,On Leave
+EMP0294,Charlie,Johnson,charlie.johnson@example.com,IT,Systems Architect,2021-01-07,56624,3,19,"New York, NY, USA",EMP0010,4,0,10,85,18,19.32,2,On Leave
+EMP0944,Jane,Jones,jane.jones@example.com,Finance,Financial Analyst,2017-10-14,48952,1,11,"Toronto, Canada",,9,0,3,69,13,,1,Terminated
+EMP0450,Charlie,Johnson,charlie.johnson@example.com,Marketing,SEO Expert,2020-08-21,145029,4,2,,EMP0023,5,0,9,92,18,15.21,,Terminated
+EMP0631,John,Garcia,john.garcia@example.com,Finance,Audit Manager,2018-12-08,83063,4,16,"Dublin, Ireland",EMP0099,12,0,9,81,7,16.65,3,
+EMP0113,Alice!,Davis,alice!.davis@example.com,Operations,Supply Chain Analyst,2023-12-22,94268,1,4,"Dublin, Ireland",EMP0070,12,0,6,36,29,13.88,2,Terminated
+EMP0342,Hannah,Miller,hannah.miller@example.com,Sales,Account Manager,2015-12-28,36330,2,14,"Dublin, Ireland",EMP0013,1,50191,8,75,29,8.07,5,On Leave
+EMP0600,Bob,johnson,bob.johnson@example.com,Sales,Sales Representative,2015-02-07,62488,5,12,"Sydney, Australia",EMP0087,14,412958,1,75,0,7.4,5,Terminated
+EMP0814,John,rodriguez,john.rodriguez@example.com,HR,HR Manager,2017-01-08,113818,4,18,"New York, NY, USA",EMP0052,15,0,9,21,28,18.88,5,Terminated
+EMP0806,Edward,Jones,edward.jones@example.com,HR,,2015-11-20,,5,7,"Toronto, Canada",EMP0074,13,0,5,80,21,8.16,3,Active
+EMP0768,Diana,Brown,diana.brown@example.com,Sales,Account Manager,2018-04-13,66684,4,0,"Toronto, Canada",EMP0028,8,,2,6,,3.77,0,
+EMP0309,Alice,miller,,Sales,Account Manager,2022-11-21,37610,5,9,,EMP0029,10,10207,6,60,1,9.16,3,On Leave
+EMP0558,Alice,Rodriguez,alice.rodriguez@example.com,Operations,Operations Manager,2024-08-12,63212,1,7,"Paris, France",EMP0022,4,0,4,34,17,14.33,5,Terminated
+EMP0313,George,Miller,george.miller@example.com,Operations,,2020-07-05,93663,1,3,"Sydney, Australia",EMP0052,13,0,,25,0,5.66,3,Terminated
+EMP0068,Julia,Miller,julia.miller@example.com,HR,Recruiter,2021-08-28,70449,1,0,"Berlin, Germany",EMP0071,13,0,8,86,6,13.63,0,Active
+EMP0970,Edward,garcia,edward.garcia@example.com,Finance,,,143335,1,16,"New York, NY, USA",EMP0021,8,0,7,79,12,6.14,4,Active
+,John,Miller,john.miller@example.com,IT,IT Support,2015-01-18,40895,5,5,"London, UK",EMP0028,14,0,8,22,28,16.76,5,On Leave
+EMP0163,Jane,Jones,jane.jones@example.com,Marketing,SEO Expert,2020-10-31,126552,5,0,"Toronto, Canada",EMP0021,9,0,,,26,7.12,2,
+EMP0338,BOB,Garcia,bob.garcia@example.com,Operations,Operations Manager,2015-09-26,56203,5,13,"London, UK",EMP0014,4,0,1,25,5,10.16,5,Active
+EMP0057,Charlie,Jones,charlie.jones@example.com,IT,Software Engineer,2024-05-09,113463,1,14,"Toronto, Canada",EMP0004,2,0,1,73,22,16.7,0,Active
+EMP0321,Diana,Smith,diana.smith@example.com,IT,IT Support,2016-06-01,33288,2,13,"Singapore, Singapore",EMP0072,14,0,5,86,22,18.33,1,Terminated
+EMP0561,Jane,Garcia,jane.garcia@example.com,Finance,Accountant,2019-09-01,99502,1,5,"San Francisco, CA, USA",EMP0033,,0,6,70,2,2.39,5,On Leave
+,Edward,Williams,edward.williams@example.com,Operations,Supply Chain Analyst,2020-04-15,2458,,20,"London, UK",EMP0052,6,0,3,69,8,9.41,2,On Leave
+EMP0291,Diana,,diana.jones@example.com,HR,Recruiter,2024-07-30,97371,5,5,"London, UK",EMP0066,2,0,9,15,10,9.62,5,On Leave
+EMP0025,Bob,Rodriguez,bob.rodriguez@example.com,HR,Recruiter,2024-11-13,78316,3,6,"Paris, France",,13,0,2,81,5,7.96,1,On Leave
+EMP0339,Jane,Jones,jane.jones@example.com,HR,Recruiter,,,2,9,"San Francisco, CA, USA",EMP0093,6,0,1,67,2,,0,Active
+EMP0974,Alice,Garcia,alice.garcia@example.com,,Regional Sales Lead,2022-08-23,134487,2,12,,EMP0096,7,287156,3,22,11,19.06,4,Terminated
+EMP0946,Julia,Johnson,julia.johnson@example.com,Marketing,Marketing specialist,2019-12-30,92089,4,4,"Sydney, Australia",EMP0080,5,0,4,9,,0.91,0,Terminated
+EMP0743,Jane!,Jones,jane!.jones@example.com,Finance,Audit Manager,2015-09-15,145673,4,9,"Berlin, Germany",EMP0093,1,0,4,29,,19.53,4,On Leave
+EMP0578,Julia,Jones,,Finance,Audit Manager,2015-10-25,135359,2,7,"Berlin, Germany",EMP0099,0,0,4,33,13,1.21,0,Terminated
+EMP0580,Fiona,Miller,fiona.miller@example.com,HR,Recruiter,2016-12-11,140616,4,7,"Singapore, Singapore",EMP0040,11,0,1,33,30,1.1,3,Active
+EMP0150,Bob,Johnson,bob.johnson@example.com,Finance,Audit Manager,2022-01-09,82508,3,19,"Sydney, Australia",EMP0003,15,0,9,31,9,10.5,1,On Leave
+EMP0501,Edward,Smith,edward.smith@example.com,Finance,Audit Manager,2024-02-29,104826,2,18,"New York, NY, USA",EMP0026,,0,10,95,0,12.85,1,On Leave
+EMP1035,George,Miller,george.miller@example.com,HR,,2017-11-13,-5000,2,2,"San Francisco, CA, USA",EMP0044,7,0,9,36,25,2.17,5,Active
+EMP0778,Diana,Smith,diana.smith_at_example.com,Operations,Logistics Coordinator,2016-12-31,56282,1,8,"Sydney, Australia",EMP0030,2,0,5,10,25,10.82,0,Active
+EMP0427,Fiona,Smith,fiona.smith@example.com,IT,Systems Architect,2022-10-23,46505,2,16,"Berlin, Germany",,7,0,3,84,5,18.83,4,Active
+EMP0027,Julia,Johnson,julia.johnson@example.com,IT,Systems Architect,2021-05-13,96967,2,2,"Berlin, Germany",EMP0078,10,,8,98,30,3.0,4,Terminated
+EMP0550,George,Garcia,george.garcia@example.com,Finance,Accountant,2023-11-08,103547,4,7,"Tokyo, Japan",EMP0080,10,0,3,93,2,15.39,1,On Leave
+,IAN,Brown,ian.brown@example.com,HR,Recruiter,2022-08-16,93011,3,13,,EMP0099,11,0,5,65,2,,3,Terminated
+,Edward,Davis,edward.davis@example.com,Marketing,SEO Expert,16/05/2019,63084,2,4,"Sydney, Australia",EMP0048,6,0,5,16,10,3.47,0,Active
+EMP0077,Alice,Miller,alice.miller@example.com,Finance,Accountant,30/03/2020,805,4,20,"London, UK",EMP0019,8,0,2,4,,7.81,4,On Leave
+EMP1001,Diana!,Miller,diana!.miller@example.com,Operations,Operations Manager,2023-02-01,128631,3,17,"Sydney, Australia",EMP0051,13,0,5,68,9,19.06,0,Terminated
+,Diana,Davis,diana.davis@example.com,Marketing,,2020-04-24,62554,4,7,,EMP0093,2,0,8,60,10,6.88,,Terminated
+EMP0549,Julia,Martinez,julia.martinez@example.com,,Content Creator,2024-06-19,145800,4,14,"Paris, France",EMP0051,8,0,,4,12,14.63,0,Active
+EMP0894,Diana,Jones,diana.jones@example.com,Finance,Accountant,2019-09-06,54283,1,14,"New York, NY, USA",EMP0038,1,0,,49,,18.42,3,Terminated
+EMP0318,John,Martinez,john.martinez@example.com,Operations,Logistics Coordinator,2021-07-22,78138,3,2,"Sydney, Australia",EMP0067,1,0,10,72,9,0.32,2,Terminated
+EMP0202,Hannah,Brown,hannah.brown@example.com,Operations,Logistics Coordinator,2021-01-10,95044,3,5,"Singapore, Singapore",EMP0060,1,0,,46,0,2.85,3,On Leave
+EMP0973,Hannah,Johnson,hannah.johnson@example.com,Sales,Regional Sales Lead,2022-12-26,55071,2,18,"Sydney, Australia",EMP0059,,-9982,3,10,21,14.83,3,
+EMP1022,Hannah,Smith,hannah.smith@example.com,IT,IT Support,2023-01-07,106983,5,7,,EMP0051,11,0,7,16,2,10.85,0,Terminated
+EMP0048,,Davis,diana.davis_at_example.com,Finance,Accountant,2017-11-15,1272,2,18,"London, UK",EMP0087,0,0,10,31,,,1,On Leave
+EMP0994,Ian,Garcia,ian.garcia@example.com,Finance,Accountant,2020-05-24,30188,1,1,"New York, NY, USA",EMP0030,5,0,10,58,14,8.15,4,Terminated
+EMP0256,Edward,Martinez,edward.martinez@example.com,Finance,Audit Manager,2018-04-22,48386,1,5,"Berlin, Germany",EMP0075,6,0,1,29,2,14.71,4,Terminated
+EMP0145,IAN,Williams,ian.williams@example.com,HR,HR Manager,2018-03-01,119957,3,4,"San Francisco, CA, USA",EMP0055,13,0,2,19,0,8.54,3,On Leave
+EMP0590,,Williams,diana.williams@example.com,Finance,Audit Manager,2017-01-08,149562,4,6,"Tokyo, Japan",EMP0036,13,0,8,,4,7.25,0,Active
+,Julia,Jones,julia.jones@example.com,IT,Systems Architect,2019-07-24,87491,3,17,"Tokyo, Japan",EMP0042,5,0,3,88,5,13.94,5,On Leave
+EMP0918,Ian,Martinez,ian.martinez@example.com,Marketing,Marketing specialist,,46297,1,0,"San Francisco, CA, USA",EMP0098,5,0,6,,5,14.46,2,Terminated
+EMP0268,Hannah!,Martinez,hannah!.martinez@example.com,IT,,2024-09-29,145796,1,3,"Paris, France",EMP0007,2,,4,84,,11.27,1,
+EMP1010,Alice,Johnson,alice.johnson@example.com,Operations,Logistics Coordinator,2022-04-03,137591,5,6,"Singapore, Singapore",EMP0089,3,0,9,54,19,17.49,0,Terminated
+EMP0316,Edward,Miller,edward.miller@example.com,Marketing,,,51338,3,0,"Sydney, Australia",EMP0058,8,0,7,32,8,,4,On Leave
+EMP0105,Diana,Davis,diana.davis@example.com,HR,HR Generalist,,2022,4,3,"Sydney, Australia",EMP0001,,0,5,86,28,2.53,3,Active
+,Alice!,Garcia,alice!.garcia@example.com,Finance,Accountant,2022-11-11,3747,1,15,"Tokyo, Japan",EMP0050,,0,3,18,,11.7,4,Active
+EMP0862,John,Garcia,john.garcia@example.com,Operations,Supply Chain Analyst,2021-08-23,35351,4,11,"Toronto, Canada",EMP0038,,0,4,20,29,,3,Terminated
+EMP0830,Jane,Miller,jane.miller@example.com,IT,,2016-11-04,119708,3,16,"London, UK",EMP0023,12,0,8,77,0,8.13,,Terminated
+EMP0165,Edward,Smith,edward.smith@example.com,,Audit Manager,2022-12-01,133419,2,9,"New York, NY, USA",EMP0017,4,0,8,50,11,8.4,4,Active
+EMP0507,Hannah,Johnson,hannah.johnson@example.com,Operations,Operations Manager,04/05/2021,91902,5,11,"Berlin, Germany",EMP0064,13,0,7,34,17,11.56,2,Active
+EMP0535,Julia,Smith,julia.smith@example.com,Marketing,Marketing specialist,2023-05-25,131040,1,,,EMP0060,,0,7,23,5,1.74,5,Active
+EMP0683,Ian,Davis,ian.davis@example.com,Finance,Financial Analyst,2019-05-25,84686,3,0,"Singapore, Singapore",EMP0082,14,0,7,92,13,15.69,5,Active
+,Hannah,Brown,hannah.brown@example.com,IT,Systems Architect,2022-11-04,78595,3,18,"Sydney, Australia",EMP0079,10,0,,88,,1.27,2,Active
+EMP0140,Hannah,Miller,hannah.miller@example.com,IT,Systems Architect,2021-06-03,105514,3,10,"Toronto, Canada",EMP0077,9,0,5,100,28,14.15,0,Active
+EMP0452,Edward,Davis,,Finance,Accountant,2020-10-09,50334,3,10,"Dublin, Ireland",EMP0085,7,0,4,24,21,6.03,1,Active
+EMP0097,Jane,Miller,jane.miller_at_example.com,Sales,Sales Representative,2019-12-14,,1,1,"Tokyo, Japan",EMP0033,4,258993,4,63,4,13.73,3,
+EMP0818,Charlie,Jones,charlie.jones@example.com,HR,HR Generalist,28/01/2017,34871,3,8,"Tokyo, Japan",EMP0015,6,0,5,0,9,12.2,0,Active
+EMP0678,,Jones,alice.jones@example.com,Operations,Logistics Coordinator,2015-11-19,31639,,2,"London, UK",EMP0081,8,0,4,91,11,6.23,4,Active
+EMP0413,Charlie,Garcia,,HR,Recruiter,2020-12-28,146567,4,17,"Tokyo, Japan",EMP0061,13,0,4,,29,15.17,2,Terminated
+,Hannah,Martinez,hannah.martinez@example.com,Operations,,2016-02-20,105270,5,0,"Paris, France",EMP0086,8,,3,77,12,14.53,4,
+EMP0999,John,Jones,john.jones@example.com,HR,Recruiter,2017-10-25,107607,,3,"San Francisco, CA, USA",EMP0031,1,,8,34,13,16.87,0,On Leave
+EMP0009,Edward,Johnson,edward.johnson@example.com,Marketing,Marketing specialist,2022-01-09,50665,3,17,"London, UK",EMP0092,10,0,7,74,7,8.12,3,Terminated
+EMP0155,Bob,Garcia,bob.garcia@example.com,Marketing,Marketing specialist,2017-11-01,109457,2,,"London, UK",EMP0096,3,0,10,25,6,19.13,2,Active
+EMP0099,Hannah,Jones,hannah.jones@example.com,Operations,Logistics Coordinator,2023-11-26,108434,,7,"Toronto, Canada",EMP0083,5,0,7,22,28,18.99,4,Terminated
+EMP0664,,Miller,julia.miller@example.com,Finance,Financial Analyst,2016-10-24,59329,1,8,"London, UK",EMP0020,15,0,7,25,29,3.94,3,Terminated
+EMP0881,Fiona,Brown,fiona.brown@example.com,,Recruiter,2017-11-23,78845,,17,"San Francisco, CA, USA",EMP0065,0,0,3,28,9,6.41,5,Terminated
+EMP0982,Ian,Williams,ian.williams@example.com,Marketing,Content Creator,2017-06-12,133752,1,0,"Berlin, Germany",EMP0025,10,0,2,68,23,1.44,0,Active
+EMP0492,FIONA,Johnson,fiona.johnson@example.com,HR,,2022-09-13,83839,4,10,"Paris, France",EMP0010,,0,10,78,11,0.24,3,On Leave
+,George,Martinez,george.martinez@example.com,Marketing,Marketing specialist,2019-09-04,143964,4,,"Tokyo, Japan",EMP0043,10,0,,95,7,3.67,5,Terminated
+EMP0399,Alice,Davis,alice.davis@example.com,Finance,Audit Manager,,131882,2,12,,EMP0051,6,0,2,1,14,1.77,0,Terminated
+EMP0460,Ian,Martinez,ian.martinez@example.com,Sales,Sales Representative,2016-08-12,899972,3,11,"San Francisco, CA, USA",EMP0088,9,400104,4,1,15,19.93,1,
+EMP0844,George,Martinez,,Operations,Supply Chain Analyst,2020-12-16,59418,1,6,,EMP0073,10,0,1,8,11,1.51,2,On Leave
+EMP1003,John,Garcia,john.garcia@example.com,HR,HR Generalist,2016-01-28,127684,2,14,"Berlin, Germany",EMP0084,3,0,2,58,7,8.06,0,Active
+EMP0299,,Martinez,fiona.martinez@example.com,HR,HR Manager,2020-09-23,130343,1,13,"London, UK",EMP0059,15,0,3,67,12,17.94,2,
+EMP0669,Ian,Miller,ian.miller@example.com,Sales,Sales Representative,2022-03-27,71526,2,,"Paris, France",EMP0002,11,440539,5,82,18,3.64,2,Terminated
+EMP0656,John,Smith,john.smith_at_example.com,Operations,,2017-03-03,136150,,,"San Francisco, CA, USA",EMP0048,9,0,3,47,13,14.67,4,Terminated
+,Ian,Rodriguez,ian.rodriguez@example.com,IT,Systems Architect,,,3,6,"New York, NY, USA",EMP0016,8,0,7,,16,13.66,2,Terminated
+EMP0148,Ian,Miller,ian.miller@example.com,Sales,Sales Representative,2020-11-05,96298,3,9,"Sydney, Australia",EMP0012,0,407452,7,50,19,19.67,3,Terminated
+EMP0332,Charlie,Garcia,charlie.garcia@example.com,HR,HR Generalist,2024-09-21,104110,5,20,"Singapore, Singapore",EMP0080,4,0,8,51,15,12.59,4,Terminated
+EMP0436,Jane,Rodriguez,jane.rodriguez@example.com,HR,Recruiter,2024-10-29,85589,5,2,"San Francisco, CA, USA",EMP0086,11,0,4,93,17,15.23,3,Terminated
+EMP0153,Edward,miller,edward.miller@example.com,HR,HR Manager,2023-03-14,131664,1,11,"Singapore, Singapore",EMP0068,0,0,10,55,23,6.45,2,Active
+EMP0407,Charlie,Williams,charlie.williams@example.com,HR,HR Generalist,2023-09-17,35049,2,2,"Paris, France",EMP0050,10,,8,33,6,,1,Terminated
+EMP0843,Edward,Johnson,edward.johnson@example.com,IT,Systems Architect,2022-08-06,71658,3,3,"New York, NY, USA",,0,0,5,64,8,1.77,0,
+EMP0863,,Smith,george.smith@example.com,Marketing,Content Creator,2017-10-21,103112,1,2,"Singapore, Singapore",EMP0069,6,0,1,42,22,8.22,4,Active
+EMP0213,Hannah,Garcia,,Marketing,SEO Expert,2023-12-11,117276,5,20,"London, UK",EMP0083,6,0,2,66,4,7.99,0,Active
+EMP0339,Jane,Jones,jane.jones@example.com,HR,Recruiter,,,2,9,"San Francisco, CA, USA",EMP0093,6,0,1,67,2,,0,Active
+EMP0154,Diana,Martinez,,Marketing,SEO Expert,2020-12-20,115736,2,8,"New York, NY, USA",EMP0091,10,0,5,58,30,16.73,0,On Leave
+EMP0520,,Johnson,edward.johnson@example.com,Finance,Financial Analyst,2019-10-21,94763,5,18,"New York, NY, USA",EMP0090,7,0,7,83,13,10.26,2,Terminated
+EMP0663,Julia,Garcia,julia.garcia@example.com,Marketing,Content Creator,2024-10-06,114742,1,19,"Sydney, Australia",EMP0078,13,0,3,3,26,10.94,5,Active
+EMP0081,George,Smith,george.smith@example.com,HR,HR Manager,2023-11-04,143441,3,2,"New York, NY, USA",,10,0,4,62,7,3.8,3,Terminated
+EMP1024,Charlie,Smith,charlie.smith@example.com,Operations,Logistics Coordinator,2019-03-31,72016,1,14,"New York, NY, USA",EMP0072,0,0,6,12,13,11.78,1,Terminated
+EMP0179,Julia,,julia.davis@example.com,HR,Recruiter,2017-05-30,30694,5,15,"New York, NY, USA",EMP0083,9,0,2,70,29,8.46,2,Active
+EMP0698,Julia,Williams,julia.williams@example.com,Operations,Logistics Coordinator,2024-09-27,45766,,11,"Toronto, Canada",EMP0041,9,0,4,,20,12.1,0,Terminated
+EMP0554,John,Brown,john.brown@example.com,IT,Software Engineer,2024-05-12,109685,5,17,"London, UK",EMP0011,3,0,9,33,15,2.81,2,Terminated
+EMP0195,John,Miller,john.miller@example.com,IT,IT Support,2022-08-11,140955,3,7,"Dublin, Ireland",EMP0075,12,0,9,39,27,16.67,3,On Leave
+EMP0019,Jane!,Johnson,jane!.johnson_at_example.com,Operations,Operations Manager,2018-03-19,98859,2,10,"San Francisco, CA, USA",EMP0094,0,0,8,,20,11.63,5,Terminated
+EMP0589,Hannah,Miller,hannah.miller@example.com,Sales,Account Manager,2018-06-07,135675,2,15,,EMP0048,0,170721,1,,9,8.19,1,Terminated
+EMP0978,Jane,Johnson,,Marketing,Marketing specialist,2018-01-25,77954,4,11,"San Francisco, CA, USA",EMP0051,12,0,7,,3,7.63,0,On Leave
+EMP0229,Charlie,Miller,charlie.miller@example.com,Operations,Supply Chain Analyst,2020-02-03,93128,2,0,"Paris, France",EMP0044,12,0,6,75,20,4.33,3,
+EMP0488,BOB,Brown,bob.brown@example.com,Finance,Accountant,2023-01-04,148642,,,"New York, NY, USA",EMP0003,4,0,4,48,27,18.36,5,Terminated
+EMP0491,Ian,Smith,ian.smith@example.com,IT,Software Engineer,2024-12-02,109230,5,3,"Singapore, Singapore",EMP0037,7,0,9,97,1,14.27,2,Terminated
+EMP0551,Fiona,Jones,fiona.jones@example.com,Operations,Operations Manager,2021-01-20,124657,1,16,"New York, NY, USA",EMP0071,13,,3,72,6,13.7,2,Terminated
+EMP0500,Diana,Smith,diana.smith@example.com,Sales,Sales Representative,2023-08-27,-5000,2,8,"New York, NY, USA",EMP0015,13,429357,,34,15,2.44,4,Terminated
+EMP0859,Diana,Martinez,diana.martinez@example.com,HR,Recruiter,2018-03-30,,3,15,,EMP0053,4,0,7,,29,13.91,,On Leave
+EMP0801,Fiona,Garcia,,IT,Systems Architect,2022-01-21,116298,4,19,"London, UK",EMP0065,2,0,2,,8,1.22,2,Terminated
+EMP0030,Alice,Brown,alice.brown@example.com,Operations,Logistics Coordinator,2017-07-14,147155,3,8,"San Francisco, CA, USA",EMP0060,6,0,2,26,28,13.73,3,Terminated
+EMP0298,George,Rodriguez,george.rodriguez@example.com,Marketing,SEO Expert,2024-05-11,48489,5,12,"Berlin, Germany",EMP0019,,0,10,32,1,13.08,0,On Leave
+EMP0331,John,Williams,john.williams@example.com,Operations,Logistics Coordinator,2023-11-25,57427,5,13,"Dublin, Ireland",EMP0009,2,0,2,15,14,3.64,3,Active
+EMP0481,Bob,Davis,bob.davis@example.com,HR,HR Manager,2020-11-17,706228,4,6,,EMP0008,3,0,3,100,0,18.11,4,On Leave
+EMP0372,Fiona,Jones,fiona.jones@example.com,,Supply Chain Analyst,2023-05-04,54452,1,20,"London, UK",EMP0008,7,0,7,79,9,,0,On Leave
+EMP0610,,Brown,,IT,Software Engineer,2023-05-08,75021,5,19,"Dublin, Ireland",EMP0032,5,0,9,54,11,12.32,2,Active
+EMP0404,Ian,Brown,ian.brown@example.com,Finance,,2018-12-19,79757,4,0,"Dublin, Ireland",EMP0028,15,0,3,93,7,7.01,1,Active
+EMP0421,Jane,Johnson,jane.johnson@example.com,Sales,Sales Representative,,114618,1,8,"Dublin, Ireland",EMP0018,1,123958,3,13,25,1.22,3,On Leave
+,Ian,Williams,ian.williams@example.com,Sales,Account Manager,2023-09-04,134169,4,5,"Singapore, Singapore",EMP0012,7,,7,56,18,4.51,5,Active
+,John,Williams,john.williams@example.com,HR,HR Generalist,2021-11-23,,1,14,"Tokyo, Japan",EMP0096,0,0,10,21,6,7.1,2,Terminated
+EMP0748,Charlie,Smith,charlie.smith_at_example.com,Finance,Financial Analyst,2021-04-12,3436,3,1,,EMP0025,14,0,3,78,18,17.86,2,Terminated
+EMP1028,Alice,Jones,alice.jones@example.com,Sales,Sales Representative,2015-02-12,140611,1,5,,EMP0020,5,,10,15,,12.59,4,Terminated
+EMP0429,Julia,Garcia,,Marketing,Marketing specialist,2023-04-25,127822,2,1,"Dublin, Ireland",EMP0037,1,0,,94,27,12.27,3,Active
+EMP0310,John,Johnson,john.johnson@example.com,HR,HR Generalist,2022-03-31,953326,,3,"Toronto, Canada",EMP0080,8,0,4,84,15,1.13,5,On Leave
+EMP0438,John,Jones,john.jones_at_example.com,Sales,Sales Representative,2022-03-14,,2,0,"Dublin, Ireland",EMP0003,4,82704,10,97,27,8.76,0,On Leave
+EMP0820,Diana,Miller,diana.miller@example.com,Marketing,,2021-08-18,43158,2,12,"Paris, France",,3,0,6,39,29,1.07,,
+EMP1007,FIONA,Smith,fiona.smith@example.com,IT,,2022-07-13,100530,4,4,"London, UK",EMP0096,10,0,4,15,19,3.14,1,Active
+EMP0464,John,Garcia,john.garcia@example.com,Marketing,Content Creator,2015-04-03,80615,2,18,,EMP0001,1,0,1,56,30,9.22,1,On Leave
+,Alice,brown,alice.brown_at_example.com,Marketing,Marketing specialist,2016-07-30,109977,4,13,"Dublin, Ireland",EMP0034,14,0,4,55,,4.03,5,Active
+EMP0378,Fiona,Jones,fiona.jones@example.com,Marketing,SEO Expert,2015-12-19,84141,4,19,"Sydney, Australia",,,0,4,65,16,3.5,0,Active
+EMP0942,Diana,Rodriguez,diana.rodriguez@example.com,HR,Recruiter,2022-02-03,85446,1,9,"Berlin, Germany",EMP0035,9,0,5,32,9,18.32,0,Terminated
+EMP0276,Ian,Brown,ian.brown@example.com,IT,Systems Architect,2022-02-17,109129,2,2,"London, UK",EMP0085,14,0,,41,22,7.92,1,Active
+EMP0356,Hannah,Garcia,hannah.garcia@example.com,,Operations Manager,2020-12-31,,1,,,EMP0008,14,0,10,72,19,4.44,4,On Leave
+EMP0028,ALICE,garcia,alice.garcia@example.com,Marketing,Marketing specialist,2021-11-13,56145,1,1,"New York, NY, USA",EMP0002,14,0,2,34,23,16.27,2,On Leave
+EMP0381,Edward,Williams,edward.williams@example.com,Marketing,Content Creator,2017-05-04,35806,4,8,"San Francisco, CA, USA",EMP0022,6,0,9,74,26,4.26,2,On Leave
+EMP0776,GEORGE,Davis,george.davis@example.com,Finance,Financial Analyst,2024-05-13,45022,1,5,"San Francisco, CA, USA",EMP0047,13,0,3,71,,12.06,2,Active
+EMP0467,Fiona,Brown,fiona.brown@example.com,HR,HR Generalist,16/12/2017,64340,,6,"Berlin, Germany",EMP0020,1,0,7,52,27,3.56,2,Terminated
+EMP0732,Hannah,Martinez,hannah.martinez@example.com,Marketing,SEO Expert,2020-10-10,89208,,0,"Dublin, Ireland",EMP0058,9,0,8,32,23,5.55,4,Terminated
+EMP0173,Bob,Rodriguez,bob.rodriguez@example.com,Finance,Financial Analyst,2021-02-07,107677,3,,"Berlin, Germany",EMP0071,7,0,2,51,3,18.12,4,Active
+EMP0289,Diana,Brown,diana.brown@example.com,Finance,Financial Analyst,,109212,4,16,"Dublin, Ireland",EMP0051,8,0,7,71,2,13.49,1,On Leave
+EMP1046,Edward,Brown,,,Recruiter,2020-10-03,140243,4,9,"Paris, France",EMP0036,3,0,10,67,30,13.47,1,
+EMP0729,Alice,Williams,alice.williams@example.com,Marketing,Marketing specialist,2023-01-09,70411,1,13,,EMP0042,,,8,62,10,19.47,2,Active
+EMP0718,Julia,Smith,julia.smith@example.com,,Recruiter,2016-04-19,63089,1,17,"San Francisco, CA, USA",EMP0051,14,0,2,94,23,14.56,0,Terminated
+EMP0040,Julia,,,Finance,Financial Analyst,2019-09-25,100038,5,,"New York, NY, USA",EMP0046,12,0,6,93,29,4.47,2,On Leave
+EMP0235,Julia,Miller,julia.miller@example.com,Finance,Financial Analyst,2024-09-29,122209,,0,"New York, NY, USA",EMP0065,5,0,7,55,13,5.37,3,Terminated
+,Bob,Martinez,bob.martinez@example.com,Finance,Audit Manager,2017-07-27,76662,,15,"Toronto, Canada",EMP0046,8,0,7,51,30,12.46,5,Active
+EMP0735,Edward,Johnson,edward.johnson@example.com,Finance,Financial Analyst,2019-06-19,40913,4,15,"London, UK",EMP0004,3,0,8,70,30,15.85,1,Terminated
+EMP0041,George,Rodriguez,george.rodriguez@example.com,Sales,Account Manager,2021-05-28,133780,1,6,"Tokyo, Japan",EMP0077,5,375612,3,3,16,6.88,1,Active
+EMP0758,Diana!,Williams,diana!.williams@example.com,Marketing,Content Creator,2021-10-21,125667,4,16,"New York, NY, USA",EMP0098,12,0,7,25,25,13.68,3,
+EMP0672,George,Brown,george.brown@example.com,Marketing,SEO Expert,2022-11-11,74521,2,15,"San Francisco, CA, USA",EMP0033,14,0,5,4,19,16.89,1,Terminated
+EMP0127,Ian,Williams,ian.williams@example.com,HR,Recruiter,,101474,4,12,"New York, NY, USA",EMP0032,1,0,1,94,18,,0,Terminated
+EMP0876,George,,george.garcia@example.com,Sales,Sales Representative,2021-01-01,96217,2,13,"Singapore, Singapore",EMP0047,14,,7,23,14,,0,On Leave
+EMP0480,Julia,Williams,julia.williams@example.com,IT,Systems Architect,2018-06-24,63648,4,3,"Berlin, Germany",EMP0063,3,0,6,0,29,9.73,3,
+EMP1037,Julia,Jones,,HR,Recruiter,2015-12-15,70920,4,18,"Paris, France",EMP0019,9,0,3,66,27,2.59,2,
+EMP0284,George,Smith,george.smith@example.com,Sales,Regional Sales Lead,2016-09-19,-5000,3,18,"Sydney, Australia",EMP0025,6,370241,4,90,12,17.43,2,Terminated
+EMP1023,Alice,Miller,alice.miller@example.com,Operations,Supply Chain Analyst,2018-04-25,59107,1,18,"Sydney, Australia",EMP0090,14,0,9,53,23,11.73,2,On Leave
+EMP0319,Jane,Johnson,jane.johnson@example.com,Marketing,Content Creator,,37900,1,6,"Paris, France",EMP0050,11,0,3,33,22,4.8,2,Active
+EMP0948,Jane,Rodriguez,jane.rodriguez@example.com,Operations,Supply Chain Analyst,2015-02-25,2535,4,4,"Toronto, Canada",,12,0,4,1,0,5.46,5,Terminated
+EMP0039,Diana,Smith,diana.smith@example.com,Marketing,SEO Expert,2023-07-11,123589,4,7,"Singapore, Singapore",EMP0050,5,0,9,58,27,19.4,3,On Leave
+EMP0574,Edward,Smith,edward.smith@example.com,,Recruiter,2019-10-26,70966,1,9,"Dublin, Ireland",EMP0074,11,0,4,23,17,6.04,,On Leave
+,Hannah,Davis,hannah.davis@example.com,Sales,Sales Representative,2015-12-17,57034,2,5,"Singapore, Singapore",EMP0093,9,214401,6,76,22,,1,Active
+EMP0511,,Williams,,HR,HR Generalist,2016-09-18,130388,3,9,"San Francisco, CA, USA",EMP0057,10,0,10,67,18,6.84,4,On Leave
+EMP1002,Ian,Rodriguez,ian.rodriguez@example.com,Sales,Regional Sales Lead,2024-11-16,38045,1,12,"Tokyo, Japan",EMP0023,9,56667,2,,6,8.51,4,On Leave
+EMP0091,Jane,Williams,jane.williams@example.com,Finance,Audit Manager,,71717,4,2,,EMP0090,,0,5,32,6,5.02,0,Active
+EMP0088,,,,,Regional Sales Lead,2018-07-02,110091,3,10,"Toronto, Canada",EMP0005,12,232157,3,,6,16.27,2,Active
+EMP0573,,jones,george.jones@example.com,HR,Recruiter,2021-11-01,88506,3,11,"Dublin, Ireland",EMP0077,,0,10,3,4,9.72,0,Active
+EMP0059,DIANA,Jones,diana.jones@example.com,IT,Software Engineer,2021-06-16,53191,1,15,"Tokyo, Japan",EMP0098,,0,5,61,14,16.36,4,On Leave
+EMP0956,Alice,Miller,alice.miller@example.com,Marketing,SEO Expert,2020-10-09,,5,6,"Dublin, Ireland",EMP0098,14,0,,61,19,6.12,4,Active
+EMP0001,Hannah,Miller,hannah.miller@example.com,Marketing,Content Creator,2021-10-23,117436,3,4,"Toronto, Canada",EMP0085,3,0,5,87,0,18.59,5,
+EMP0083,Charlie,Martinez,charlie.martinez@example.com,Marketing,Content Creator,2019-01-08,53525,3,6,"Singapore, Singapore",EMP0031,,0,7,35,6,8.3,4,Active
+EMP0766,,Johnson,,Sales,Regional Sales Lead,2018-01-18,125850,1,18,"Toronto, Canada",EMP0014,12,358728,3,90,26,4.93,1,Terminated
+EMP0641,Charlie,Smith,charlie.smith_at_example.com,HR,,2024-03-02,142829,3,5,"San Francisco, CA, USA",EMP0032,4,0,,90,28,0.66,4,Terminated
+EMP0351,Julia!,Williams,julia!.williams_at_example.com,HR,Recruiter,2015-09-26,38251,5,16,"Toronto, Canada",EMP0034,0,0,4,70,24,11.35,5,Terminated
+EMP0107,Julia,,julia.miller@example.com,IT,Software Engineer,2023-03-30,,2,13,"Dublin, Ireland",EMP0079,8,,7,75,6,,4,Terminated
+EMP0658,Edward,Smith,edward.smith@example.com,Sales,Regional Sales Lead,2022-08-15,49233,2,3,"Sydney, Australia",,2,62136,2,55,2,18.81,5,Terminated
+EMP0217,George,Davis,george.davis@example.com,Marketing,Marketing specialist,2016-10-19,112903,3,8,"Berlin, Germany",,4,0,6,7,3,14.31,3,Terminated
+EMP0576,Julia,Jones,julia.jones@example.com,Finance,Financial Analyst,2020-04-18,,2,7,"Tokyo, Japan",EMP0023,,0,5,31,,7.9,5,Active
+EMP0833,Fiona,Miller,fiona.miller@example.com,,HR Generalist,2024-09-04,136359,2,3,"Paris, France",EMP0005,0,0,6,86,,19.42,3,On Leave
+EMP0883,Jane,Miller,jane.miller@example.com,Marketing,,2022-12-24,78719,1,6,"Tokyo, Japan",EMP0009,1,0,8,8,16,0.2,4,Active
+EMP0585,Ian,Garcia,ian.garcia@example.com,Sales,Regional Sales Lead,2016-06-09,127944,3,0,"Tokyo, Japan",EMP0069,9,439444,2,8,17,6.62,4,Terminated
+EMP0248,HANNAH,Davis,hannah.davis@example.com,Operations,Logistics Coordinator,2015-09-19,90460,1,7,"Dublin, Ireland",EMP0052,4,0,5,55,10,6.91,0,On Leave
+EMP0962,George,Martinez,george.martinez@example.com,IT,Software Engineer,2022-02-04,113191,3,12,"Paris, France",EMP0058,15,0,7,47,10,6.1,3,Active
+EMP0286,Edward,Jones,edward.jones@example.com,IT,IT Support,22/07/2021,118611,3,15,"Tokyo, Japan",EMP0028,7,0,9,0,,6.99,4,Terminated
+EMP0261,Edward,Brown,edward.brown@example.com,,Sales Representative,2017-09-05,138748,5,2,,EMP0050,7,10770,9,44,12,2.43,2,Active
+EMP0872,Charlie,Williams,charlie.williams@example.com,Operations,Supply Chain Analyst,11/05/2018,136712,5,0,"Sydney, Australia",EMP0056,2,,4,94,14,0.43,,On Leave
+EMP0998,Fiona,,fiona.rodriguez@example.com,Finance,Audit Manager,,122699,2,13,"Toronto, Canada",EMP0094,3,,,58,4,14.86,2,Terminated
+EMP0106,Hannah,Brown,hannah.brown@example.com,Sales,Sales Representative,2017-06-19,61693,2,18,"Sydney, Australia",,5,63564,5,81,8,9.7,3,On Leave
+EMP1021,Jane,,jane.martinez@example.com,Finance,Accountant,2016-06-06,95709,1,10,"Toronto, Canada",EMP0041,4,0,7,5,13,12.42,1,
+EMP0689,Diana,Smith,diana.smith@example.com,Finance,Audit Manager,2020-04-18,136655,4,1,"Berlin, Germany",EMP0074,4,0,2,49,21,12.57,5,
+EMP0800,John,Smith,john.smith@example.com,Finance,,2017-01-25,138430,5,,"New York, NY, USA",EMP0086,7,0,,81,14,,1,Active
+EMP0443,Edward,,edward.jones@example.com,Marketing,SEO Expert,2023-05-06,39456,3,5,"Dublin, Ireland",EMP0013,4,0,4,26,7,5.94,3,Active
+EMP0685,,Williams,diana!.williams@example.com,,Audit Manager,2024-08-06,49666,5,5,"Sydney, Australia",EMP0037,7,0,2,72,9,15.24,,Terminated
+EMP0243,Hannah,Rodriguez,hannah.rodriguez@example.com,Marketing,Content Creator,2020-07-15,148129,3,,"Paris, France",EMP0036,7,0,9,7,,8.03,0,On Leave
+EMP0426,Diana,Jones,diana.jones_at_example.com,IT,Software Engineer,2021-04-22,146641,5,8,"Sydney, Australia",EMP0023,12,,3,,30,19.22,3,Terminated
+EMP0063,George,Smith,george.smith@example.com,Finance,Financial Analyst,2023-07-14,80632,1,13,"Sydney, Australia",EMP0070,2,0,8,60,13,10.53,1,Terminated
+EMP0454,Ian,Johnson,ian.johnson@example.com,Sales,Regional Sales Lead,2022-03-03,130610,5,6,"New York, NY, USA",EMP0081,13,129772,,,2,18.88,5,Active
+EMP0551,Fiona,Jones,fiona.jones@example.com,Operations,Operations Manager,2021-01-20,124657,1,16,"New York, NY, USA",EMP0071,13,,3,72,6,13.7,2,Terminated
+EMP0758,Diana!,Williams,diana!.williams@example.com,Marketing,Content Creator,2021-10-21,125667,4,16,"New York, NY, USA",EMP0098,12,0,7,25,25,13.68,3,
+,Ian,Martinez,ian.martinez@example.com,Finance,Accountant,2018-12-16,41358,1,1,"Berlin, Germany",EMP0068,12,0,,31,30,1.51,5,Active
+EMP0013,Fiona,Johnson,fiona.johnson@example.com,Sales,Sales Representative,2017-08-27,124200,3,12,"Singapore, Singapore",,14,285404,7,66,22,10.75,5,Terminated
+,Fiona,,fiona.brown@example.com,HR,HR Manager,2015-12-11,85506,3,14,"London, UK",EMP0052,1,0,5,90,15,1.27,4,
+EMP0386,Julia,Williams,julia.williams@example.com,Marketing,,2018-04-01,123585,1,12,"Berlin, Germany",EMP0086,4,0,6,3,11,9.84,,On Leave
+EMP0925,,Johnson,charlie.johnson@example.com,Finance,Accountant,2020-01-18,49692,5,19,"San Francisco, CA, USA",EMP0065,15,0,6,46,12,15.21,0,Active
+EMP0031,Ian,miller,ian.miller@example.com,IT,Systems Architect,2016-05-17,90938,4,14,"San Francisco, CA, USA",EMP0074,10,0,4,85,11,19.0,,Active
+EMP0076,DIANA,Jones,diana.jones@example.com,IT,Software Engineer,2019-02-27,,3,19,"London, UK",EMP0067,2,0,7,7,16,,1,On Leave
+EMP0466,Jane,Williams,jane.williams@example.com,HR,HR Generalist,2020-01-22,56670,5,7,"Berlin, Germany",EMP0019,2,0,7,94,,,2,Active
+EMP0367,Bob,Davis,bob.davis@example.com,Finance,Financial Analyst,2017-07-16,52881,2,13,"Toronto, Canada",EMP0048,5,0,7,15,2,15.14,4,Active
+EMP0189,Alice,Johnson,alice.johnson@example.com,IT,Software Engineer,2020-01-06,105036,2,11,"Paris, France",EMP0025,11,0,8,35,0,13.88,0,Active
+EMP0279,,Davis,jane.davis@example.com,,HR Generalist,2023-06-12,120782,4,8,"Toronto, Canada",EMP0035,7,0,3,65,7,9.53,1,On Leave
+EMP0687,Ian,,ian.rodriguez@example.com,,Regional Sales Lead,,137421,3,15,"Dublin, Ireland",EMP0008,0,183443,9,75,11,6.7,5,Terminated
+EMP0493,Bob,Williams,,Sales,Regional Sales Lead,2016-07-30,-5000,2,11,"London, UK",EMP0024,11,177105,3,88,7,18.31,3,Active
+EMP0774,Hannah,Martinez,hannah.martinez@example.com,Marketing,SEO Expert,09/09/2016,104937,1,4,"Tokyo, Japan",EMP0100,6,,3,3,28,6.86,0,Terminated
+EMP0890,Fiona!,Johnson,,Sales,Sales Representative,,116482,5,0,,EMP0078,12,236891,8,8,30,14.49,1,Terminated
+EMP0314,Fiona!,Rodriguez,fiona!.rodriguez@example.com,,,2018-09-02,34758,3,3,"Berlin, Germany",EMP0083,10,0,10,21,14,7.74,3,
+EMP0636,Alice,Davis,alice.davis_at_example.com,HR,HR Generalist,2017-08-06,74250,4,6,"Dublin, Ireland",,5,,10,40,3,15.32,0,Terminated
+EMP0285,Fiona,Rodriguez,fiona.rodriguez@example.com,HR,HR Manager,2022-12-27,92913,4,3,"Sydney, Australia",EMP0031,13,0,5,,,10.17,1,On Leave
+EMP0384,Bob,Brown,bob.brown@example.com,IT,Systems Architect,2023-08-15,94978,1,17,"Tokyo, Japan",EMP0093,8,0,8,62,6,12.78,3,
+EMP0319,Jane,Johnson,jane.johnson@example.com,Marketing,Content Creator,,37900,1,6,"Paris, France",EMP0050,11,0,3,33,22,4.8,2,Active
+EMP0559,Ian,Garcia,ian.garcia@example.com,IT,Systems Architect,2023-02-01,125727,3,16,"San Francisco, CA, USA",EMP0043,10,0,9,70,9,11.98,3,On Leave
+EMP0701,Alice,Rodriguez,alice.rodriguez@example.com,HR,HR Generalist,2016-01-06,100875,3,,"Sydney, Australia",EMP0002,7,0,1,99,1,15.58,2,Active
+EMP0983,Alice,,alice.jones@example.com,Sales,Account Manager,2016-07-23,95614,3,4,"Berlin, Germany",EMP0018,7,254651,2,95,11,2.56,2,Active
+EMP0726,Diana,Williams,diana.williams@example.com,Sales,Account Manager,2017-06-12,65028,4,13,"Tokyo, Japan",EMP0074,2,354982,1,77,24,2.19,4,Active
+EMP0838,Jane,Williams,jane.williams@example.com,IT,IT Support,2017-10-20,45228,,9,"Singapore, Singapore",EMP0018,4,0,5,,8,13.14,2,Terminated
+EMP0485,Jane,Martinez,jane.martinez@example.com,Operations,Supply Chain Analyst,2019-07-12,,1,17,"Dublin, Ireland",EMP0097,,0,7,67,5,,0,On Leave
+EMP0495,Diana,Smith,diana.smith@example.com,HR,HR Manager,2022-07-22,75866,2,2,"London, UK",EMP0069,12,0,3,53,7,12.46,,On Leave
+EMP0953,Hannah,Johnson,hannah.johnson@example.com,Sales,Sales Representative,2015-10-11,132833,4,5,"New York, NY, USA",EMP0009,10,489944,10,49,12,4.91,3,Active
+EMP0143,Bob,Johnson,bob.johnson@example.com,HR,,2020-11-22,129401,,14,"Berlin, Germany",EMP0095,11,0,2,98,28,15.43,1,Terminated
+EMP0651,Hannah,Williams,hannah.williams@example.com,Sales,Regional Sales Lead,2018-09-05,30331,2,15,"Toronto, Canada",,2,,10,63,19,12.99,2,On Leave
+EMP0462,Jane,Martinez,,,HR Generalist,2019-11-14,64652,2,16,"Singapore, Singapore",EMP0024,14,0,4,50,5,11.58,0,Terminated
+EMP0415,Hannah,Miller,hannah.miller@example.com,Sales,Sales Representative,2024-01-01,70037,,3,"Berlin, Germany",,8,,1,13,13,0.38,1,On Leave
+EMP0913,Hannah,Brown,hannah.brown_at_example.com,Finance,Financial Analyst,2016-06-28,132098,1,4,"London, UK",EMP0037,6,0,7,47,23,0.84,0,On Leave
+,Alice,Jones,,IT,Software Engineer,2023-01-14,108363,,7,"Dublin, Ireland",EMP0076,0,,,19,10,1.81,5,On Leave
+EMP0424,Julia,rodriguez,julia.rodriguez@example.com,Sales,Sales Representative,2019-03-06,,2,20,"Singapore, Singapore",EMP0062,7,480695,9,57,27,1.29,1,Active
+,Edward,Brown,edward.brown@example.com,Operations,Supply Chain Analyst,2023-01-19,82433,4,7,"New York, NY, USA",EMP0012,0,0,8,86,6,,5,Active
+EMP0607,Julia,Jones,julia.jones@example.com,IT,Software Engineer,,124359,4,12,"New York, NY, USA",EMP0034,7,0,6,,5,15.1,4,Active
+EMP0231,Charlie,Davis,charlie.davis@example.com,Finance,Financial Analyst,2017-01-08,129167,2,18,"Tokyo, Japan",EMP0093,,0,7,35,14,0.79,4,
+EMP0708,John,Smith,john.smith@example.com,IT,Software Engineer,2017-04-18,42308,,16,"London, UK",EMP0046,0,0,2,53,12,6.69,1,Terminated
+EMP0109,Charlie,Williams,charlie.williams@example.com,Sales,Sales Representative,2015-10-06,36178,3,6,"Sydney, Australia",EMP0013,5,357442,2,,1,14.07,4,On Leave
+EMP0849,Edward,Johnson,edward.johnson_at_example.com,Finance,Accountant,2021-02-14,48735,4,,"Tokyo, Japan",EMP0020,,0,10,11,,11.91,2,On Leave
+EMP0727,Hannah,Miller,hannah.miller@example.com,Marketing,SEO Expert,2017-02-26,84888,4,12,,EMP0022,8,0,4,68,23,18.82,1,Active
+EMP0539,Ian,Smith,ian.smith@example.com,HR,HR Generalist,2018-04-08,87663,2,6,"Toronto, Canada",EMP0021,9,,7,60,11,9.18,2,Active
+EMP0476,Julia,Martinez,julia.martinez@example.com,HR,HR Generalist,2018-05-23,,,1,"Dublin, Ireland",EMP0007,2,0,1,,12,14.6,0,Terminated
+EMP0067,Edward,,edward.miller@example.com,HR,HR Manager,2017-03-01,127601,5,11,"Paris, France",EMP0089,10,0,9,,11,15.78,2,Active
+EMP0494,John,Jones,john.jones@example.com,,Supply Chain Analyst,2023-12-12,133375,1,,"San Francisco, CA, USA",EMP0041,14,0,8,86,15,9.8,4,Active
+EMP0565,Hannah,Johnson,hannah.johnson@example.com,Operations,Logistics Coordinator,2018-08-05,140470,3,10,"Dublin, Ireland",EMP0014,13,0,,16,25,5.65,5,On Leave
+EMP0082,Diana,Martinez,diana.martinez@example.com,Finance,Audit Manager,2017-07-10,123808,2,,"London, UK",,11,0,2,71,23,15.98,,Terminated
+EMP0357,Julia,Davis,,IT,Software Engineer,07/06/2021,102592,2,2,"Paris, France",EMP0099,14,0,9,24,27,0.73,5,Terminated
+EMP0579,Edward,Davis,,Marketing,SEO Expert,2016-04-23,144567,2,7,"New York, NY, USA",EMP0036,4,0,5,99,1,3.69,,Active
+EMP0111,Hannah,Johnson,hannah.johnson@example.com,Sales,,2015-01-10,141586,1,18,"Sydney, Australia",EMP0094,0,262709,10,62,15,19.15,0,Terminated
+EMP0742,Charlie,Jones,charlie.jones@example.com,Operations,Supply Chain Analyst,2015-07-25,57063,3,5,"Toronto, Canada",EMP0056,15,0,6,53,13,19.59,3,Active
+EMP0375,Edward,Garcia,edward.garcia@example.com,HR,Recruiter,2023-08-29,79165,5,16,"Paris, France",EMP0023,0,0,8,5,,10.26,2,Terminated
+EMP0665,Ian,Rodriguez,ian.rodriguez@example.com,Operations,Supply Chain Analyst,2023-07-19,126575,,18,"Toronto, Canada",EMP0037,15,0,4,67,12,2.81,4,On Leave
+EMP0169,George,Martinez,george.martinez@example.com,Marketing,Content Creator,,2241,4,3,"New York, NY, USA",EMP0017,0,0,9,89,24,9.62,2,Terminated
+EMP1033,Fiona,Brown,fiona.brown@example.com,Operations,Supply Chain Analyst,2020-04-29,61024,2,4,"Singapore, Singapore",EMP0100,15,0,7,10,7,17.3,,Terminated
+EMP0577,Edward,Johnson,edward.johnson@example.com,Marketing,SEO Expert,2024-11-02,62371,1,11,"Berlin, Germany",EMP0025,12,0,2,89,4,13.17,4,Active
+EMP0390,CHARLIE,Rodriguez,charlie.rodriguez@example.com,Marketing,,2019-01-07,1563,4,20,"Singapore, Singapore",EMP0029,6,0,6,76,9,6.71,1,Terminated
+EMP0915,Julia,Miller,julia.miller@example.com,Sales,Sales Representative,2021-08-04,114708,3,10,"London, UK",EMP0041,6,102351,2,6,10,8.73,1,On Leave
+EMP0531,Jane,Jones,jane.jones@example.com,Sales,Regional Sales Lead,2023-12-11,148050,2,1,,EMP0066,4,193209,10,82,9,2.41,3,Terminated
+EMP0061,Julia!,Miller,julia!.miller@example.com,Operations,Supply Chain Analyst,2023-08-31,134058,5,4,"Paris, France",EMP0010,8,0,10,20,7,19.44,0,
+EMP0432,Edward,Brown,edward.brown@example.com,Marketing,Content Creator,2019-12-28,72937,4,17,"San Francisco, CA, USA",EMP0081,13,0,4,,5,2.82,2,
+EMP0114,George,Martinez,george.martinez@example.com,Marketing,,2017-01-27,,2,17,,EMP0005,7,0,8,26,11,3.06,1,On Leave
+EMP0568,Edward,Miller,edward.miller@example.com,Marketing,,2022-06-01,136600,4,2,"London, UK",EMP0059,9,0,1,70,2,8.99,2,On Leave
+EMP0239,HANNAH,miller,hannah.miller@example.com,HR,HR Manager,20/02/2022,53424,,3,"Paris, France",EMP0038,12,0,,4,14,3.61,3,Terminated
+EMP0914,Alice,Williams,alice.williams@example.com,Finance,Financial Analyst,2020-01-24,75072,5,3,"Tokyo, Japan",EMP0078,9,0,9,91,2,13.41,4,On Leave
+EMP0843,Edward,Johnson,edward.johnson@example.com,IT,Systems Architect,2022-08-06,71658,3,3,"New York, NY, USA",,0,0,5,64,8,1.77,0,
+EMP0649,Bob,Brown,bob.brown@example.com,,Operations Manager,2015-09-11,97625,1,16,"Toronto, Canada",EMP0090,13,0,7,13,25,2.06,5,On Leave
+EMP0608,Julia,Johnson,julia.johnson@example.com,,Sales Representative,2023-08-19,99224,2,18,"Berlin, Germany",EMP0032,2,298696,7,0,18,18.63,4,Terminated
+EMP0254,ALICE,garcia,alice.garcia@example.com,HR,HR Generalist,2020-04-20,52779,2,13,"London, UK",EMP0084,8,0,4,,25,9.57,5,Active
+EMP0927,Charlie,Smith,charlie.smith@example.com,Operations,Logistics Coordinator,2020-02-02,124108,4,13,"Sydney, Australia",EMP0082,10,0,8,7,28,10.03,2,Active
+EMP0069,Jane,Brown,jane.brown@example.com,Marketing,Marketing specialist,2017-12-17,624,2,9,"New York, NY, USA",EMP0022,13,0,2,60,15,10.32,2,Active
+EMP0951,Ian,Rodriguez,ian.rodriguez@example.com,Sales,,2020-04-11,921307,5,3,"Paris, France",EMP0015,13,158913,4,18,,13.52,3,On Leave
+EMP0029,Ian,Brown,ian.brown@example.com,,Operations Manager,2021-05-16,148100,1,12,"New York, NY, USA",EMP0060,5,0,1,40,0,12.99,1,Terminated
+EMP0588,Diana,Miller,,Operations,Operations Manager,2016-12-06,143531,1,10,"San Francisco, CA, USA",EMP0096,1,0,1,94,1,7.85,4,
+EMP0628,Julia,Smith,,Finance,Accountant,2022-03-15,38450,5,,"Paris, France",EMP0091,6,0,10,14,2,19.71,3,Active
+EMP0428,GEORGE,Johnson,george.johnson@example.com,IT,IT Support,04/08/2022,114453,4,12,"Dublin, Ireland",EMP0037,8,,7,83,20,19.76,4,On Leave
+EMP0492,FIONA,Johnson,fiona.johnson@example.com,HR,,2022-09-13,83839,4,10,"Paris, France",EMP0010,,0,10,78,11,0.24,3,On Leave
+EMP0764,Julia,Brown,julia.brown@example.com,HR,HR Generalist,2021-07-25,126604,5,16,"Berlin, Germany",EMP0056,3,0,7,4,29,2.68,0,Active
+EMP0827,Fiona,Garcia,,Sales,Sales Representative,2024-10-19,106040,2,,"Singapore, Singapore",,1,219943,6,7,27,0.48,3,Terminated
+,Alice,Garcia,alice.garcia@example.com,IT,Software Engineer,2016-08-19,105412,4,12,"Dublin, Ireland",EMP0033,4,0,6,21,24,17.79,2,On Leave
+EMP0538,Fiona,Johnson,fiona.johnson@example.com,HR,HR Generalist,2020-10-23,,1,18,"New York, NY, USA",EMP0097,,,1,34,16,13.54,2,Terminated
+EMP0616,Hannah,Rodriguez,hannah.rodriguez@example.com,Finance,Accountant,2022-05-06,139841,4,1,"Singapore, Singapore",EMP0001,3,0,1,100,19,3.73,1,Terminated
+EMP0380,Hannah,Garcia,hannah.garcia@example.com,Operations,Supply Chain Analyst,2021-12-27,100864,3,4,"San Francisco, CA, USA",EMP0016,6,0,5,74,25,11.29,2,Active
+EMP0046,CHARLIE,Williams,charlie.williams@example.com,HR,Recruiter,2015-02-12,111103,3,,"Paris, France",EMP0097,11,0,2,22,13,4.18,1,On Leave
+EMP0738,Hannah,Rodriguez,hannah.rodriguez@example.com,Marketing,,2017-04-25,,2,6,"Tokyo, Japan",EMP0026,14,0,3,18,17,7.67,4,On Leave
+EMP0157,George,Garcia,,,Systems Architect,2023-07-05,131042,3,8,"Berlin, Germany",EMP0013,8,,8,87,26,5.1,1,On Leave
+EMP0398,,Johnson,hannah.johnson@example.com,HR,Recruiter,2023-08-28,127905,3,5,"London, UK",EMP0045,13,0,6,9,8,15.22,5,Terminated
+EMP0320,Julia,Davis,julia.davis@example.com,Finance,Financial Analyst,,45102,3,7,"London, UK",EMP0091,8,0,3,73,25,18.54,0,Terminated
+EMP0868,Charlie,Rodriguez,charlie.rodriguez@example.com,Sales,Account Manager,2015-05-20,72281,2,3,"Singapore, Singapore",EMP0020,14,494896,6,80,21,,0,Terminated
+EMP0358,Alice,Williams,alice.williams@example.com,Finance,Audit Manager,2018-01-02,83231,3,,"Berlin, Germany",EMP0038,1,0,,19,0,1.2,5,Active
+EMP0293,Charlie,Brown,charlie.brown@example.com,Marketing,SEO Expert,2019-07-27,1848,4,7,"Paris, France",EMP0047,5,0,10,94,1,18.33,0,Terminated
+EMP1031,Jane,Jones,jane.jones@example.com,HR,HR Manager,2020-07-23,-5000,2,11,,EMP0025,7,0,2,58,3,,,On Leave
+EMP0923,Jane,Smith,,HR,HR Manager,,76170,2,10,"Singapore, Singapore",EMP0053,15,0,2,62,30,13.27,1,On Leave
+EMP0281,Charlie,Johnson,charlie.johnson@example.com,,Audit Manager,2023-04-08,69907,1,18,"Singapore, Singapore",EMP0098,1,0,,45,,19.07,2,On Leave
+EMP0262,Bob,Brown,bob.brown@example.com,Finance,Accountant,2022-04-08,135369,4,8,"Sydney, Australia",EMP0004,13,0,7,5,23,7.64,1,
+EMP0671,Alice,Johnson,alice.johnson@example.com,HR,Recruiter,2024-06-01,36949,2,9,"San Francisco, CA, USA",EMP0028,3,,,91,9,8.38,0,Active
+EMP0723,George,Martinez,george.martinez@example.com,IT,Systems Architect,2022-12-18,122609,,6,"Dublin, Ireland",EMP0048,14,,4,37,26,15.61,3,
+EMP1008,George,Miller,george.miller@example.com,Marketing,Content Creator,2022-12-26,96218,2,12,"Paris, France",EMP0061,,0,10,82,,0.1,2,Terminated
+EMP0272,Bob,Johnson,bob.johnson@example.com,Sales,Regional Sales Lead,2016-11-19,46189,3,,"Dublin, Ireland",EMP0025,8,15516,10,75,24,6.03,2,Active
+EMP0896,George,Johnson,george.johnson@example.com,IT,Systems Architect,2019-04-27,137611,3,19,"New York, NY, USA",EMP0001,,0,8,13,21,7.9,0,Active
+EMP0093,,Jones,alice.jones@example.com,HR,Recruiter,2017-11-05,50302,1,20,"Sydney, Australia",EMP0085,7,0,1,65,4,15.03,0,Active
+,Hannah,Martinez,hannah.martinez@example.com,Marketing,SEO Expert,2023-11-26,,4,7,"Tokyo, Japan",EMP0015,4,0,,0,12,9.87,4,Active
+EMP0251,Bob,Martinez,bob.martinez@example.com,Finance,Audit Manager,2024-04-06,134991,,7,"San Francisco, CA, USA",EMP0030,3,0,9,22,20,6.52,0,Active
+EMP0954,Julia,Martinez,,Marketing,SEO Expert,2022-01-23,45313,2,6,"San Francisco, CA, USA",EMP0081,10,,6,37,,6.37,2,
+EMP0858,Charlie,Rodriguez,charlie.rodriguez@example.com,IT,IT Support,2022-04-28,80616,4,19,"Paris, France",EMP0031,3,0,10,68,23,13.46,2,
+EMP0505,George,Miller,george.miller@example.com,Finance,Audit Manager,2017-03-19,113410,4,12,"San Francisco, CA, USA",EMP0012,7,0,2,50,21,12.61,2,On Leave
+EMP0587,John,Brown,john.brown@example.com,Finance,Accountant,14/10/2017,41657,3,15,"Toronto, Canada",EMP0012,15,0,7,94,16,,1,Active
+EMP1045,Edward,Johnson,,Finance,Accountant,2016-04-29,115821,5,13,,EMP0060,0,0,6,78,3,4.81,4,On Leave
+EMP0103,Hannah,Johnson,hannah.johnson@example.com,Finance,Financial Analyst,2017-07-08,44186,5,16,"Toronto, Canada",EMP0059,13,0,1,100,6,15.49,4,Terminated
+EMP0795,Ian,Brown,ian.brown@example.com,HR,HR Manager,2019-07-26,40525,1,12,"Singapore, Singapore",EMP0085,12,0,3,94,21,8.12,4,Active
+EMP0411,Fiona,davis,fiona.davis@example.com,Finance,Financial Analyst,2020-12-09,113749,3,0,"London, UK",EMP0032,14,0,,93,4,9.16,4,On Leave
+EMP0333,Jane,johnson,jane.johnson@example.com,Marketing,Marketing specialist,,,5,13,"New York, NY, USA",EMP0099,1,0,9,22,14,6.67,2,
+EMP0681,Alice,Johnson,alice.johnson@example.com,Finance,Audit Manager,2016-03-26,78099,4,20,"Toronto, Canada",EMP0096,11,0,,25,10,17.18,,On Leave
+EMP0829,Jane,Smith,jane.smith@example.com,HR,Recruiter,2018-07-26,147777,,3,"Paris, France",EMP0066,0,0,5,38,6,12.72,5,On Leave
+EMP0521,Fiona,Martinez,fiona.martinez@example.com,Operations,Supply Chain Analyst,2023-03-25,56813,3,11,"Singapore, Singapore",EMP0059,13,0,8,69,10,7.62,,Terminated
+EMP0185,John,Jones,john.jones_at_example.com,,HR Generalist,17/01/2016,59334,1,17,,,4,0,8,70,29,1.34,3,Terminated
+EMP0033,Ian,Miller,ian.miller@example.com,Sales,Sales Representative,,149814,2,17,"New York, NY, USA",EMP0007,13,245062,9,22,13,8.05,3,On Leave
+EMP0137,Ian,Jones,ian.jones@example.com,Finance,Accountant,27/11/2019,73532,5,,"Paris, France",EMP0019,4,0,5,32,5,11.32,4,Terminated
+EMP0007,Julia,Miller,julia.miller@example.com,Sales,Account Manager,2022-07-08,85761,3,7,"Tokyo, Japan",EMP0078,14,429962,7,67,29,5.18,5,Terminated
+EMP1006,,Jones,george.jones_at_example.com,Sales,,2018-03-18,,2,7,,EMP0009,0,-8304,6,3,16,15.58,4,Terminated
+EMP0084,George,Brown,george.brown@example.com,Sales,Regional Sales Lead,2016-01-28,31481,1,14,"Berlin, Germany",EMP0073,,,8,29,10,13.97,3,On Leave
+EMP0482,Julia,Martinez,julia.martinez@example.com,IT,IT Support,2019-10-28,104028,2,19,"San Francisco, CA, USA",EMP0097,12,0,7,83,27,2.81,3,Active
+EMP0586,John,Martinez,john.martinez@example.com,IT,IT Support,2019-09-11,,5,1,"Sydney, Australia",EMP0035,7,0,5,46,24,1.55,0,Active
+EMP0784,Diana,rodriguez,,Sales,Sales Representative,2016-11-25,114960,3,2,"Sydney, Australia",EMP0048,10,,10,51,30,14.42,5,On Leave
+EMP0986,John,Miller,john.miller@example.com,IT,IT Support,23/07/2019,101629,,13,,EMP0034,9,0,5,94,7,7.47,5,Terminated
+EMP0757,Fiona,Miller,fiona.miller@example.com,IT,Systems Architect,2022-03-31,126874,4,4,"Dublin, Ireland",EMP0100,8,0,6,46,7,15.78,,On Leave
+EMP0369,Edward,Jones,edward.jones@example.com,Sales,Regional Sales Lead,2016-10-29,112158,2,9,"Tokyo, Japan",EMP0093,15,125219,,25,10,19.32,,On Leave
+EMP0878,Fiona,Garcia,fiona.garcia@example.com,,,2023-12-03,92862,4,14,,EMP0023,,0,7,27,5,9.28,4,Terminated
+,George,Martinez,george.martinez@example.com,Marketing,Marketing specialist,2020-06-04,90343,2,11,"Singapore, Singapore",EMP0071,,0,4,99,10,15.09,3,Terminated
+EMP0852,Edward,Miller,edward.miller@example.com,Operations,Operations Manager,2017-02-21,66846,1,19,"New York, NY, USA",EMP0063,5,0,5,87,9,5.7,4,Active
+EMP0082,Diana,Martinez,diana.martinez@example.com,Finance,Audit Manager,2017-07-10,123808,2,,"London, UK",,11,0,2,71,23,15.98,,Terminated
+EMP0453,Jane,,jane.miller@example.com,Finance,,2018-10-14,135757,1,0,"Paris, France",EMP0077,15,0,1,20,24,17.1,0,Active
+EMP0604,Bob,Williams,,Operations,Logistics Coordinator,,42858,,3,,EMP0038,8,0,6,,28,8.54,2,Terminated
+EMP0038,,Williams,diana.williams@example.com,Sales,Sales Representative,2016-10-24,35811,5,7,"Paris, France",,9,258360,8,13,7,14.97,1,Active
+EMP0772,Bob,,bob.smith@example.com,Operations,Supply Chain Analyst,2019-08-15,133055,4,18,,EMP0089,10,0,3,32,23,1.01,,Active
+EMP0567,Fiona,Brown,fiona.brown@example.com,HR,HR Generalist,2017-10-14,145977,2,3,"Dublin, Ireland",,15,,3,11,12,18.44,1,Active
+EMP0653,Bob,Johnson,bob.johnson@example.com,,Logistics Coordinator,25/05/2015,90211,2,5,"Paris, France",EMP0068,4,0,9,71,8,15.24,5,Active
+EMP0875,George,Miller,george.miller@example.com,IT,Systems Architect,2021-06-23,75814,1,17,"Toronto, Canada",EMP0037,6,0,4,95,15,14.59,5,On Leave
+EMP0781,Charlie,Rodriguez,charlie.rodriguez@example.com,Marketing,Content Creator,26/10/2024,90848,3,1,"Singapore, Singapore",EMP0081,13,0,7,36,5,6.29,3,Terminated
+EMP0763,Bob,Davis,bob.davis@example.com,IT,Systems Architect,,84045,3,1,"Toronto, Canada",EMP0001,,0,2,20,11,,1,On Leave
+EMP0938,John,Smith,,HR,HR Manager,2018-03-30,115897,5,13,"Sydney, Australia",EMP0072,4,0,7,66,7,,,On Leave
+EMP0639,Edward,Williams,edward.williams@example.com,IT,,18/05/2019,30463,2,11,"Sydney, Australia",EMP0088,7,0,8,19,,3.68,2,Terminated
+EMP0711,Ian,,ian.rodriguez@example.com,,SEO Expert,2017-11-03,39038,3,9,"San Francisco, CA, USA",EMP0044,5,0,,42,14,,4,Active
+EMP0773,Diana,Jones,diana.jones@example.com,IT,Software Engineer,2023-03-21,30858,1,18,"New York, NY, USA",EMP0049,1,0,5,1,7,1.55,2,On Leave
+EMP0971,Bob,Johnson,bob.johnson@example.com,HR,HR Generalist,2017-04-14,103340,4,0,"Sydney, Australia",EMP0031,5,0,7,5,12,4.89,5,Terminated
+EMP0207,Alice,Jones,alice.jones@example.com,IT,Software Engineer,2020-05-30,117008,3,12,"London, UK",EMP0063,4,0,8,7,4,3.59,0,Active
+EMP0095,Diana,Jones,diana.jones@example.com,Finance,Financial Analyst,2016-09-09,4290,3,11,"Dublin, Ireland",EMP0099,12,0,8,93,13,19.44,3,On Leave
+EMP0694,Diana,Davis,diana.davis@example.com,IT,Systems Architect,2024-05-06,37914,5,15,"Berlin, Germany",EMP0078,3,0,4,,2,18.29,,Terminated
+EMP0250,John,rodriguez,,Sales,Sales Representative,2024-09-13,62539,1,19,"San Francisco, CA, USA",EMP0088,10,448718,2,19,18,18.97,2,On Leave
+EMP0045,Ian,Brown,ian.brown@example.com,Finance,Audit Manager,2021-01-19,128806,,14,"Sydney, Australia",EMP0073,11,0,3,86,6,0.57,0,On Leave
+EMP0996,Julia,Rodriguez,julia.rodriguez@example.com,HR,HR Generalist,2019-09-30,87820,2,10,"Singapore, Singapore",EMP0100,11,0,9,63,27,9.12,4,Active
+EMP0409,Charlie,Miller,charlie.miller@example.com,HR,HR Manager,2017-10-21,,2,4,"Paris, France",EMP0046,11,0,10,68,17,8.7,2,On Leave
+EMP0198,Julia,martinez,julia.martinez@example.com,HR,HR Generalist,2020-11-22,62519,4,4,,EMP0040,5,0,5,76,18,18.14,5,Terminated
+EMP0125,George,Martinez,george.martinez@example.com,Marketing,Content Creator,2015-06-03,81659,4,20,"Sydney, Australia",EMP0076,13,0,3,23,23,5.35,5,Terminated
+,Bob!,Jones,bob!.jones@example.com,Marketing,SEO Expert,2021-08-19,84520,3,3,"Singapore, Singapore",EMP0054,10,0,9,36,2,15.57,3,On Leave
+EMP0771,EDWARD,Martinez,edward.martinez@example.com,HR,Recruiter,2021-02-08,145010,4,11,"Berlin, Germany",EMP0071,10,0,10,69,5,,4,Active
+EMP1014,Edward,Smith,edward.smith@example.com,Sales,Account Manager,2024-09-16,52967,2,4,"Tokyo, Japan",EMP0038,7,-8740,6,82,1,3.58,5,Active
+EMP0889,John,Williams,,IT,Systems Architect,2022-11-27,90593,5,3,"Toronto, Canada",EMP0060,3,0,7,2,8,17.57,0,Terminated
+EMP0966,John,Martinez,john.martinez@example.com,IT,,2023-07-25,79114,1,20,,EMP0099,3,0,5,95,23,2.84,3,On Leave
+,Charlie,Martinez,charlie.martinez@example.com,HR,HR Manager,2021-04-10,119801,3,2,"London, UK",EMP0081,2,0,2,89,27,10.72,,On Leave
+EMP0750,Bob,Johnson,bob.johnson@example.com,Marketing,SEO Expert,2018-11-24,110251,2,10,"London, UK",EMP0007,3,0,10,89,2,16.4,5,On Leave
+EMP0867,Diana,Davis,diana.davis@example.com,Finance,Accountant,2021-04-11,115986,,7,"Dublin, Ireland",EMP0061,7,0,,68,30,3.82,0,On Leave
+EMP0219,Hannah,Johnson,hannah.johnson@example.com,IT,Software Engineer,2018-10-11,107019,4,18,"Berlin, Germany",EMP0082,8,0,4,8,3,2.27,5,On Leave
+EMP0855,Ian,Davis,ian.davis@example.com,Operations,Logistics Coordinator,2022-09-28,96939,5,18,"San Francisco, CA, USA",EMP0004,4,0,2,26,20,0.29,4,On Leave
+EMP0457,Edward,Martinez,edward.martinez@example.com,IT,Software Engineer,2016-06-20,30577,2,11,"Singapore, Singapore",EMP0050,10,,1,87,23,7.65,0,On Leave
+EMP0484,George,Miller,george.miller@example.com,Operations,Logistics Coordinator,2023-04-04,100905,2,6,"Paris, France",EMP0051,,0,4,7,7,,0,On Leave
+EMP0629,Charlie,Smith,charlie.smith@example.com,,,2017-10-06,77605,3,10,"Paris, France",EMP0017,,0,10,,20,1.58,4,Active
+EMP0972,George,Smith,george.smith@example.com,Operations,Logistics Coordinator,2016-08-01,673064,5,3,"Berlin, Germany",EMP0068,1,0,6,100,9,11.51,3,Active
+EMP0677,Alice,Garcia,alice.garcia@example.com,Marketing,SEO Expert,2018-02-08,-5000,5,5,"Dublin, Ireland",,6,0,6,38,10,12.63,5,On Leave
+,Diana,rodriguez,diana.rodriguez@example.com,Operations,Supply Chain Analyst,2019-04-19,75732,3,13,"New York, NY, USA",EMP0057,14,0,10,88,16,16.74,3,
+EMP0705,Jane,Miller,jane.miller_at_example.com,Finance,Accountant,2023-06-20,69562,5,9,"Singapore, Singapore",EMP0071,5,0,9,71,24,6.13,4,Terminated
+EMP0922,John,Williams,john.williams@example.com,Operations,Supply Chain Analyst,2017-06-11,120749,3,4,"New York, NY, USA",EMP0067,11,0,7,67,18,,4,Terminated
+EMP0078,Charlie,,charlie.williams@example.com,HR,HR Manager,2018-11-20,111748,2,9,"New York, NY, USA",EMP0047,,0,3,79,26,7.55,5,Terminated
+EMP0792,Edward,Martinez,edward.martinez_at_example.com,HR,HR Generalist,2017-09-25,73239,5,9,"Paris, France",EMP0079,12,0,9,30,27,2.24,3,Active
+EMP0815,Hannah,Williams,hannah.williams@example.com,HR,HR Manager,2019-05-19,96489,1,18,"Sydney, Australia",EMP0005,4,0,7,66,,1.63,0,On Leave
+EMP0796,Jane,Jones,jane.jones@example.com,IT,Systems Architect,2018-01-25,49499,1,1,"Paris, France",EMP0015,12,0,9,42,13,16.38,2,Active
+EMP0662,Charlie,Martinez,charlie.martinez@example.com,Sales,Sales Representative,2022-10-10,43460,2,19,"London, UK",EMP0070,13,-4429,6,2,4,3.2,5,Active
+EMP0693,Bob,Miller,bob.miller@example.com,HR,HR Generalist,2020-07-08,116925,,1,"Singapore, Singapore",EMP0079,13,0,6,56,20,10.62,1,Active
+,Ian,Johnson,ian.johnson@example.com,,HR Manager,2015-06-29,123965,1,10,,EMP0038,10,0,3,83,25,14.38,4,Terminated
+EMP0817,Hannah,Williams,hannah.williams@example.com,IT,Software Engineer,2019-05-19,,1,11,"Tokyo, Japan",EMP0030,2,0,8,90,19,,2,
+EMP0225,Hannah,Garcia,hannah.garcia@example.com,Finance,Accountant,2024-07-16,127920,3,1,"Tokyo, Japan",EMP0084,11,0,3,12,4,3.43,5,Terminated
+EMP0116,FIONA,Davis,fiona.davis@example.com,,Financial Analyst,2021-07-15,138188,2,16,"Toronto, Canada",EMP0076,15,0,9,83,21,17.01,3,Active
+EMP1012,Jane,Davis,jane.davis@example.com,IT,IT Support,2018-01-28,139326,3,9,"Toronto, Canada",EMP0003,0,0,,90,16,2.19,4,Active
+EMP0619,Alice,Williams,alice.williams@example.com,IT,IT Support,2015-10-14,37979,5,,"Tokyo, Japan",EMP0066,1,0,10,95,,17.74,5,Active
+EMP0405,John,Jones,john.jones@example.com,Sales,,2018-08-20,81780,2,17,"Sydney, Australia",EMP0092,,29090,9,,18,14.79,4,Terminated
+EMP0192,Charlie,Williams,charlie.williams@example.com,Sales,Sales Representative,2016-04-14,,3,19,"Toronto, Canada",EMP0022,4,288506,9,13,8,18.18,4,Active
+EMP0734,George,Davis,george.davis@example.com,HR,HR Generalist,2021-05-26,60374,1,14,,,6,0,2,16,20,5.08,1,Active
+EMP0042,Fiona,Jones,fiona.jones@example.com,Sales,Account Manager,2021-02-05,83406,5,13,"Toronto, Canada",EMP0058,0,464334,3,22,23,15.34,,
+EMP0326,John,Garcia,john.garcia@example.com,HR,HR Manager,2022-05-20,95937,4,17,"London, UK",EMP0020,5,0,4,73,4,18.42,0,On Leave
+EMP0603,Hannah,Williams,hannah.williams@example.com,HR,Recruiter,2016-01-29,34780,,11,"Toronto, Canada",EMP0012,1,0,5,12,19,14.11,0,Active
+EMP0635,Fiona,Smith,fiona.smith@example.com,Marketing,Marketing specialist,,76029,1,17,"Berlin, Germany",EMP0061,3,0,5,0,27,11.17,5,Terminated
+EMP0645,John,Davis,john.davis@example.com,Operations,Operations Manager,2018-12-15,87823,3,18,"London, UK",EMP0035,15,0,5,67,7,19.99,2,Active
+EMP0761,,johnson,julia.johnson@example.com,IT,Systems Architect,2018-01-14,81227,1,16,"Singapore, Singapore",EMP0062,2,0,3,13,,14.22,3,On Leave
+EMP0907,Edward,Rodriguez,edward.rodriguez@example.com,Marketing,SEO Expert,2023-10-30,85643,1,18,"Toronto, Canada",EMP0037,4,0,9,26,26,2.45,3,On Leave
+EMP0822,Ian,Johnson,ian.johnson@example.com,Finance,Audit Manager,2019-09-07,145412,3,5,"Paris, France",EMP0010,0,0,8,17,8,11.18,2,Active
+EMP0623,Alice,Garcia,alice.garcia_at_example.com,Marketing,SEO Expert,2015-04-21,58412,2,14,"New York, NY, USA",EMP0048,6,0,4,83,30,16.14,1,Terminated
+EMP0330,Alice,Johnson,,Sales,Regional Sales Lead,2024-05-22,108753,3,17,"Paris, France",EMP0008,7,22140,6,3,13,12.31,4,On Leave
+EMP0465,Jane,Johnson,jane.johnson@example.com,HR,Recruiter,2024-05-02,43162,3,12,"Dublin, Ireland",EMP0051,0,0,2,35,25,9.6,2,Active
+EMP0468,Fiona!,Rodriguez,fiona!.rodriguez@example.com,Marketing,,2015-11-26,71418,2,12,"Dublin, Ireland",EMP0029,15,0,8,86,10,8.64,2,Active
+EMP0397,John,Miller,john.miller_at_example.com,Operations,,2019-04-08,,5,18,"New York, NY, USA",EMP0047,12,0,6,92,24,5.09,5,On Leave
+EMP0932,JULIA,Miller,julia.miller@example.com,Operations,Operations Manager,24/11/2020,38254,4,11,"Paris, France",EMP0025,3,0,7,49,10,19.77,4,Active
+EMP0196,Ian,Brown,ian.brown@example.com,Marketing,Marketing specialist,2021-06-02,3458,1,2,"Toronto, Canada",EMP0064,12,0,8,45,2,12.09,3,On Leave
+EMP0902,Bob,Rodriguez,,Marketing,Content Creator,2022-01-06,34340,1,17,,EMP0052,12,0,8,38,11,4.21,4,Active
+EMP0032,Fiona,Garcia,fiona.garcia@example.com,Finance,Financial Analyst,2015-09-17,130892,5,20,"Sydney, Australia",EMP0037,3,0,2,47,8,16.97,3,Terminated
+EMP0678,,Jones,alice.jones@example.com,Operations,Logistics Coordinator,2015-11-19,31639,,2,"London, UK",EMP0081,8,0,4,91,11,6.23,4,Active
+EMP0287,Jane!,Miller,jane!.miller@example.com,IT,Systems Architect,2019-03-28,115646,3,11,"Berlin, Germany",EMP0028,2,0,1,51,9,,5,Terminated
+EMP0569,Fiona,Garcia,fiona.garcia@example.com,Finance,Financial Analyst,2021-01-16,81868,2,16,"Tokyo, Japan",EMP0087,3,0,1,,18,4.37,1,Terminated
+EMP0980,John,Brown,john.brown@example.com,Sales,Regional Sales Lead,2020-07-18,45467,2,11,"Dublin, Ireland",EMP0028,14,374815,9,30,21,,5,On Leave
+EMP0880,Fiona,Williams,fiona.williams@example.com,HR,,2021-07-01,118010,5,13,"Paris, France",EMP0056,3,0,3,29,13,0.97,2,Active
+EMP0566,Ian,Martinez,ian.martinez@example.com,IT,Software Engineer,2016-10-28,37732,1,19,"Toronto, Canada",EMP0009,7,0,7,33,0,,1,
+EMP0522,Bob,Miller,bob.miller@example.com,Sales,Regional Sales Lead,2022-11-11,135365,4,10,"Singapore, Singapore",EMP0078,13,70283,4,35,5,6.18,2,Active
+EMP0343,Charlie,,charlie.brown@example.com,Finance,Accountant,,139795,5,12,"San Francisco, CA, USA",EMP0061,9,0,1,97,0,10.13,5,Active
+EMP0441,John,Garcia,john.garcia@example.com,IT,Systems Architect,2019-12-01,115792,5,8,"Berlin, Germany",EMP0023,8,0,8,48,12,,3,Terminated
+EMP0552,Bob,Jones,bob.jones@example.com,HR,Recruiter,2022-10-28,66684,3,11,"Paris, France",,9,0,10,9,13,15.15,4,On Leave
+EMP0177,Ian,Rodriguez,ian.rodriguez@example.com,Operations,Operations Manager,2020-01-26,63790,1,9,"New York, NY, USA",EMP0014,5,0,5,100,10,3.12,0,On Leave
+EMP0941,Bob,Brown,bob.brown@example.com,Finance,Audit Manager,2020-05-20,129605,5,3,"New York, NY, USA",EMP0080,6,0,5,23,3,13.8,5,On Leave
+,,Garcia,bob.garcia@example.com,IT,Software Engineer,2019-03-19,3952,3,17,"Tokyo, Japan",EMP0081,6,0,9,78,2,,1,On Leave
+EMP0647,Julia,Brown,julia.brown@example.com,IT,Software Engineer,2024-02-14,110177,4,10,,EMP0024,5,0,6,22,1,13.6,2,Terminated
+EMP0012,Julia,Martinez,julia.martinez@example.com,Operations,Supply Chain Analyst,2015-06-09,123888,4,19,"New York, NY, USA",EMP0009,8,0,9,13,27,3.78,5,Terminated
+EMP0440,Charlie,Johnson,charlie.johnson@example.com,IT,Software Engineer,2023-01-31,143555,1,12,"San Francisco, CA, USA",,15,0,3,94,18,3.35,3,
+EMP0126,Julia,Williams,,,Audit Manager,2023-09-11,124876,4,12,"Tokyo, Japan",,15,0,7,73,26,2.9,5,
+EMP0706,JANE,Smith,jane.smith@example.com,Finance,Audit Manager,2022-04-22,54628,1,19,,EMP0024,0,0,2,90,,4.89,,Terminated
+EMP0659,Hannah,Jones,hannah.jones@example.com,Operations,Operations Manager,2017-07-06,583322,4,20,"Singapore, Singapore",EMP0010,2,0,2,93,26,18.41,5,Terminated
+EMP0668,John,Rodriguez,john.rodriguez@example.com,HR,Recruiter,,57507,3,2,"London, UK",EMP0089,13,0,6,56,,2.01,,Terminated
+EMP0472,Fiona,Johnson,fiona.johnson@example.com,Finance,Financial Analyst,10/05/2021,134540,5,10,"Tokyo, Japan",,,0,4,,15,16.33,3,Terminated
+EMP0929,George,Jones,george.jones@example.com,Sales,Sales Representative,2024-08-17,55928,1,20,"Dublin, Ireland",EMP0070,11,450471,2,41,14,,2,On Leave
+EMP0840,Edward,Williams,edward.williams@example.com,Finance,Audit Manager,,89648,4,3,"Tokyo, Japan",EMP0016,3,0,5,33,3,9.87,4,On Leave
+EMP0992,,Williams,julia.williams@example.com,Sales,Sales Representative,2023-04-01,147791,1,18,"Berlin, Germany",EMP0060,15,15025,6,74,8,5.35,4,On Leave
+EMP0899,Ian,Williams,ian.williams@example.com,HR,HR Manager,2018-09-26,,4,,"Dublin, Ireland",EMP0009,0,0,2,95,9,6.89,4,Active
+EMP0144,Diana,Johnson,diana.johnson_at_example.com,Marketing,Content Creator,2018-02-08,37993,1,16,"Dublin, Ireland",EMP0042,7,0,2,,12,5.8,3,
+EMP0985,Alice,Williams,alice.williams@example.com,IT,IT Support,2015-06-27,102958,5,,"New York, NY, USA",EMP0085,11,0,2,29,20,8.55,5,On Leave
+EMP0353,George,,george.miller@example.com,Finance,Accountant,2015-01-25,136695,5,2,"Berlin, Germany",EMP0056,10,0,2,72,26,5.18,2,On Leave
+EMP0430,John,Rodriguez,john.rodriguez@example.com,Finance,Financial Analyst,2018-05-12,86158,3,13,"Tokyo, Japan",EMP0048,,0,2,,29,1.44,,Terminated
+EMP0648,Alice,Miller,alice.miller@example.com,HR,HR Generalist,2022-11-21,72720,5,20,"Sydney, Australia",EMP0014,0,0,5,20,9,2.71,4,Active
+EMP0072,Ian,Jones,ian.jones@example.com,Finance,Accountant,,,2,18,"Sydney, Australia",EMP0081,14,0,6,58,,15.98,5,On Leave
+EMP0131,John,Davis,john.davis@example.com,Finance,Accountant,2024-01-02,70954,1,16,"Singapore, Singapore",EMP0093,4,0,2,55,17,3.38,4,On Leave
+EMP0765,Alice,Garcia,alice.garcia@example.com,,Financial Analyst,2024-08-24,,4,2,"Singapore, Singapore",EMP0022,0,0,,52,2,2.59,5,On Leave
+EMP1038,Ian,,ian.miller@example.com,Sales,Regional Sales Lead,2023-04-11,145139,2,15,"Tokyo, Japan",EMP0019,1,478543,10,61,2,4.29,2,Terminated
+EMP0595,Diana,Miller,diana.miller@example.com,Sales,Sales Representative,2015-07-04,115001,1,17,"London, UK",EMP0003,14,204166,8,66,30,6.71,0,Terminated
+EMP0744,Jane,Brown,jane.brown_at_example.com,Marketing,SEO Expert,2022-04-04,56342,3,9,"Sydney, Australia",EMP0087,0,0,6,38,8,14.47,5,Terminated
+EMP0047,John,Brown,john.brown@example.com,HR,HR Manager,2023-09-27,117828,,3,"Paris, France",EMP0016,0,0,4,97,10,2.83,4,Terminated
+EMP0808,Charlie,Johnson,charlie.johnson@example.com,Marketing,SEO Expert,2017-10-22,61481,4,20,"Dublin, Ireland",EMP0096,2,0,5,44,17,12.98,,
+EMP0837,Fiona,Rodriguez,fiona.rodriguez@example.com,HR,Recruiter,2019-08-27,988,5,1,"Berlin, Germany",EMP0028,5,0,7,99,7,9.87,3,On Leave
+EMP0715,Charlie,,charlie.martinez@example.com,,Financial Analyst,2017-08-27,104343,1,2,"Toronto, Canada",EMP0017,15,0,6,5,26,13.42,1,
+EMP0866,ALICE,Miller,alice.miller@example.com,HR,,2018-12-20,110476,3,14,,EMP0067,14,0,10,52,7,16.9,5,Active
+,Bob,Miller,bob.miller@example.com,Finance,Accountant,2023-11-26,114789,,12,"Toronto, Canada",EMP0028,3,0,3,32,4,,3,Active
+EMP0324,,Smith,julia.smith@example.com,Sales,Sales Representative,2020-05-16,137327,3,6,"San Francisco, CA, USA",EMP0003,4,440237,10,37,0,7.69,1,On Leave
+EMP1048,John,Rodriguez,john.rodriguez@example.com,IT,Systems Architect,2020-04-10,89866,1,10,"London, UK",EMP0066,9,0,2,4,18,15.28,3,Active
+EMP0223,John,Martinez,john.martinez@example.com,Sales,Regional Sales Lead,28/11/2016,122472,1,7,"New York, NY, USA",EMP0044,13,419297,8,98,1,,5,On Leave
+EMP0102,Diana,rodriguez,diana.rodriguez@example.com,IT,IT Support,2017-05-15,32079,3,5,"New York, NY, USA",EMP0001,7,0,4,5,13,7.18,2,Active
+EMP0854,Jane,Davis,jane.davis@example.com,,,2024-12-25,74456,1,17,"New York, NY, USA",,15,0,4,6,12,15.02,3,Active
+EMP0439,Alice,Williams,alice.williams@example.com,Operations,Supply Chain Analyst,2023-09-24,135802,4,10,"Toronto, Canada",EMP0013,9,0,10,53,21,17.37,5,Terminated
+EMP0746,Diana,Rodriguez,diana.rodriguez@example.com,Finance,,2017-02-02,122265,2,2,"San Francisco, CA, USA",EMP0052,1,0,5,75,13,6.57,0,Active
+EMP0548,Diana,Garcia,diana.garcia@example.com,Sales,Regional Sales Lead,2021-03-12,117703,3,1,"New York, NY, USA",EMP0081,8,224583,9,63,9,4.81,3,Terminated
+EMP0259,Charlie,Davis,charlie.davis@example.com,IT,IT Support,2021-08-03,143142,1,18,"Berlin, Germany",EMP0055,13,0,6,29,30,11.03,0,Terminated
+EMP0003,ALICE,Brown,alice.brown@example.com,Sales,Sales Representative,2024-10-19,102038,,13,"Paris, France",EMP0002,7,,10,98,13,19.7,1,Terminated
+EMP0228,Jane,Martinez,jane.martinez@example.com,HR,HR Manager,2022-11-07,120564,1,15,"Tokyo, Japan",EMP0069,0,0,6,57,30,0.53,0,Active
+EMP0283,Hannah,Smith,hannah.smith@example.com,,Regional Sales Lead,2017-11-19,132959,3,15,"Singapore, Singapore",,12,51265,4,32,21,12.19,0,On Leave
+EMP0699,Fiona,Rodriguez,fiona.rodriguez@example.com,Marketing,Marketing specialist,2019-05-12,143131,4,14,"Berlin, Germany",EMP0010,4,0,8,24,20,18.58,3,Active
+EMP0101,John,Brown,john.brown@example.com,Sales,Account Manager,2022-11-12,91718,5,17,"Paris, France",EMP0029,3,329450,8,100,11,13.95,1,Active
+EMP0181,Hannah,Brown,hannah.brown_at_example.com,IT,Systems Architect,2022-01-07,141802,2,,"Dublin, Ireland",EMP0059,6,0,7,39,13,19.02,0,On Leave
+EMP0657,Fiona,Miller,fiona.miller@example.com,Finance,Audit Manager,2019-05-28,117485,1,3,"Tokyo, Japan",EMP0092,0,,10,81,1,7.6,5,
+EMP0977,Ian,Martinez,ian.martinez@example.com,Sales,Sales Representative,,142246,3,0,"Tokyo, Japan",EMP0028,3,,7,98,26,11.51,5,On Leave
+EMP0194,Charlie,Johnson,charlie.johnson@example.com,IT,Software Engineer,2018-05-02,106552,3,10,"Toronto, Canada",EMP0038,6,0,5,30,,14.07,2,On Leave
+EMP0159,Fiona,Garcia,fiona.garcia@example.com,Finance,Financial Analyst,2017-02-03,108893,4,4,"Berlin, Germany",EMP0081,4,0,1,54,15,0.93,1,On Leave
+EMP0798,Ian,Johnson,ian.johnson@example.com,Sales,Sales Representative,2016-02-02,,3,15,"Berlin, Germany",EMP0081,2,399976,9,34,24,10.03,0,On Leave
+EMP0129,Bob,Johnson,bob.johnson@example.com,Operations,Logistics Coordinator,2018-03-29,104122,1,16,"Dublin, Ireland",,1,0,6,73,28,11.3,2,On Leave
+EMP0739,Edward,Davis,edward.davis@example.com,Operations,Logistics Coordinator,2020-12-20,72281,2,7,"New York, NY, USA",EMP0034,10,0,2,54,16,7.3,2,Terminated
+EMP0819,John,Garcia,john.garcia@example.com,Operations,Supply Chain Analyst,2022-08-24,,3,15,"Toronto, Canada",EMP0014,1,0,,,30,4.1,4,Active
+EMP0282,Bob,Jones,bob.jones@example.com,IT,Software Engineer,2017-11-08,34960,2,19,"San Francisco, CA, USA",EMP0036,7,0,5,90,17,11.56,4,On Leave
+EMP0073,Alice,Johnson,alice.johnson@example.com,Operations,Logistics Coordinator,,79822,1,11,"Paris, France",EMP0066,3,0,2,27,9,18.0,4,On Leave
+EMP0278,Edward,,edward.jones@example.com,Marketing,Marketing specialist,2024-02-19,103664,2,2,"Singapore, Singapore",EMP0047,13,0,6,66,23,0.27,,Active
+EMP0745,George,Martinez,george.martinez@example.com,Marketing,Marketing specialist,2021-01-09,92086,4,1,"London, UK",EMP0015,7,0,,64,4,,0,Active
+EMP0975,Alice,Garcia,alice.garcia@example.com,IT,IT Support,2022-12-20,84084,4,19,,EMP0013,1,,7,15,26,8.47,3,On Leave
+EMP0581,Bob,Miller,bob.miller@example.com,HR,HR Manager,2023-11-26,79506,1,1,"Berlin, Germany",EMP0009,11,0,5,0,15,11.94,0,Active
+EMP0216,Fiona,Brown,fiona.brown@example.com,,Supply Chain Analyst,2015-04-13,116642,2,0,"Sydney, Australia",EMP0022,8,0,8,79,6,0.76,,Terminated
+EMP0348,Fiona,Rodriguez,fiona.rodriguez@example.com,,Operations Manager,2023-02-25,62508,,5,"Tokyo, Japan",EMP0054,1,0,6,92,13,9.29,3,
+EMP0960,Alice,Brown,alice.brown@example.com,Sales,Regional Sales Lead,2020-09-09,94512,5,15,"Dublin, Ireland",EMP0086,8,443470,4,32,,16.83,0,On Leave
+EMP0062,Jane,Davis,jane.davis@example.com,Operations,Logistics Coordinator,2017-01-18,86464,2,19,"Berlin, Germany",EMP0093,,0,6,82,0,13.98,3,Terminated
+EMP0090,George,Davis,george.davis@example.com,HR,HR Manager,,770650,1,17,"Toronto, Canada",EMP0071,9,0,6,8,7,3.57,,On Leave
+EMP0277,George!,Jones,george!.jones@example.com,Marketing,SEO Expert,2015-12-03,54439,3,8,"New York, NY, USA",,15,0,2,73,28,18.74,2,Terminated
+EMP0312,Fiona,Jones,fiona.jones@example.com,Sales,Sales Representative,2019-04-06,42920,2,2,"Berlin, Germany",EMP0061,13,182273,3,3,0,15.26,5,Terminated
+EMP0420,George,Williams,george.williams@example.com,IT,Systems Architect,2023-09-05,146288,1,16,"Toronto, Canada",EMP0060,11,0,1,34,0,5.35,2,On Leave
+EMP0527,George,Garcia,george.garcia@example.com,Marketing,Content Creator,2017-07-18,103847,4,3,"Dublin, Ireland",EMP0068,7,,9,95,6,3.11,1,Terminated
+EMP0017,Charlie,Jones,charlie.jones@example.com,Operations,Logistics Coordinator,2017-06-28,89528,1,18,"London, UK",EMP0082,7,0,8,91,8,3.89,,Terminated
+,,Williams,alice.williams@example.com,IT,IT Support,2019-08-08,100374,4,,"Singapore, Singapore",EMP0030,11,0,8,4,15,18.68,4,
+EMP0562,Bob,Johnson,bob.johnson@example.com,Marketing,,2021-02-10,110675,2,14,"Toronto, Canada",EMP0055,10,0,8,64,11,13.36,3,On Leave
+EMP0926,Diana,Williams,diana.williams@example.com,Sales,Regional Sales Lead,2021-01-07,122544,1,20,"New York, NY, USA",EMP0080,,158020,9,97,15,,1,Terminated
+EMP0988,Fiona,Jones,fiona.jones@example.com,IT,Software Engineer,2022-08-26,,2,8,"Dublin, Ireland",EMP0009,4,0,7,32,16,19.32,4,
+EMP0263,Hannah,davis,hannah.davis@example.com,IT,,,736828,1,14,"Sydney, Australia",EMP0084,13,0,4,17,19,19.78,3,On Leave
+EMP0205,Hannah,,hannah.garcia@example.com,Finance,Financial Analyst,2021-09-10,117865,4,14,"Berlin, Germany",EMP0015,14,0,9,74,27,2.35,3,Active
+,Diana,Johnson,diana.johnson@example.com,Operations,Logistics Coordinator,2015-05-08,115639,5,17,"San Francisco, CA, USA",EMP0067,14,0,7,88,15,14.44,0,Active
+EMP0119,Bob!,Johnson,bob!.johnson@example.com,,Accountant,2018-12-11,103264,1,13,"Toronto, Canada",EMP0032,9,0,10,72,25,9.01,2,Active
+EMP0804,John,Miller,john.miller@example.com,HR,Recruiter,03/01/2024,67404,,7,"Dublin, Ireland",EMP0015,14,0,9,41,14,9.66,3,Active
+EMP0036,Fiona,Martinez,fiona.martinez@example.com,IT,IT Support,2019-08-15,113301,5,8,"Tokyo, Japan",EMP0032,2,0,7,92,28,11.9,,Terminated
+EMP0222,Hannah,Johnson,hannah.johnson@example.com,HR,Recruiter,2015-05-20,133224,1,2,"Singapore, Singapore",EMP0072,15,0,8,99,7,,4,Active
+,Alice,,alice.miller@example.com,Finance,Financial Analyst,2016-05-28,68567,3,,"Tokyo, Japan",EMP0008,4,0,9,82,,6.5,4,Terminated
+EMP0075,Diana,Garcia,diana.garcia@example.com,Sales,Sales Representative,,137288,5,2,,EMP0085,1,57082,9,,24,14.64,5,On Leave
+EMP1018,Edward,Johnson,edward.johnson@example.com,Operations,Supply Chain Analyst,2022-10-20,88905,4,9,"Toronto, Canada",EMP0063,5,,2,34,1,3.4,1,
+,Jane,Garcia,jane.garcia@example.com,HR,HR Generalist,,50486,4,2,"New York, NY, USA",EMP0051,3,0,10,19,7,17.25,3,Terminated
+EMP0100,Julia,Smith,julia.smith@example.com,Operations,Supply Chain Analyst,2022-11-11,142368,3,5,"London, UK",EMP0078,14,0,8,,18,12.72,4,Terminated
+EMP0448,John,Brown,john.brown@example.com,HR,HR Manager,2021-09-30,104357,3,6,"New York, NY, USA",EMP0045,4,0,6,88,,13.91,1,On Leave
+EMP0654,George,Rodriguez,george.rodriguez@example.com,Sales,Regional Sales Lead,2017-09-22,90668,4,14,"Berlin, Germany",EMP0033,14,292800,7,26,2,13.58,2,Terminated
+EMP0368,Bob,Rodriguez,bob.rodriguez@example.com,IT,Systems Architect,,43529,1,19,"Berlin, Germany",EMP0093,9,0,8,28,29,15.44,5,Terminated
+EMP0525,Bob,Davis,bob.davis@example.com,Sales,Regional Sales Lead,2016-03-19,71497,4,3,"Dublin, Ireland",EMP0009,9,490417,10,63,10,10.36,3,Active
+EMP0213,Hannah,Garcia,,Marketing,SEO Expert,2023-12-11,117276,5,20,"London, UK",EMP0083,6,0,2,66,4,7.99,0,Active
+EMP0720,Julia,Miller,julia.miller@example.com,Finance,Financial Analyst,2021-04-18,,5,7,"London, UK",EMP0026,4,0,5,27,6,,2,Terminated
+EMP0246,Edward,Williams,,Finance,,,95550,2,17,"Singapore, Singapore",EMP0079,8,0,10,71,,12.05,0,On Leave
+EMP0536,Jane,Davis,,IT,IT Support,2017-09-18,797598,3,3,"London, UK",,0,0,,51,5,19.1,2,Terminated
+EMP0737,Jane,Rodriguez,jane.rodriguez@example.com,Operations,Operations Manager,2016-02-04,38841,2,10,"New York, NY, USA",EMP0033,6,0,4,12,10,18.36,0,Terminated
+EMP0763,Bob,Davis,bob.davis@example.com,IT,Systems Architect,,84045,3,1,"Toronto, Canada",EMP0001,,0,2,20,11,,1,On Leave
+EMP0447,Fiona,Martinez,fiona.martinez@example.com,Operations,Logistics Coordinator,2022-05-09,109369,4,10,,,,0,,6,6,17.87,,On Leave
+EMP0602,FIONA,,fiona.garcia@example.com,Operations,,2024-12-23,66236,2,14,"San Francisco, CA, USA",EMP0024,4,0,6,53,27,4.44,5,Active
+EMP0183,Edward,Miller,edward.miller@example.com,HR,Recruiter,2018-04-11,144323,2,19,"London, UK",EMP0038,3,,2,10,3,19.31,3,Active
+EMP0937,Edward,miller,edward.miller@example.com,HR,HR Generalist,2023-11-06,47171,2,1,"New York, NY, USA",EMP0067,1,0,10,12,12,9.89,2,Active
+EMP0777,Diana,Garcia,diana.garcia@example.com,IT,Software Engineer,2018-10-24,140436,5,18,"San Francisco, CA, USA",EMP0028,9,0,2,35,14,0.62,0,On Leave
+EMP0115,Diana,Smith,diana.smith@example.com,IT,Systems Architect,12/02/2020,45502,5,12,"San Francisco, CA, USA",EMP0009,9,0,8,32,13,5.18,4,Terminated
+EMP0888,Bob,Martinez,bob.martinez@example.com,Operations,Operations Manager,2020-02-04,79073,1,4,"New York, NY, USA",EMP0089,5,0,10,27,25,9.51,5,On Leave
+EMP0515,Ian,Garcia,ian.garcia@example.com,HR,HR Generalist,2020-04-03,31875,2,,"Toronto, Canada",EMP0083,,0,1,95,22,12.73,1,Terminated
+EMP0533,George,Garcia,,HR,HR Generalist,2017-06-06,127566,,8,"New York, NY, USA",EMP0019,7,0,6,27,21,7.25,5,Active
+EMP0096,,,,HR,Recruiter,2015-01-25,63250,2,19,"Berlin, Germany",EMP0047,,0,7,53,8,4.98,2,Terminated
+,Bob,Rodriguez,bob.rodriguez@example.com,Finance,Accountant,2020-03-26,119196,2,2,"London, UK",EMP0084,8,0,9,97,19,12.85,2,
+EMP0071,John,Miller,john.miller@example.com,IT,IT Support,2022-09-26,81742,4,11,"Sydney, Australia",EMP0047,15,0,4,78,21,3.66,3,Terminated
+EMP1050,Edward,Brown,edward.brown@example.com,HR,HR Manager,2017-04-05,40417,1,16,"New York, NY, USA",EMP0083,13,0,8,82,21,18.03,5,Active
+EMP0785,George,Davis,george.davis@example.com,Sales,Sales Representative,01/01/2020,2241,4,18,"New York, NY, USA",EMP0012,2,220452,10,53,10,6.96,5,Active
+EMP0661,Edward,Rodriguez,edward.rodriguez@example.com,Operations,Logistics Coordinator,2024-06-19,118028,5,1,"Dublin, Ireland",EMP0066,11,0,7,81,20,10.44,2,Terminated
+EMP1041,Alice,Williams,alice.williams@example.com,Operations,Operations Manager,2020-07-31,,5,20,"London, UK",EMP0088,0,0,8,45,23,1.06,0,On Leave
+EMP0611,Ian,Jones,ian.jones@example.com,HR,HR Generalist,2017-04-13,124516,3,9,,EMP0019,4,0,6,83,1,5.9,,On Leave
+EMP0489,Julia,Williams,julia.williams@example.com,HR,Recruiter,2021-07-19,116619,1,,"Berlin, Germany",EMP0073,10,0,9,73,27,11.49,0,On Leave
+EMP0052,Julia,Johnson,julia.johnson@example.com,Sales,Account Manager,07/02/2024,119198,5,9,"Toronto, Canada",EMP0031,9,268853,9,65,30,7.3,1,Active
+EMP0597,Alice,Miller,alice.miller@example.com,Sales,Sales Representative,2018-04-18,88669,5,18,"Singapore, Singapore",EMP0100,11,3340,4,48,13,0.35,0,Active
+EMP0502,Fiona,Rodriguez,fiona.rodriguez@example.com,Sales,Regional Sales Lead,23/02/2016,72620,3,14,"Sydney, Australia",EMP0056,5,406262,2,87,24,19.16,,Terminated
+EMP0865,Diana,Williams,diana.williams@example.com,HR,HR Generalist,2023-08-03,59690,2,15,"Berlin, Germany",EMP0049,5,0,5,34,27,4.32,1,Terminated
+EMP0981,Jane,,jane.williams@example.com,,Operations Manager,2015-06-28,63405,4,5,"New York, NY, USA",EMP0007,9,0,9,23,9,2.53,2,Active
+EMP0919,Jane,garcia,jane.garcia@example.com,Marketing,,2024-05-19,140401,2,,"San Francisco, CA, USA",EMP0088,8,0,10,45,24,12.44,2,Active
+EMP0640,Hannah,Miller,hannah.miller@example.com,IT,Software Engineer,2024-09-15,80423,1,8,"London, UK",EMP0099,8,0,8,6,18,5.18,4,
+EMP0731,Ian,Johnson,ian.johnson@example.com,Marketing,Marketing specialist,2024-08-24,139466,,18,"Paris, France",EMP0006,10,0,4,77,8,9.01,5,On Leave
+EMP0730,Diana,Rodriguez,diana.rodriguez@example.com,Sales,Account Manager,,107499,2,,"San Francisco, CA, USA",EMP0073,,116041,8,49,13,14.74,4,On Leave
+EMP1036,George,Jones,george.jones@example.com,Marketing,Content Creator,,96362,3,1,,EMP0031,5,0,7,,16,14.21,1,Active
+,,Brown,alice.brown@example.com,Marketing,Content Creator,2023-09-15,31582,4,10,"Singapore, Singapore",EMP0076,12,0,6,90,0,4.87,5,Active
+EMP0227,DIANA,,diana.brown@example.com,Finance,Financial Analyst,2020-08-06,79118,1,11,"New York, NY, USA",EMP0076,5,0,9,,22,,3,Active
+EMP0845,,Martinez,george.martinez@example.com,Operations,Operations Manager,2024-09-03,137642,2,7,,EMP0097,14,0,6,9,22,0.24,4,
+EMP0166,Ian,Davis,ian.davis@example.com,Finance,Accountant,2023-02-15,134100,,,"Berlin, Germany",EMP0078,,0,10,59,29,5.87,2,Terminated
+EMP0132,Edward,davis,edward.davis@example.com,HR,Recruiter,28/07/2020,135909,1,17,"Berlin, Germany",,1,,8,18,14,12.95,4,On Leave
+EMP0939,Diana,Jones,diana.jones@example.com,Finance,Audit Manager,2023-07-05,63965,5,20,"Dublin, Ireland",EMP0092,3,0,8,82,15,11.34,1,Active
+EMP0652,Fiona,Jones,fiona.jones@example.com,Operations,Operations Manager,2019-08-15,51983,5,19,,EMP0086,10,0,4,19,4,8.22,5,On Leave
+EMP0449,George,Garcia,george.garcia@example.com,,Audit Manager,2019-06-20,72587,3,10,"Sydney, Australia",EMP0018,11,0,6,70,20,9.3,0,On Leave
+EMP0015,,Davis,diana.davis@example.com,Finance,Financial Analyst,2016-06-29,47063,2,6,"Tokyo, Japan",EMP0006,14,0,,23,4,0.17,,On Leave
+EMP1000,George,Miller,george.miller@example.com,,Software Engineer,2016-04-26,97620,3,,"New York, NY, USA",,4,0,7,58,23,8.27,0,Active
+EMP0839,Charlie,williams,charlie.williams@example.com,Sales,,2017-11-02,67573,3,5,"Tokyo, Japan",EMP0075,3,281175,6,6,5,9.76,2,On Leave
+EMP0643,,Johnson,ian.johnson@example.com,IT,Systems Architect,2022-12-29,40344,4,11,"Paris, France",EMP0080,5,0,10,27,27,13.35,0,Terminated
+EMP0304,,Williams,diana.williams@example.com,Finance,Accountant,2016-01-17,127441,5,6,"London, UK",,7,0,2,62,15,16.09,1,
+EMP0908,Charlie,Davis,charlie.davis@example.com,Sales,Regional Sales Lead,2016-07-21,102234,5,5,"San Francisco, CA, USA",EMP0043,0,162650,7,83,26,14.91,0,On Leave
+EMP0241,Jane,Johnson,jane.johnson@example.com,Marketing,,2018-06-17,149324,4,5,"Toronto, Canada",EMP0007,7,,2,100,11,14.73,0,On Leave
+EMP0755,Hannah,Miller,hannah.miller@example.com,IT,Software Engineer,2017-06-15,97680,4,11,"San Francisco, CA, USA",EMP0041,14,0,1,44,,4.75,4,On Leave
+EMP0176,Ian,Jones,ian.jones@example.com,Marketing,Marketing specialist,14/08/2021,53959,5,9,"New York, NY, USA",EMP0008,11,0,4,,12,15.5,2,Active
+EMP0716,George,Garcia,george.garcia@example.com,Operations,Operations Manager,2020-12-05,141869,5,16,"Paris, France",EMP0041,6,0,4,26,,0.45,3,Terminated
+EMP0403,John,Smith,john.smith@example.com,Finance,Accountant,2022-08-29,134005,2,13,"Paris, France",EMP0066,1,0,3,,9,13.93,5,On Leave
+EMP0572,Ian,Jones,ian.jones@example.com,Finance,Financial Analyst,2024-11-14,43266,5,2,"San Francisco, CA, USA",EMP0048,14,0,10,65,8,13.52,2,On Leave
+EMP0842,Charlie,Smith,charlie.smith@example.com,Marketing,Marketing specialist,2019-06-05,89433,3,11,"Tokyo, Japan",EMP0074,2,0,7,36,14,,5,Terminated
+EMP0005,Ian!,Smith,ian!.smith@example.com,Sales,Sales Representative,2020-06-19,116568,2,9,"New York, NY, USA",EMP0026,10,51617,2,24,11,13.56,3,On Leave
+EMP0051,Julia,Martinez,julia.martinez@example.com,Finance,Accountant,2023-01-09,33391,4,4,"Singapore, Singapore",EMP0028,13,0,7,2,,1.06,2,On Leave
+EMP0921,Jane,Martinez,jane.martinez@example.com,HR,HR Generalist,2017-06-01,,1,1,,EMP0042,1,0,5,23,9,2.05,5,Active
+EMP0976,Edward,Brown,edward.brown@example.com,Marketing,Marketing specialist,2023-06-08,96390,3,11,"New York, NY, USA",EMP0049,2,0,3,77,30,19.95,4,Active
+EMP0302,Diana,Garcia,diana.garcia@example.com,Marketing,Content Creator,2021-12-08,123793,1,4,,EMP0074,12,0,6,67,21,13.28,5,Active
+EMP0788,CHARLIE,Smith,charlie.smith@example.com,Operations,Supply Chain Analyst,2016-01-22,86846,4,5,"Berlin, Germany",EMP0003,5,0,4,5,0,,4,On Leave
+EMP0422,Ian,jones,,Operations,Operations Manager,2019-05-15,43856,2,13,"Tokyo, Japan",EMP0034,9,0,2,25,,1.75,5,
+EMP1039,John,Smith,john.smith@example.com,Sales,Account Manager,2017-01-24,72594,1,19,"Toronto, Canada",EMP0090,2,230469,4,48,30,0.45,1,On Leave
+EMP0594,Jane,Smith,jane.smith@example.com,HR,HR Manager,2019-09-11,77040,2,10,"Sydney, Australia",EMP0010,10,0,8,20,26,,3,Terminated
+EMP0388,FIONA!,Jones,fiona!.jones@example.com,Sales,Regional Sales Lead,2024-12-26,113108,1,7,"Dublin, Ireland",EMP0099,11,177218,9,23,9,1.58,0,Terminated
+EMP0174,Edward,Jones,edward.jones@example.com,Sales,Account Manager,2019-12-28,34994,1,,,EMP0058,11,458249,6,80,23,1.8,1,Active
+EMP0803,George,Smith,george.smith@example.com,Finance,Accountant,2017-09-12,252,5,7,"Berlin, Germany",EMP0050,11,0,,4,20,6.48,2,Active
+EMP0085,Fiona,Brown,fiona.brown@example.com,HR,HR Generalist,25/11/2017,130338,5,16,"Dublin, Ireland",EMP0095,8,0,6,37,4,14.36,4,
+EMP0508,Julia,Garcia,julia.garcia@example.com,Marketing,Content Creator,2023-01-24,115570,5,5,"New York, NY, USA",EMP0070,4,0,2,8,8,9.6,5,Terminated
+EMP0514,Diana,Smith,diana.smith@example.com,Marketing,SEO Expert,2016-11-22,124141,4,4,"Tokyo, Japan",EMP0028,4,0,2,69,14,12.56,2,Active
+EMP0593,Fiona,Jones,fiona.jones@example.com,HR,Recruiter,2022-01-17,32396,1,13,"Sydney, Australia",EMP0077,2,0,7,44,19,9.62,0,On Leave
+EMP0212,Charlie,Brown,charlie.brown@example.com,IT,Systems Architect,2022-03-20,121143,2,14,"Singapore, Singapore",EMP0096,13,0,10,65,22,16.05,0,
+EMP0816,John,williams,john.williams@example.com,Operations,,2023-09-10,149612,1,17,"Singapore, Singapore",EMP0093,1,0,1,3,11,,4,Terminated
+EMP0499,Alice,Jones,alice.jones_at_example.com,HR,Recruiter,2022-05-08,44706,3,0,"London, UK",EMP0057,0,0,5,37,23,17.37,3,On Leave
+EMP0767,Edward,Williams,edward.williams@example.com,HR,HR Manager,2022-08-17,126566,5,17,"Dublin, Ireland",EMP0093,9,0,2,,5,7.06,2,Active
+EMP0851,Alice,Brown,alice.brown@example.com,Operations,Supply Chain Analyst,2017-12-22,112093,2,16,"London, UK",EMP0045,13,,,7,2,8.36,4,Terminated
+EMP0598,,Brown,diana.brown@example.com,Marketing,Content Creator,2017-03-31,37458,4,20,"New York, NY, USA",EMP0089,12,0,4,45,3,11.99,5,On Leave
+EMP0874,Charlie,Jones,charlie.jones@example.com,Operations,Operations Manager,2019-09-04,115446,5,17,"San Francisco, CA, USA",EMP0082,4,0,5,88,,7.5,5,Terminated
+EMP0710,Edward!,Brown,edward!.brown@example.com,Finance,Financial Analyst,,138615,,12,"San Francisco, CA, USA",EMP0058,4,0,10,,9,1.54,5,On Leave
+EMP0733,Fiona,rodriguez,fiona.rodriguez@example.com,HR,HR Generalist,2017-04-15,113071,5,4,"New York, NY, USA",EMP0052,13,0,6,77,27,14.16,3,Terminated
+EMP0297,Fiona,Garcia,fiona.garcia@example.com,Marketing,SEO Expert,2015-09-25,85715,4,9,"San Francisco, CA, USA",EMP0049,5,0,8,6,23,3.56,4,Active
+EMP0352,Jane,Garcia,jane.garcia@example.com,HR,HR Generalist,23/07/2019,59656,3,12,"San Francisco, CA, USA",EMP0087,,0,3,7,13,5.74,5,On Leave
+EMP0936,John,Smith,john.smith@example.com,Operations,Logistics Coordinator,2015-09-21,120296,1,20,"Paris, France",EMP0038,2,,,35,11,10.32,2,Active
+EMP0389,Alice,Jones,alice.jones@example.com,Finance,Accountant,27/12/2022,117039,3,1,"Sydney, Australia",,12,0,5,20,18,2.25,1,Terminated
+EMP0271,Charlie,Miller,charlie.miller@example.com,,SEO Expert,2015-03-31,,2,13,"Tokyo, Japan",EMP0045,11,0,2,100,18,6.47,2,On Leave
+EMP0832,Julia,Williams,julia.williams@example.com,Finance,Financial Analyst,2017-09-01,78695,5,5,"Dublin, Ireland",EMP0071,,0,4,45,4,10.27,,On Leave
+EMP0692,Fiona,Jones,fiona.jones@example.com,IT,Software Engineer,2023-09-21,140962,3,4,,EMP0095,3,0,,39,12,3.01,1,Terminated
+EMP0043,Charlie,Garcia,charlie.garcia@example.com,Marketing,Content Creator,2016-01-01,111425,2,14,"London, UK",EMP0053,1,0,8,51,,15.47,0,Terminated
+EMP0394,John,smith,john.smith@example.com,Marketing,SEO Expert,2017-10-14,37430,2,1,"Paris, France",EMP0012,0,0,6,,17,,3,Active
+EMP0253,Alice,,alice.rodriguez@example.com,Marketing,Marketing specialist,,52399,4,10,"Dublin, Ireland",EMP0033,,0,5,10,9,3.0,4,Active
+EMP1016,George,Garcia,,Finance,Accountant,2017-10-14,39651,5,13,"Singapore, Singapore",EMP0026,10,0,10,19,0,18.4,3,Terminated
+EMP0193,Charlie,Brown,charlie.brown_at_example.com,Sales,Account Manager,2023-12-01,59615,4,18,"Berlin, Germany",EMP0065,1,469958,2,39,14,7.53,2,On Leave
+EMP0553,Edward,Jones,edward.jones@example.com,Sales,Sales Representative,2016-01-31,84947,2,0,"Tokyo, Japan",EMP0055,12,311126,10,63,1,18.49,2,Active
+EMP0871,Edward,Williams,edward.williams@example.com,Marketing,Marketing specialist,2015-03-03,72230,4,,"Tokyo, Japan",EMP0002,3,0,3,,26,,0,Terminated
+,Alice,Johnson,alice.johnson@example.com,Finance,Accountant,2019-03-05,135778,4,14,"San Francisco, CA, USA",EMP0059,0,0,6,22,29,4.15,5,On Leave
+EMP0021,Edward,Brown,edward.brown@example.com,Operations,Supply Chain Analyst,2015-02-12,104289,5,0,"Berlin, Germany",,9,0,4,21,19,18.66,5,Terminated
+EMP0599,Julia,Smith,julia.smith@example.com,HR,Recruiter,2020-01-11,134779,2,9,"London, UK",EMP0004,15,0,5,,10,7.84,,On Leave
+EMP0528,Hannah,Brown,hannah.brown@example.com,IT,Systems Architect,2018-07-03,98105,3,7,"San Francisco, CA, USA",EMP0073,4,0,3,23,26,5.94,2,On Leave
+EMP0308,Alice,Rodriguez,alice.rodriguez@example.com,Sales,Regional Sales Lead,2024-10-26,38707,4,2,"San Francisco, CA, USA",EMP0076,14,-9079,10,27,7,,1,On Leave
+EMP0891,Jane,,jane.martinez_at_example.com,Sales,Sales Representative,2022-01-09,119133,2,19,"London, UK",EMP0028,,181546,9,22,14,3.29,1,On Leave
+EMP0355,Hannah,,hannah.rodriguez@example.com,Sales,Regional Sales Lead,2019-08-25,-5000,5,,"Paris, France",EMP0065,10,367317,6,96,,11.46,3,On Leave
+EMP0458,Edward,Rodriguez,edward.rodriguez@example.com,Finance,Accountant,2020-04-30,121962,,19,"San Francisco, CA, USA",EMP0036,10,0,5,5,20,3.66,,On Leave
+EMP0211,Bob,Johnson,bob.johnson@example.com,,,2019-01-02,60146,2,19,"Toronto, Canada",EMP0065,,,3,84,9,,0,Terminated
+EMP0546,Julia,Williams,julia.williams@example.com,HR,HR Generalist,2015-12-16,131569,2,11,"London, UK",EMP0039,6,0,3,17,0,11.54,2,
+EMP0400,Charlie,Martinez,charlie.martinez@example.com,IT,Systems Architect,2024-05-09,43319,2,,"Dublin, Ireland",EMP0062,1,0,3,60,28,18.85,1,Terminated
+EMP0412,Ian,Davis,ian.davis@example.com,Finance,Audit Manager,2017-12-29,101653,2,19,"San Francisco, CA, USA",EMP0011,9,0,10,3,7,9.98,3,
+EMP0740,ALICE,Jones,alice.jones@example.com,Operations,Supply Chain Analyst,2017-09-14,37021,3,2,"Dublin, Ireland",EMP0046,5,0,7,78,3,4.14,1,Terminated
+EMP0396,Julia,Williams,,,Content Creator,2018-08-06,46781,5,12,"Dublin, Ireland",EMP0053,15,0,1,70,6,,3,Terminated
+EMP0620,Fiona,Miller,fiona.miller@example.com,,Marketing specialist,2018-11-30,116451,5,5,"New York, NY, USA",EMP0053,15,0,,20,28,18.14,,Active
+EMP0470,Bob,Jones,bob.jones@example.com,HR,HR Manager,2023-12-18,82978,4,10,"Tokyo, Japan",EMP0097,4,0,1,43,2,9.33,1,On Leave
+EMP0305,Edward,,edward.brown@example.com,HR,HR Generalist,2023-11-25,120116,2,9,"Toronto, Canada",EMP0027,8,0,1,30,26,12.73,1,Active
+EMP0164,Julia,Brown,julia.brown@example.com,HR,HR Manager,2016-02-28,75227,5,17,"Berlin, Germany",EMP0064,14,0,1,40,15,15.32,5,Terminated
+EMP0984,,Martinez,julia.martinez@example.com,Operations,Operations Manager,,129463,3,3,"Sydney, Australia",EMP0009,6,0,1,15,19,3.52,,On Leave
+,Bob!,Davis,bob!.davis@example.com,IT,Systems Architect,2020-01-17,37900,2,20,"New York, NY, USA",EMP0036,,0,5,32,26,19.23,3,On Leave
+,Diana,Jones,diana.jones@example.com,HR,HR Manager,04/01/2017,43827,1,14,"Sydney, Australia",EMP0075,9,0,9,42,7,10.14,2,On Leave
+EMP0825,Bob,Garcia,bob.garcia@example.com,Marketing,SEO Expert,,90175,2,9,"Sydney, Australia",EMP0097,12,,6,45,6,5.14,0,On Leave
+EMP0826,Diana,Williams,diana.williams@example.com,Marketing,,2017-03-11,81470,2,5,"Sydney, Australia",EMP0030,2,0,5,81,23,15.21,5,On Leave
+EMP0454,Ian,Johnson,ian.johnson@example.com,Sales,Regional Sales Lead,2022-03-03,130610,5,6,"New York, NY, USA",EMP0081,13,129772,,,2,18.88,5,Active
+EMP0233,Fiona,Brown,fiona.brown@example.com,Marketing,SEO Expert,2017-12-06,133732,4,2,"Paris, France",EMP0066,10,0,6,60,9,0.28,1,On Leave
+EMP0688,John,Miller,john.miller@example.com,Sales,Account Manager,2021-09-03,93489,1,12,,EMP0035,0,182821,6,71,,12.58,5,Terminated
+EMP0108,Jane!,Brown,jane!.brown@example.com,Finance,Audit Manager,2018-09-29,90865,2,0,"London, UK",EMP0066,4,0,9,94,,7.19,4,On Leave
+EMP0267,John,Smith,john.smith@example.com,Sales,Regional Sales Lead,,103398,5,11,"Paris, France",EMP0021,15,180451,3,40,19,5.69,3,Active
+EMP0461,,Rodriguez,jane.rodriguez@example.com,Finance,,2024-02-04,127222,5,19,"Tokyo, Japan",EMP0090,0,0,5,8,6,15.29,1,Terminated
+EMP0197,Julia,Johnson,julia.johnson@example.com,Finance,Financial Analyst,2017-09-30,2376,2,9,,EMP0039,6,0,1,32,15,8.57,1,Active
+EMP0695,Diana,Johnson,diana.johnson@example.com,Marketing,,2024-01-23,99528,,18,"San Francisco, CA, USA",EMP0063,14,0,8,76,7,3.83,4,On Leave
+EMP0905,,Garcia,bob.garcia@example.com,Finance,Audit Manager,2018-07-26,37403,1,5,"Sydney, Australia",EMP0009,3,0,2,97,12,,5,On Leave
+EMP1020,Fiona,Williams,fiona.williams@example.com,Finance,Audit Manager,2017-05-26,,,16,"Berlin, Germany",EMP0046,14,0,2,89,5,12.82,4,On Leave
+EMP0958,,Garcia,john.garcia@example.com,IT,IT Support,2023-10-13,,4,8,"San Francisco, CA, USA",EMP0100,3,0,4,,18,14.49,1,Active
+EMP0288,John,Williams,john.williams@example.com,Operations,Logistics Coordinator,2022-10-21,91065,5,,"Dublin, Ireland",EMP0100,14,0,1,62,17,5.53,,Terminated
+EMP0104,Bob,Johnson,bob.johnson@example.com,IT,IT Support,2020-09-25,58403,,14,"Dublin, Ireland",EMP0018,14,0,7,13,12,6.64,0,On Leave
+EMP0377,Diana,Rodriguez,diana.rodriguez@example.com,Finance,,2017-09-07,342,3,12,"New York, NY, USA",EMP0062,9,0,9,40,20,19.0,5,Active
+EMP0175,George,Rodriguez,george.rodriguez@example.com,IT,IT Support,2019-01-27,92941,3,11,"London, UK",EMP0055,13,0,5,98,3,3.02,0,On Leave
+EMP0789,Diana,Jones,diana.jones@example.com,Marketing,Content Creator,2019-08-31,68857,1,19,"Berlin, Germany",EMP0010,11,0,1,64,11,12.11,5,Terminated
+EMP0564,Edward,Martinez,edward.martinez@example.com,IT,IT Support,19/07/2016,79351,,14,"Toronto, Canada",EMP0026,5,0,8,49,2,15.22,1,On Leave
+EMP0702,John,Johnson,john.johnson@example.com,Operations,Supply Chain Analyst,2017-06-05,108152,4,,"Dublin, Ireland",,7,0,3,9,9,,2,Terminated
+EMP0560,Diana,Williams,,Marketing,,2017-10-01,553931,1,19,"San Francisco, CA, USA",EMP0001,7,0,8,87,27,6.55,1,Active
+EMP0266,John,Williams,john.williams@example.com,Sales,Sales Representative,2018-01-13,118429,4,4,"London, UK",EMP0053,4,153409,1,74,10,17.29,1,Active
+EMP0910,Alice,Johnson,alice.johnson@example.com,Sales,Regional Sales Lead,2017-07-25,35604,4,16,"Tokyo, Japan",EMP0027,7,-9466,10,,30,,2,On Leave
+EMP0264,Charlie,Davis,,Operations,Operations Manager,22/02/2019,135943,,5,"Singapore, Singapore",EMP0008,11,0,4,17,20,5.91,2,Active
+EMP0382,Charlie,Martinez,,Marketing,Marketing specialist,2019-02-28,114995,4,5,"Singapore, Singapore",EMP0040,11,0,1,58,13,17.32,0,On Leave
+,Jane,Davis,jane.davis@example.com,Operations,Supply Chain Analyst,2020-02-05,41877,5,4,"New York, NY, USA",EMP0049,13,0,7,89,27,1.33,1,Terminated
+EMP1043,Bob,Johnson,bob.johnson@example.com,Sales,Account Manager,2024-08-30,145512,,20,"San Francisco, CA, USA",EMP0080,4,410917,1,61,23,0.18,2,On Leave
+EMP0483,Alice,Brown,alice.brown@example.com,Operations,Logistics Coordinator,2022-05-07,4500,1,14,"Tokyo, Japan",EMP0089,12,0,10,40,17,0.73,4,Active
+,John,martinez,john.martinez@example.com,Sales,Account Manager,2016-12-31,925367,1,5,"San Francisco, CA, USA",EMP0056,6,317450,10,58,20,,3,On Leave
+EMP0780,Bob,Jones,bob.jones@example.com,Sales,Account Manager,2020-11-05,83718,2,1,"Sydney, Australia",EMP0059,8,268325,10,79,11,8.17,3,Terminated
+EMP0791,Alice,Garcia,alice.garcia_at_example.com,Operations,Operations Manager,2019-03-15,64750,4,0,"Berlin, Germany",EMP0097,10,0,10,80,20,0.0,,Terminated
+EMP0064,Alice,Johnson,alice.johnson@example.com,Operations,Logistics Coordinator,2020-03-17,66744,1,2,"Sydney, Australia",EMP0019,1,0,2,23,13,8.38,1,On Leave
+EMP0690,George,Brown,george.brown_at_example.com,Operations,Supply Chain Analyst,2022-12-11,110458,,,"Berlin, Germany",EMP0075,9,0,2,3,14,16.33,,Terminated
+EMP0809,Alice,Garcia,alice.garcia@example.com,Sales,Sales Representative,2023-05-03,92204,2,10,"London, UK",EMP0023,,497584,8,55,27,2.52,5,On Leave
+EMP0089,Ian,Miller,ian.miller@example.com,Marketing,Marketing specialist,2019-10-29,69198,2,,"Berlin, Germany",EMP0067,12,0,6,28,24,19.28,0,Active
+EMP0322,Hannah,Martinez,hannah.martinez@example.com,Finance,Financial Analyst,2019-12-20,96928,3,18,"Sydney, Australia",EMP0030,,0,1,99,7,14.57,,On Leave
+EMP0725,,Miller,bob.miller@example.com,HR,HR Generalist,2016-08-23,114351,2,3,"Toronto, Canada",EMP0037,10,0,10,64,28,16.15,2,On Leave
+EMP0079,Jane,williams,jane.williams@example.com,Marketing,Marketing specialist,2023-04-12,100085,3,,"Toronto, Canada",EMP0041,4,0,1,7,17,12.16,3,
+EMP0220,George,Rodriguez,george.rodriguez@example.com,IT,IT Support,2019-12-24,136717,3,9,"San Francisco, CA, USA",EMP0076,6,0,7,54,12,1.01,4,
+EMP0053,Bob,Martinez,bob.martinez@example.com,Sales,Regional Sales Lead,2019-07-01,125062,3,3,"Dublin, Ireland",EMP0015,2,392610,3,68,20,11.01,4,Terminated
+EMP0712,Edward,Rodriguez,edward.rodriguez@example.com,Sales,Account Manager,,74144,,,"Sydney, Australia",EMP0037,0,-8544,3,53,6,5.9,4,Active
+EMP0303,Alice,Garcia,alice.garcia@example.com,Operations,Supply Chain Analyst,2017-01-16,,4,19,"Paris, France",EMP0031,1,0,2,12,5,12.02,5,On Leave
+EMP0933,John!,Miller,john!.miller@example.com,HR,Recruiter,2023-12-25,99572,1,13,"Dublin, Ireland",EMP0041,13,0,9,77,23,5.02,,Terminated
+EMP0160,George,brown,george.brown@example.com,IT,Software Engineer,2023-11-19,57031,3,5,"New York, NY, USA",EMP0061,1,0,4,1,1,2.74,3,Active
+,Julia,Williams,julia.williams@example.com,HR,HR Manager,2022-01-21,108033,3,13,"Paris, France",EMP0038,4,0,5,43,23,3.55,0,Active
+EMP0204,Charlie,Johnson,charlie.johnson@example.com,Operations,Supply Chain Analyst,2024-12-20,78896,2,2,"Paris, France",EMP0022,4,0,7,35,17,18.99,0,Terminated
+EMP0802,Julia,Rodriguez,julia.rodriguez@example.com,Sales,Regional Sales Lead,2020-08-01,518552,,15,"Tokyo, Japan",EMP0096,,483783,9,,1,6.23,4,Active
+EMP1034,Hannah,Jones,hannah.jones@example.com,Sales,Sales Representative,2024-12-14,107774,1,2,"London, UK",EMP0019,11,288908,5,33,14,13.09,2,Active
+EMP0513,Ian,Smith,ian.smith@example.com,Sales,Account Manager,2021-03-13,138527,5,19,"Berlin, Germany",EMP0055,,214371,3,48,29,7.31,4,On Leave
+EMP0206,Fiona,,fiona.davis@example.com,Marketing,SEO Expert,2018-02-17,76171,3,1,"Toronto, Canada",EMP0056,14,0,9,,,16.85,1,On Leave
+EMP0646,George,Williams,george.williams@example.com,Finance,Audit Manager,2018-03-01,106212,4,18,"Dublin, Ireland",EMP0011,6,0,1,77,7,5.42,3,Terminated
+EMP0336,Diana,,diana.miller@example.com,HR,HR Manager,2021-08-25,69362,5,0,"Paris, France",EMP0060,3,,1,44,18,14.18,0,On Leave
+EMP0323,George,,george.garcia@example.com,HR,,2022-04-07,82926,4,9,"Toronto, Canada",EMP0042,7,0,,,30,1.32,0,On Leave
+EMP0700,Fiona!,Martinez,fiona!.martinez@example.com,Marketing,SEO Expert,2015-05-11,44289,,7,"Toronto, Canada",EMP0099,9,0,9,49,27,,5,Active
+EMP0417,Jane,Miller,jane.miller@example.com,Marketing,Content Creator,2023-12-31,2619,2,6,"Singapore, Singapore",EMP0076,7,0,9,100,7,13.52,1,Terminated
+EMP0498,Diana,Martinez,diana.martinez@example.com,Marketing,Marketing specialist,,139183,2,9,"Paris, France",EMP0091,11,0,2,68,30,10.26,1,On Leave
+EMP0935,Fiona,Garcia,fiona.garcia@example.com,IT,Systems Architect,2021-02-13,110442,5,5,"Sydney, Australia",EMP0014,4,0,2,91,26,1.44,4,Active
+EMP1013,George,Garcia,george.garcia@example.com,Operations,Supply Chain Analyst,2017-09-04,127728,2,3,"London, UK",EMP0094,0,0,2,47,3,12.84,0,Active
+EMP0290,Fiona,Garcia,fiona.garcia@example.com,Marketing,Content Creator,2021-12-02,78850,5,20,"Singapore, Singapore",EMP0015,12,0,2,75,23,3.22,1,On Leave
+EMP0391,,Davis,george.davis@example.com,HR,HR Generalist,2018-11-28,109153,3,11,"Sydney, Australia",EMP0051,,0,9,25,21,18.5,1,
+EMP0139,Bob,Williams,bob.williams@example.com,HR,Recruiter,2016-04-24,135981,5,5,"San Francisco, CA, USA",EMP0050,0,0,6,,10,5.91,0,On Leave
+EMP0020,Ian,Johnson,ian.johnson@example.com,Marketing,SEO Expert,2015-08-22,836933,5,14,"Berlin, Germany",EMP0091,14,,7,15,5,5.64,2,On Leave
+EMP0434,Edward,Miller,edward.miller@example.com,IT,IT Support,2024-05-08,,2,,"Dublin, Ireland",EMP0007,1,0,10,,13,16.86,1,Terminated
+EMP0909,Charlie,Rodriguez,charlie.rodriguez@example.com,Sales,Account Manager,2022-01-14,119233,1,13,"Dublin, Ireland",EMP0062,15,357148,,19,5,12.14,4,Active
+EMP0496,Julia,Jones,julia.jones@example.com,Finance,Accountant,2015-07-18,112824,5,11,"Singapore, Singapore",EMP0036,11,0,6,55,12,0.09,2,Terminated
+EMP0363,EDWARD,Williams,edward.williams@example.com,Finance,Audit Manager,11/10/2016,42201,1,15,"Toronto, Canada",EMP0043,2,0,7,77,18,12.78,3,Active
+EMP0016,Julia,Miller,julia.miller@example.com,Sales,Regional Sales Lead,2016-08-03,135292,1,19,"Toronto, Canada",EMP0007,3,491431,1,39,7,18.61,5,
+EMP0752,Jane,Garcia,jane.garcia@example.com,Operations,Supply Chain Analyst,,100308,1,11,"New York, NY, USA",EMP0015,3,0,3,75,28,2.05,2,Active
+EMP0516,Ian,Rodriguez,ian.rodriguez@example.com,Finance,Audit Manager,2017-07-27,,1,4,"Berlin, Germany",EMP0072,7,0,3,19,1,6.0,1,Terminated
+EMP0676,Jane,Garcia,jane.garcia@example.com,Sales,Account Manager,,93562,3,9,"Singapore, Singapore",EMP0009,9,-5697,7,90,18,18.74,4,Terminated
+EMP0812,Alice,Smith,alice.smith@example.com,HR,HR Manager,,127503,1,16,"Tokyo, Japan",EMP0058,3,0,7,10,8,9.14,1,Active
+EMP0526,Alice,williams,alice.williams@example.com,Finance,Financial Analyst,2016-05-05,36459,4,,"New York, NY, USA",EMP0065,8,0,6,64,0,16.16,1,Terminated
+EMP0200,George,Martinez,george.martinez@example.com,Operations,Logistics Coordinator,2017-08-09,112874,5,1,"Dublin, Ireland",EMP0019,11,0,8,60,24,13.3,0,On Leave
+EMP0543,Alice,Garcia,alice.garcia@example.com,Finance,Accountant,2023-05-18,118940,2,3,"San Francisco, CA, USA",EMP0073,7,0,5,40,20,1.0,3,Terminated
+EMP0182,,,hannah.miller@example.com,Marketing,,2015-11-01,105236,1,13,"San Francisco, CA, USA",EMP0067,5,0,5,9,20,16.33,3,On Leave
+EMP0074,Jane,Johnson,,Finance,Accountant,29/09/2018,73257,4,13,"Sydney, Australia",EMP0099,14,0,3,,10,11.27,4,On Leave
+EMP0596,Hannah,Brown,hannah.brown@example.com,IT,Systems Architect,2016-10-26,112707,1,0,"San Francisco, CA, USA",EMP0019,3,0,5,,24,1.06,4,
+EMP0008,Charlie,Garcia,charlie.garcia@example.com,IT,Systems Architect,,39411,3,20,"San Francisco, CA, USA",EMP0029,1,0,7,45,24,19.5,2,Terminated
+EMP0418,Bob,Smith,bob.smith@example.com,IT,IT Support,2018-04-28,127525,,10,"Sydney, Australia",EMP0023,1,0,5,99,22,15.16,1,On Leave
+EMP0696,Bob,Davis,bob.davis@example.com,Finance,Accountant,2016-02-08,126604,1,4,"Sydney, Australia",EMP0087,2,0,3,3,2,5.7,2,On Leave
+,Julia,Williams,julia.williams@example.com,HR,HR Manager,2022-01-21,108033,3,13,"Paris, France",EMP0038,4,0,5,43,23,3.55,0,Active
+EMP0158,Jane,Garcia,,HR,HR Generalist,2023-06-19,110864,5,16,"Sydney, Australia",EMP0061,5,0,3,96,16,4.14,0,Active
+EMP0172,Hannah,Johnson,hannah.johnson@example.com,HR,Recruiter,2019-03-24,74530,4,8,"London, UK",EMP0032,5,0,1,61,21,3.83,4,Active
+EMP0361,Edward,Williams,edward.williams@example.com,HR,HR Manager,2018-07-21,76077,1,6,"London, UK",EMP0086,15,0,9,45,11,4.41,5,Terminated
+EMP0680,Ian,Miller,ian.miller@example.com,HR,Recruiter,2015-04-28,41514,,19,"London, UK",EMP0066,9,0,3,53,18,18.98,5,Terminated
+EMP0714,Diana,Garcia,diana.garcia@example.com,Finance,,2018-04-02,-5000,2,14,"Tokyo, Japan",,10,0,4,77,4,2.81,1,Terminated
+EMP0010,Fiona,Williams,fiona.williams_at_example.com,Marketing,Marketing specialist,2021-02-01,,2,2,"Paris, France",EMP0052,7,0,10,,14,18.06,0,Active
+EMP0782,Julia,Miller,julia.miller@example.com,Marketing,SEO Expert,,33201,4,2,"Toronto, Canada",EMP0014,5,0,8,33,20,1.64,3,Terminated
+EMP1004,Edward,Jones,edward.jones@example.com,Marketing,Content Creator,2023-12-31,60210,3,,"Paris, France",EMP0026,1,0,4,25,18,15.36,4,Terminated
+EMP0724,Hannah,Garcia,hannah.garcia@example.com,Operations,Logistics Coordinator,2016-02-23,54868,2,19,"London, UK",EMP0061,11,0,,83,9,19.25,3,On Leave
+EMP0506,Bob,Rodriguez,,HR,HR Manager,2017-09-14,34506,2,,"Toronto, Canada",EMP0018,9,0,7,6,14,12.44,3,Terminated
+EMP0609,Diana,Miller,diana.miller@example.com,Marketing,Content Creator,2015-08-17,144124,2,17,"Berlin, Germany",EMP0036,2,0,,67,27,,1,On Leave
+EMP0592,Edward,Miller,edward.miller@example.com,HR,Recruiter,2021-04-03,89813,2,17,"Dublin, Ireland",EMP0023,15,0,10,60,8,12.43,1,On Leave
+EMP0362,Hannah,Garcia,hannah.garcia@example.com,Operations,Supply Chain Analyst,2023-02-09,,4,,,EMP0079,4,0,10,74,23,5.41,0,Terminated
+EMP1023,Alice,Miller,alice.miller@example.com,Operations,Supply Chain Analyst,2018-04-25,59107,1,18,"Sydney, Australia",EMP0090,14,0,9,53,23,11.73,2,On Leave
+EMP0509,Jane,Jones,jane.jones@example.com,HR,HR Manager,2022-03-02,102468,,12,"New York, NY, USA",,6,0,3,4,9,13.77,,Active
+EMP0497,Hannah,Jones,hannah.jones@example.com,IT,,2022-07-19,,2,11,"Dublin, Ireland",EMP0076,9,0,2,3,30,18.87,3,Terminated
+EMP0920,Fiona,davis,fiona.davis@example.com,Sales,,2021-10-27,38825,5,16,"Dublin, Ireland",EMP0087,13,466888,9,58,2,5.98,0,Active
+EMP0957,Ian,Davis,ian.davis_at_example.com,Sales,Sales Representative,2024-12-13,142257,4,2,,EMP0028,7,5111,10,81,16,17.92,,Active
+EMP0123,Bob,Brown,bob.brown@example.com,Marketing,SEO Expert,2015-07-26,53939,3,18,"Paris, France",EMP0008,14,0,7,,17,,5,On Leave
+EMP0721,Diana,Smith,diana.smith@example.com,Marketing,SEO Expert,2017-11-26,94800,4,12,"London, UK",EMP0015,2,0,10,68,15,8.34,3,Active
+,Jane,Davis,jane.davis@example.com,Finance,Accountant,2024-03-11,104962,5,9,,EMP0098,9,0,7,8,5,16.82,5,Terminated
+EMP0892,Bob,,,,Systems Architect,,82992,5,9,"Singapore, Singapore",EMP0068,12,0,7,0,9,16.82,0,Terminated
+EMP1032,Diana,Williams,diana.williams@example.com,,Sales Representative,2018-10-25,58177,4,7,"London, UK",EMP0057,10,168224,5,25,1,9.1,4,On Leave
+EMP1044,,Miller,edward.miller@example.com,Operations,Logistics Coordinator,2021-12-07,58265,1,6,"Berlin, Germany",EMP0035,15,0,3,91,17,6.71,2,Active
+EMP0835,Fiona,Garcia,fiona.garcia@example.com,HR,HR Manager,2021-02-10,55753,1,6,"Paris, France",,1,0,,69,14,14.86,4,Terminated
+EMP0236,Hannah,Davis,hannah.davis_at_example.com,Operations,Operations Manager,2016-10-20,59215,,3,"New York, NY, USA",EMP0027,1,0,10,75,,,5,Terminated
+EMP0066,George,Johnson,george.johnson_at_example.com,HR,,27/12/2016,114608,5,7,"Singapore, Singapore",EMP0072,10,0,9,48,27,,0,Active
+EMP0545,Ian,Martinez,ian.martinez@example.com,HR,,2022-08-24,30429,4,1,"San Francisco, CA, USA",,9,0,5,5,30,12.85,,Terminated
+EMP0301,Diana,Miller,diana.miller@example.com,,Logistics Coordinator,2019-01-09,106605,4,,"London, UK",,12,0,3,10,22,1.57,5,Active
+EMP0056,Charlie,Miller,charlie.miller@example.com,Finance,Audit Manager,2015-01-08,129772,3,13,"San Francisco, CA, USA",EMP0020,1,0,,,2,13.01,3,On Leave
+EMP0168,Edward,Brown,edward.brown@example.com,,IT Support,2023-02-28,71228,3,15,"Toronto, Canada",EMP0034,2,0,6,73,21,,4,Active
+EMP0952,,Martinez,george.martinez@example.com,HR,HR Generalist,,145853,2,9,"New York, NY, USA",EMP0095,12,0,5,78,15,13.61,4,
+EMP0054,Bob,Rodriguez,bob.rodriguez@example.com,Finance,Accountant,,,5,7,"San Francisco, CA, USA",EMP0047,8,0,2,14,10,7.86,4,Active
+EMP0242,George,Smith,george.smith@example.com,IT,Software Engineer,2015-07-26,73614,1,13,"Berlin, Germany",EMP0088,14,0,2,23,23,12.98,0,Terminated
+EMP0474,Diana,Smith,diana.smith@example.com,Finance,Audit Manager,2023-08-06,58410,3,1,"London, UK",EMP0002,1,0,5,52,20,2.76,2,Terminated
+EMP0674,Julia,williams,julia.williams@example.com,Marketing,SEO Expert,2021-12-30,130340,4,12,"Singapore, Singapore",EMP0076,10,0,,6,8,11.35,3,Terminated
+EMP0191,Fiona,Johnson,fiona.johnson@example.com,Finance,Audit Manager,2020-10-10,75950,3,15,"Tokyo, Japan",EMP0046,6,0,4,72,21,19.42,3,Active
+EMP0582,Hannah,Garcia,hannah.garcia@example.com,Finance,Financial Analyst,2015-07-14,78307,3,9,"Toronto, Canada",EMP0070,4,0,5,37,0,14.83,5,
+EMP1029,Fiona!,Williams,fiona!.williams@example.com,Marketing,SEO Expert,2019-01-22,,3,2,"Toronto, Canada",EMP0045,12,,9,78,15,6.33,5,Active
+,John,Jones,john.jones@example.com,Sales,Account Manager,2024-05-18,110366,3,15,"New York, NY, USA",,1,331783,4,1,11,5.25,1,Active
+EMP0120,Jane,rodriguez,jane.rodriguez@example.com,HR,,2020-10-25,,4,19,"Singapore, Singapore",EMP0100,,0,7,90,25,10.2,3,Terminated
+EMP0864,George,davis,,HR,HR Generalist,2023-09-22,70623,1,10,"San Francisco, CA, USA",EMP0010,2,0,4,25,20,4.34,3,Active
+EMP0490,Bob,Johnson,bob.johnson@example.com,Finance,Audit Manager,2021-08-13,,1,13,"Berlin, Germany",EMP0050,8,0,7,63,29,2.33,0,Active
+EMP0705,Jane,Miller,jane.miller_at_example.com,Finance,Accountant,2023-06-20,69562,5,9,"Singapore, Singapore",EMP0071,5,0,9,71,24,6.13,4,Terminated
+EMP0638,Fiona,Brown,fiona.brown@example.com,IT,IT Support,,32083,,8,"Dublin, Ireland",EMP0040,13,0,1,81,2,11.61,4,On Leave
+EMP0387,Diana,Rodriguez,diana.rodriguez@example.com,Finance,Accountant,,86114,5,17,"San Francisco, CA, USA",EMP0079,12,0,9,45,21,12.78,2,On Leave
+EMP0374,Edward,Johnson,edward.johnson@example.com,IT,IT Support,2016-09-09,118908,4,1,"Berlin, Germany",EMP0043,3,,4,15,11,3.83,4,Active
+EMP0847,Diana,Rodriguez,diana.rodriguez@example.com,Marketing,Content Creator,2019-05-16,50018,1,4,"Dublin, Ireland",EMP0064,0,0,3,85,10,14.93,3,Terminated
+EMP0832,Julia,Williams,julia.williams@example.com,Finance,Financial Analyst,2017-09-01,78695,5,5,"Dublin, Ireland",EMP0071,,0,4,45,4,10.27,,On Leave
+EMP0050,Fiona,Rodriguez,fiona.rodriguez_at_example.com,IT,Software Engineer,2016-10-01,105792,,13,"Dublin, Ireland",EMP0089,12,0,5,65,9,8.28,2,On Leave
+,Diana,Jones,diana.jones@example.com,HR,HR Manager,2021-01-01,64376,4,15,"San Francisco, CA, USA",EMP0040,2,0,2,61,5,11.1,2,Active
+EMP0080,IAN,Miller,ian.miller@example.com,Finance,Audit Manager,,34333,5,2,"Singapore, Singapore",EMP0057,2,0,4,93,20,14.68,2,On Leave
+EMP0846,Julia,Garcia,julia.garcia@example.com,Sales,Account Manager,2016-07-30,114978,4,20,"Tokyo, Japan",,9,,5,36,15,5.54,3,On Leave
+EMP0337,Charlie,rodriguez,charlie.rodriguez@example.com,Marketing,,2015-12-15,96947,3,5,"Berlin, Germany",EMP0001,0,0,5,99,11,6.23,0,Active
+EMP0224,Hannah,Jones,hannah.jones@example.com,Marketing,Marketing specialist,2024-10-02,113230,3,19,"Tokyo, Japan",EMP0072,4,0,3,76,1,7.12,4,Terminated
+EMP0642,FIONA,Miller,fiona.miller@example.com,Finance,Audit Manager,2020-12-06,82662,2,7,"San Francisco, CA, USA",EMP0026,7,0,1,96,23,4.28,0,Terminated
+EMP0425,EDWARD,Garcia,edward.garcia@example.com,Operations,Operations Manager,2021-04-20,49831,2,19,"San Francisco, CA, USA",EMP0065,,0,10,25,22,14.43,4,
+EMP0713,Ian!,Garcia,ian!.garcia@example.com,HR,HR Manager,2017-03-24,52608,4,9,"Singapore, Singapore",EMP0017,13,,5,63,18,16.53,5,Terminated
+EMP0995,George,Miller,george.miller@example.com,HR,HR Generalist,2023-11-29,144486,3,7,"San Francisco, CA, USA",EMP0073,10,0,3,45,16,15.93,3,Terminated
+EMP0775,George,Rodriguez,,Finance,Audit Manager,10/11/2023,119856,2,4,"London, UK",EMP0003,5,0,2,38,10,1.12,3,Active
+EMP0199,Fiona,Miller,fiona.miller@example.com,Operations,Operations Manager,2015-06-01,57759,4,20,"New York, NY, USA",EMP0042,2,0,6,64,21,17.06,3,On Leave
+EMP0273,Charlie,Brown,charlie.brown@example.com,Operations,Supply Chain Analyst,2015-02-23,130310,3,0,"Paris, France",EMP0013,4,0,1,46,24,13.15,2,Active
+EMP0934,Hannah,Martinez,hannah.martinez@example.com,Sales,Account Manager,2023-05-21,69107,5,15,,EMP0063,15,273790,7,56,23,,2,Terminated
+EMP0955,Edward,Miller,edward.miller@example.com,Marketing,Marketing specialist,2016-01-03,42296,5,14,"Tokyo, Japan",,2,0,2,0,20,7.2,4,Active
+EMP0530,Hannah,Smith,hannah.smith@example.com,HR,HR Manager,2017-01-30,50343,4,2,"Sydney, Australia",EMP0010,1,0,9,7,23,,3,On Leave
+EMP1015,George,Smith,george.smith@example.com,Marketing,Marketing specialist,2021-06-01,,,,"New York, NY, USA",EMP0039,4,0,4,47,13,8.51,1,Terminated
+EMP1005,Julia,Jones,julia.jones@example.com,Marketing,,2015-06-02,106268,1,14,"Paris, France",EMP0007,9,0,8,18,15,18.75,4,Active
+EMP0747,Ian!,Brown,ian!.brown@example.com,HR,Recruiter,2018-02-15,49255,5,,"Dublin, Ireland",EMP0084,12,0,10,83,29,11.29,5,On Leave
+EMP0965,Julia,Martinez,julia.martinez@example.com,HR,HR Generalist,2017-06-17,53330,2,8,"Singapore, Singapore",EMP0044,0,0,6,85,16,0.38,2,Active
+EMP0049,Fiona,Davis,fiona.davis@example.com,Sales,Sales Representative,2024-08-02,145270,4,12,"Dublin, Ireland",EMP0098,1,313324,6,40,28,15.3,4,Active
+EMP0473,George,Davis,george.davis@example.com,Finance,Financial Analyst,2017-10-01,72200,2,17,"San Francisco, CA, USA",EMP0032,,,10,28,9,3.04,3,
+EMP0503,John,Garcia,john.garcia@example.com,Operations,Supply Chain Analyst,,113101,2,5,"New York, NY, USA",EMP0057,7,0,2,64,0,0.55,4,Terminated
+EMP0346,GEORGE,Jones,george.jones@example.com,Finance,Audit Manager,2015-03-06,37484,,14,"San Francisco, CA, USA",EMP0046,7,0,6,82,7,11.69,1,Active
+EMP0435,Charlie,Smith,,Finance,Financial Analyst,2016-12-05,48783,,4,"Singapore, Singapore",,,,8,88,2,18.96,,Active
+EMP0393,Ian,Davis,,Sales,Regional Sales Lead,2024-01-23,4499,1,11,"Singapore, Singapore",,10,478412,1,86,4,16.67,5,Active
+EMP0138,John,Davis,john.davis@example.com,HR,Recruiter,2017-04-29,541899,2,11,"Sydney, Australia",EMP0090,13,0,9,67,7,9.27,4,On Leave
+EMP0244,George,Rodriguez,george.rodriguez@example.com,Marketing,SEO Expert,2015-08-30,70916,5,8,"Paris, France",EMP0096,12,0,5,91,9,,5,Terminated
+EMP0989,Jane,Williams,jane.williams@example.com,Finance,Accountant,2018-05-18,135018,5,1,"Toronto, Canada",EMP0001,4,0,,,19,9.52,5,Terminated
+EMP0257,Jane,Johnson,jane.johnson@example.com,Operations,Supply Chain Analyst,2015-06-21,,,20,"London, UK",,9,0,9,58,22,18.68,3,Terminated
+EMP0828,Alice,Jones,alice.jones@example.com,Finance,Audit Manager,2016-03-19,74210,4,1,"Singapore, Singapore",EMP0097,2,0,1,25,15,,1,Active
+EMP0633,,Miller,edward.miller@example.com,Finance,Audit Manager,2016-12-23,111920,2,,"Dublin, Ireland",EMP0022,3,0,6,38,22,4.95,,Active
+EMP0070,Edward,Miller,,Marketing,Marketing specialist,2019-08-30,117465,,12,"San Francisco, CA, USA",EMP0080,0,0,5,96,15,14.86,3,On Leave
+EMP0237,Jane,Smith,jane.smith@example.com,HR,Recruiter,2015-03-19,70862,4,13,"Tokyo, Japan",EMP0017,8,0,1,82,2,18.19,1,
+EMP0517,Alice,Johnson,alice.johnson@example.com,Sales,Regional Sales Lead,2018-09-20,111567,2,13,"Paris, France",EMP0040,13,140928,10,55,17,14.98,4,On Leave
+EMP0877,Ian,Garcia,ian.garcia@example.com,HR,HR Manager,2019-08-27,31229,1,7,"Dublin, Ireland",EMP0052,2,0,8,6,15,1.89,0,Terminated
